@@ -1,0 +1,7 @@
+# Model checkpoints and cached arrays (too large for GitHub; kept locally)
+*.pt
+*.npz
+
+# Python bytecode
+__pycache__/
+*.pyc
