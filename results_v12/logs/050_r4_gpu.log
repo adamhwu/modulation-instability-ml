@@ -1,0 +1,83 @@
+
+===== 2026-11-21 12:28:32 try 1: python src/v12_r4.py --base L1 --models mlp,knn,knn+mlp
+12:28:41 r4_L1_mlp_G1_2000.json: spectrum R2 -0.0086 map R2 +0.0010 | 3 s
+12:28:44 r4_L1_mlp_G1_5000.json: spectrum R2 -0.0148 map R2 +0.0014 | 3 s
+12:28:54 r4_L1_mlp_G1_10000.json: spectrum R2 -0.0080 map R2 +0.0086 | 10 s
+12:28:55 r4_L1_mlp_G3_2000.json: spectrum R2 -0.0030 map R2 -0.0004 | 1 s
+12:28:56 r4_L1_mlp_G3_5000.json: spectrum R2 -0.0057 map R2 +0.0002 | 2 s
+12:28:59 r4_L1_mlp_G3_10000.json: spectrum R2 -0.0094 map R2 +0.0001 | 3 s
+12:29:00 r4_L1_knn_G1_2000.json: spectrum R2 -0.0136 map R2 +0.0040 | 1 s
+12:29:02 r4_L1_knn_G1_5000.json: spectrum R2 +0.0342 map R2 +0.0228 | 2 s
+12:29:05 r4_L1_knn_G1_10000.json: spectrum R2 +0.0586 map R2 +0.0338 | 3 s
+12:29:06 r4_L1_knn_G3_2000.json: spectrum R2 -0.0136 map R2 +0.0040 | 1 s
+12:29:08 r4_L1_knn_G3_5000.json: spectrum R2 +0.0342 map R2 +0.0228 | 2 s
+12:29:12 r4_L1_knn_G3_10000.json: spectrum R2 +0.0586 map R2 +0.0338 | 3 s
+Traceback (most recent call last):
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_r4.py", line 43, in <module>
+    main()
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_r4.py", line 36, in main
+    res = L.run_unit(D, F[g][0][sub], m, "blocked", Fknn=(L.knn_feats(D, g)[sub] if m == "knn" else None), threads=a.threads, sub=sub)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_lib.py", line 470, in run_unit
+    ps, pm, info = fit_model(D, X, model, fl, scheme, R, Ys, Ym, Fknn, threads, importance)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_lib.py", line 492, in fit_model
+    st, ks = knn_stage1(Fknn, Ys, Ym, fl, scheme, R)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_lib.py", line 335, in knn_stage1
+    _, _, info = fit_knn(Fx, Ys, Ym, fl)
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_lib.py", line 314, in fit_knn
+    t = cKDTree(Fx[itr]); _, nb = t.query(Fx[va], max(ks))
+                ~~^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+===== 2026-11-21 12:29:13 try 2: python src/v12_r4.py --base L1 --models mlp,knn,knn+mlp
+Traceback (most recent call last):
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_r4.py", line 43, in <module>
+    main()
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_r4.py", line 36, in main
+    res = L.run_unit(D, F[g][0][sub], m, "blocked", Fknn=(L.knn_feats(D, g)[sub] if m == "knn" else None), threads=a.threads, sub=sub)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_lib.py", line 470, in run_unit
+    ps, pm, info = fit_model(D, X, model, fl, scheme, R, Ys, Ym, Fknn, threads, importance)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_lib.py", line 492, in fit_model
+    st, ks = knn_stage1(Fknn, Ys, Ym, fl, scheme, R)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_lib.py", line 335, in knn_stage1
+    _, _, info = fit_knn(Fx, Ys, Ym, fl)
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_lib.py", line 314, in fit_knn
+    t = cKDTree(Fx[itr]); _, nb = t.query(Fx[va], max(ks))
+                ~~^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+===== 2026-11-21 12:29:20 try 3: python src/v12_r4.py --base L1 --models mlp,knn,knn+mlp
+Traceback (most recent call last):
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_r4.py", line 43, in <module>
+    main()
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_r4.py", line 36, in main
+    res = L.run_unit(D, F[g][0][sub], m, "blocked", Fknn=(L.knn_feats(D, g)[sub] if m == "knn" else None), threads=a.threads, sub=sub)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_lib.py", line 470, in run_unit
+    ps, pm, info = fit_model(D, X, model, fl, scheme, R, Ys, Ym, Fknn, threads, importance)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_lib.py", line 492, in fit_model
+    st, ks = knn_stage1(Fknn, Ys, Ym, fl, scheme, R)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_lib.py", line 335, in knn_stage1
+    _, _, info = fit_knn(Fx, Ys, Ym, fl)
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_lib.py", line 314, in fit_knn
+    t = cKDTree(Fx[itr]); _, nb = t.query(Fx[va], max(ks))
+                ~~^^^^^
+TypeError: 'NoneType' object is not subscriptable
+
+===== 2026-11-21 12:31:44 try 1: python src/v12_r4.py --base L1 --models mlp,knn,knn+mlp
+12:31:50 r4_L1_knn+mlp_G1_2000.json: spectrum R2 -0.0205 map R2 +0.0038 | 3 s
+12:31:52 r4_L1_knn+mlp_G1_5000.json: spectrum R2 +0.0313 map R2 +0.0226 | 2 s
+12:31:56 r4_L1_knn+mlp_G1_10000.json: spectrum R2 +0.0535 map R2 +0.0334 | 4 s
+12:31:58 r4_L1_knn+mlp_G3_2000.json: spectrum R2 -0.0200 map R2 +0.0034 | 2 s
+12:32:01 r4_L1_knn+mlp_G3_5000.json: spectrum R2 +0.0301 map R2 +0.0222 | 3 s
+12:32:07 r4_L1_knn+mlp_G3_10000.json: spectrum R2 +0.0506 map R2 +0.0328 | 5 s

@@ -1,0 +1,10 @@
+
+===== 2026-11-15 14:56:00 try 1: python src/v7_decide.py
+A: val map skill -0.0255 spec skill +0.4881 map 0.1025 spec 0.0590 case_std 0.0271 phase 0.0295
+W: val map skill -0.0138 spec skill +0.4901 map 0.1019 spec 0.0588 case_std 0.0275 phase 0.0278
+B: val map skill -0.0240 spec skill +0.4868 map 0.1025 spec 0.0590 case_std 0.0246 phase 0.0230
+C: val map skill -0.0348 spec skill +0.4903 map 0.1030 spec 0.0588 case_std 0.0312 phase 0.0332
+D: val map skill -0.0420 spec skill +0.4731 map 0.1034 spec 0.0598 case_std 0.0270 phase 0.0280
+N: val map skill -0.0393 spec skill +0.4596 map 0.1032 spec 0.0606 case_std 0.0310 phase 0.0351
+C2: val map skill -0.0301 spec skill +0.4620 map 0.1028 spec 0.0604 case_std 0.0256 phase 0.0281
+S2 winner: W (best candidate W, gain over A +0.0117, threshold 0.005)

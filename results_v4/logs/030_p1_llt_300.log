@@ -1,0 +1,23 @@
+
+===== 2026-11-10 19:15:40 try 1: python src/v4_p1.py --kind llt --n 300
+[llt_n300_s0] train cases 300 steps 20000 bs 64
+  step 0 val spec 0.6039 map 0.1478 (0.0 min)
+  step 5000 val spec 0.0806 map 0.1172 (0.2 min)
+  step 10000 val spec 0.0793 map 0.1167 (0.4 min)
+  step 15000 val spec 0.0786 map 0.1166 (0.6 min)
+  step 20000 val spec 0.0785 map 0.1166 (0.8 min)
+[llt_n300_s0] VAL spec 0.0785 map 0.1166 | map VRMSE 1.125 skill -0.391 valid 1.00 | 0.8 min
+[llt_n300_s1] train cases 300 steps 20000 bs 64
+  step 0 val spec 0.6029 map 0.1475 (0.0 min)
+  step 5000 val spec 0.0800 map 0.1155 (0.4 min)
+  step 10000 val spec 0.0793 map 0.1154 (0.8 min)
+  step 15000 val spec 0.0789 map 0.1153 (1.0 min)
+  step 20000 val spec 0.0789 map 0.1153 (1.2 min)
+[llt_n300_s1] VAL spec 0.0789 map 0.1152 | map VRMSE 1.112 skill -0.360 valid 1.00 | 1.2 min
+[llt_n300_s2] train cases 300 steps 20000 bs 64
+  step 0 val spec 0.6012 map 0.1464 (0.0 min)
+  step 5000 val spec 0.0799 map 0.1159 (0.2 min)
+  step 10000 val spec 0.0781 map 0.1150 (0.4 min)
+  step 15000 val spec 0.0774 map 0.1149 (0.7 min)
+  step 20000 val spec 0.0773 map 0.1148 (0.9 min)
+[llt_n300_s2] VAL spec 0.0773 map 0.1148 | map VRMSE 1.103 skill -0.350 valid 1.00 | 0.9 min

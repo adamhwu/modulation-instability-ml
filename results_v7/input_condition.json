@@ -1,0 +1,77 @@
+{
+ "cond": {
+  "phi_off": 0.0,
+  "phi_sign": 1.0,
+  "tau": 0.0,
+  "dur": 1.0,
+  "chirp": 0.0,
+  "dlam_pump": 0.0,
+  "dlam_seed": 0.0
+ },
+ "gain_val_map_skill": 0.0016283996402048917,
+ "adopted": false,
+ "best_candidate": {
+  "phi_off": 0.0,
+  "phi_sign": 1.0,
+  "tau": 0.0,
+  "dur": 1.0,
+  "chirp": 0.663,
+  "dlam_pump": 0.0,
+  "dlam_seed": 0.0
+ },
+ "nominal_confirm": {
+  "spec_rmse": 0.06043803894740807,
+  "map_rmse": 0.10275921948242073,
+  "spec_vrmse": 0.41613686689136936,
+  "map_vrmse": 0.9490904226252943,
+  "map_valid_frac": 1.0,
+  "spec_skill": 0.46201059124021393,
+  "map_skill": -0.03006228251261467,
+  "n": 70,
+  "case_std": 0.025563899840385398,
+  "case_std_data": 0.09983796747561414,
+  "phase_raw": 0.03238140791654587,
+  "phase_floor": 0.016087833791971207,
+  "phase_sens": 0.02810226294339388,
+  "flip_ratio": 0.3664726216321436,
+  "flip_shift": -0.09178051204927305,
+  "flip_conc": 0.3075711356387659,
+  "flip_ratio_sum": 0.3135273733343642,
+  "flip_shift_sum": 0.07648016440957407,
+  "flip_peak_dist_px": 27.983520506819332
+ },
+ "best_confirm": {
+  "spec_rmse": 0.06126839095768856,
+  "map_rmse": 0.10267796261845873,
+  "spec_vrmse": 0.42104662020955014,
+  "map_vrmse": 0.9476172378035626,
+  "map_valid_frac": 1.0,
+  "spec_skill": 0.4471262793385944,
+  "map_skill": -0.028433882872409777,
+  "n": 70,
+  "case_std": 0.02574590299742487,
+  "case_std_data": 0.09983796747561414,
+  "phase_raw": 0.031526293605566025,
+  "phase_floor": 0.01615048758685589,
+  "phase_sens": 0.027075245875359415,
+  "flip_ratio": 0.41263616822860283,
+  "flip_shift": 0.09315520249454702,
+  "flip_conc": 0.2897068575391376,
+  "flip_ratio_sum": 0.2635888491038075,
+  "flip_shift_sum": 0.15967694310190791,
+  "flip_peak_dist_px": 22.521353737111596
+ },
+ "influence": {
+  "phi": 0.06790009301732636,
+  "tau": 0.06022441993056793,
+  "dur": 0.012136028380736796,
+  "chirp": 0.0036118220242207233,
+  "pump": 0.12165816610951907,
+  "seedlam": 0.030798715319336534
+ },
+ "joint": [
+  "pump",
+  "phi"
+ ],
+ "phase_estimates": []
+}

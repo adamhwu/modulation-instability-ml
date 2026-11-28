@@ -1,0 +1,12 @@
+
+===== 2026-11-21 13:46:06 try 1: python src/v12_r6.py --dry
+decisions: {"seeds_spec": {"apply": true, "r2": 0.08003515329898403, "model": "knn"}, "campaign_spec": {"apply": true, "group": "G4", "add_G3": 0.0, "add_G4": 0.07718600222756089, "model": "knn+gbt"}, "campaignw_spec": {"apply": false, "add_over_G4": -0.0012114427651457316, "model": "gbt", "group": "G4w"}, "seeds_map": {"apply": true, "r2": 0.11484011122178717, "model": "knn"}, "campaign_map": {"apply": false, "group": null, "add_G3": 0.0, "add_G4": 0.011463924913442947, "model": null}, "campaignw_map": {"apply": false, "add_over_G4": -0.00042903151690754093, "model": "knn+mlp", "group": "G4w"}}
+L1                     test  spec 0.0534 [0.0501, 0.0567] aligned 0.0464 | map 0.0884 skill +0.192 valid 1.00
+L1+seeds_head          test  spec 0.0515 [0.0482, 0.0549] aligned 0.0444 | map 0.0826 skill +0.295 valid 1.00
+L1+campaign_G4         test  spec 0.0461 [0.0430, 0.0494] aligned 0.0420 | map 0.0815 skill +0.312 valid 1.00
+L1                     band  spec 0.0550 [0.0518, 0.0582] aligned 0.0488 | map 0.0889 skill +0.202 valid 1.00
+L1+seeds_head          band  spec 0.0520 [0.0488, 0.0554] aligned 0.0458 | map 0.0829 skill +0.306 valid 1.00
+L1+seeds_head_minus_L1_test: spectrum -0.0019 [-0.0033, -0.0005] | map -0.0059 [-0.0066, -0.0051]
+L1+campaign_G4_minus_L1_test: spectrum -0.0073 [-0.0093, -0.0054] | map -0.0069 [-0.0076, -0.0061]
+L1+seeds_head_minus_L1_band: spectrum -0.0030 [-0.0042, -0.0016] | map -0.0060 [-0.0068, -0.0053]
+R6 done in 1.1 min

@@ -1,0 +1,13 @@
+{
+ "best_delta": 0.8,
+ "delta_ci90": [
+  0.8,
+  0.8
+ ],
+ "corr_at_best": 0.05984966914418054,
+ "corr_at_0": 0.022609002886982803,
+ "edge_labelled_nm": 1556.1655783198323,
+ "edge_implied_delta_if_ROI_starts_1557": 0.8344216801676794,
+ "n_cases": 59700,
+ "chosen_delta": 0.8
+}

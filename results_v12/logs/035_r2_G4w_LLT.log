@@ -1,0 +1,6 @@
+
+===== 2026-11-21 12:20:04 try 1: python src/v12_r2.py --base LLT --models mlp,knn+mlp --groups G4w
+[LLT] spectrum basis cover (10 comp) 0.937 | map basis cover (20 comp, own residuals) 0.392
+12:20:27 r2_LLT_mlp_G4w_blocked: spectrum R2 +0.1297 [+0.065, +0.174] | map R2 +0.0201 [+0.014, +0.028] (subspace +0.051) | 8 s
+12:20:37 r2_LLT_knn+mlp_G4w_blocked: spectrum R2 +0.2216 [+0.122, +0.269] | map R2 +0.0606 [+0.036, +0.074] (subspace +0.155) | 10 s
+12:20:43 r2_LLT_mlp_G4w_random: spectrum R2 +0.1261 [+0.116, +0.133] | map R2 +0.0205 [+0.017, +0.023] (subspace +0.052) | 5 s

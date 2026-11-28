@@ -1,0 +1,76 @@
+2026-11-09 21:55:21 run_v2 start; 26 jobs
+2026-11-09 21:55:21 START A_fix (pid 67000, prio 0, est 56 min)
+2026-11-09 21:55:21 START Cnone_s0 (pid 64500, prio 1, est 22 min)
+2026-11-09 21:55:21 START mlp_s0 (pid 66740, prio 2, est 4 min)
+2026-11-09 22:01:06 DONE mlp_s0 in 5.8 min: val spec 0.0787 map 0.0967
+2026-11-09 22:01:06 START mlp_s1 (pid 49964, prio 2, est 4 min)
+2026-11-09 22:06:36 DONE mlp_s1 in 5.5 min: val spec 0.0802 map 0.0963
+2026-11-09 22:06:36 START mlp_s2 (pid 52920, prio 2, est 4 min)
+2026-11-09 22:12:06 DONE mlp_s2 in 5.5 min: val spec 0.0806 map 0.0964
+2026-11-09 22:12:06 START mlp_n3000_s0 (pid 46652, prio 4, est 8 min)
+2026-11-09 22:24:51 DONE mlp_n3000_s0 in 12.8 min: val spec 0.0602 map 0.0855
+2026-11-09 22:24:51 START mlp_n3000_s1 (pid 53544, prio 4, est 8 min)
+2026-11-10 00:18:13 DONE Cnone_s0 in 142.9 min: val spec 0.0864 map 0.1064
+2026-11-10 00:18:13 START Cdel_s0 (pid 75448, prio 1, est 27 min)
+2026-11-10 00:19:13 DONE A_fix in 143.9 min: val spec 0.0858 map 0.1063
+2026-11-10 00:19:13 START Cphase_s0 (pid 72128, prio 1, est 22 min)
+2026-11-10 00:21:35 run_v2 start; 26 jobs
+2026-11-10 00:21:36 adopted running Cdel_s0 (pid 75448)
+2026-11-10 00:21:36 adopted running Cphase_s0 (pid 72128)
+2026-11-10 00:21:37 adopted running mlp_n3000_s1 (pid 53544)
+2026-11-10 00:24:22 DONE mlp_n3000_s1 in 2.7 min: val spec 0.0598 map 0.0869
+2026-11-10 00:24:22 START mlp_n3000_s2 (pid 75352, prio 4, est 13 min)
+2026-11-10 00:34:40 DONE mlp_n3000_s2 in 10.3 min: val spec 0.0603 map 0.0865
+2026-11-10 00:43:53 DONE Cphase_s0 in 22.3 min: val spec 0.0845 map 0.1067
+2026-11-10 00:43:53 START Cl2_s0 (pid 23916, prio 1, est 34 min)
+2026-11-10 00:45:26 DONE Cdel_s0 in 23.8 min: val spec 0.0844 map 0.1066
+2026-11-10 00:45:26 START B_s0 (pid 71196, prio 2, est 30 min)
+2026-11-10 00:46:51 run_v2 start; 29 jobs
+2026-11-10 00:46:52 adopted running Cl2_s0 (pid 23916)
+2026-11-10 00:46:52 adopted running B_s0 (pid 71196)
+2026-11-10 01:02:12 DONE Cl2_s0 in 15.3 min: val spec 0.0855 map 0.1064
+2026-11-10 01:02:12 START ABC_s0 (pid 64704, prio 2, est 32 min)
+2026-11-10 01:09:55 DONE B_s0 in 23.0 min: val spec 0.0694 map 0.1012
+2026-11-10 01:09:55 START B_s1 (pid 70444, prio 3, est 30 min)
+2026-11-10 01:33:10 DONE B_s1 in 23.3 min: val spec 0.0689 map 0.1008
+2026-11-10 01:33:10 START ABC_s1 (pid 67884, prio 3, est 32 min)
+2026-11-10 01:38:41 DONE ABC_s0 in 36.5 min: val spec 0.0695 map 0.1020
+2026-11-10 01:38:41 START B_s2 (pid 65940, prio 3, est 30 min)
+2026-11-10 02:02:12 DONE B_s2 in 23.5 min: val spec 0.0791 map 0.1033
+2026-11-10 02:02:12 START ABC_s2 (pid 67828, prio 3, est 32 min)
+2026-11-10 02:08:57 DONE ABC_s1 in 35.8 min: val spec 0.0696 map 0.1015
+2026-11-10 02:08:57 START Cnone_s1 (pid 70244, prio 5, est 27 min)
+2026-11-10 02:24:13 DONE Cnone_s1 in 15.3 min: val spec 0.0849 map 0.1066
+2026-11-10 02:24:13 START Cdel_s1 (pid 75696, prio 5, est 30 min)
+2026-11-10 02:38:14 DONE ABC_s2 in 36.0 min: val spec 0.0704 map 0.1017
+2026-11-10 02:38:14 learning curve: mean val sum B 0.1742 ABC 0.1716 -> ABC at 3000 cases
+2026-11-10 02:38:14 START LC_n3000 (pid 69960, prio 4, est 60 min)
+2026-11-10 02:43:15 DONE Cdel_s1 in 19.0 min: val spec 0.0811 map 0.1058
+2026-11-10 02:43:15 START Cphase_s1 (pid 68900, prio 5, est 27 min)
+2026-11-10 02:58:46 DONE Cphase_s1 in 15.5 min: val spec 0.0853 map 0.1060
+2026-11-10 02:58:46 START Cl2_s1 (pid 75516, prio 5, est 27 min)
+2026-11-10 03:14:18 DONE Cl2_s1 in 15.5 min: val spec 0.0867 map 0.1065
+2026-11-10 03:14:18 START Cdel1_s0 (pid 69104, prio 6, est 30 min)
+2026-11-10 03:33:18 DONE Cdel1_s0 in 19.0 min: val spec 0.0828 map 0.1063
+2026-11-10 03:33:18 START Cdel1_s1 (pid 71660, prio 6, est 30 min)
+2026-11-10 03:51:19 DONE LC_n3000 in 73.1 min: val spec 0.0584 map 0.0987
+2026-11-10 03:51:19 START Cnone_s2 (pid 71952, prio 7, est 27 min)
+2026-11-10 03:52:04 DONE Cdel1_s1 in 18.8 min: val spec 0.0853 map 0.1067
+2026-11-10 03:52:04 START Cdel_s2 (pid 63732, prio 7, est 30 min)
+2026-11-10 03:54:11 run_v2 start; 31 jobs
+2026-11-10 03:54:11 adopted running Cnone_s2 (pid 71952)
+2026-11-10 03:54:12 adopted running Cdel_s2 (pid 63732)
+2026-11-10 04:09:16 DONE Cnone_s2 in 15.1 min: val spec 0.0858 map 0.1066
+2026-11-10 04:09:17 START Cdel1_s2 (pid 72036, prio 8, est 30 min)
+2026-11-10 04:13:24 DONE Cdel_s2 in 19.2 min: val spec 0.0851 map 0.1070
+2026-11-10 04:13:24 START Cphase_s2 (pid 72796, prio 9, est 27 min)
+2026-11-10 04:30:11 DONE Cdel1_s2 in 20.9 min: val spec 0.0824 map 0.1061
+2026-11-10 04:30:11 START Cnonefix_s0 (pid 47480, prio 9, est 27 min)
+2026-11-10 04:31:41 DONE Cphase_s2 in 18.3 min: val spec 0.0854 map 0.1071
+2026-11-10 04:31:41 START Cdel1fix_s1 (pid 72140, prio 9, est 30 min)
+2026-11-10 04:48:11 DONE Cnonefix_s0 in 18.0 min: val spec 0.0846 map 0.1065
+2026-11-10 04:48:11 SKIP Cl2_s2: needs ~27 min, past deadline
+2026-11-10 04:50:56 DONE Cdel1fix_s1 in 19.3 min: val spec 0.0857 map 0.1062
+2026-11-10 04:50:56 training finished; skipped: ['Cl2_s2']
+2026-11-10 04:50:56 running final_eval (test set, once)
+2026-11-10 04:55:04 run_v2 finished

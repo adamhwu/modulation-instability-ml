@@ -1,0 +1,16 @@
+
+===== 2026-11-21 13:43:51 try 1: python src/v12_r2.py --base BR --models knn,mlp,knn+mlp --groups G1,G2,G3
+[BR] spectrum basis cover (10 comp) 0.931 | map basis cover (20 comp, own residuals) 0.387
+13:44:08 r2_BR_knn_G1_blocked: spectrum R2 +0.0676 [+0.043, +0.090] | map R2 +0.0356 [+0.022, +0.046] (subspace +0.092) | 4 s
+13:44:26 r2_BR_mlp_G1_blocked: spectrum R2 -0.0073 [-0.022, +0.003] | map R2 +0.0043 [-0.002, +0.010] (subspace +0.011) | 18 s
+13:44:35 r2_BR_knn+mlp_G1_blocked: spectrum R2 +0.0624 [+0.034, +0.083] | map R2 +0.0350 [+0.021, +0.046] (subspace +0.090) | 9 s
+13:44:39 r2_BR_knn_G2_blocked: spectrum R2 -0.0065 [-0.020, +0.024] | map R2 -0.0030 [-0.014, +0.003] (subspace -0.008) | 4 s
+13:44:52 r2_BR_mlp_G2_blocked: spectrum R2 -0.1231 [-0.311, +0.009] | map R2 -0.0161 [-0.068, +0.011] (subspace -0.042) | 12 s
+13:45:08 r2_BR_knn+mlp_G2_blocked: spectrum R2 -0.0124 [-0.133, +0.062] | map R2 +0.0225 [-0.002, +0.044] (subspace +0.058) | 17 s
+13:45:13 r2_BR_mlp_G3_blocked: spectrum R2 -0.0098 [-0.021, -0.001] | map R2 -0.0004 [-0.002, +0.003] (subspace -0.001) | 5 s
+13:45:20 r2_BR_knn+mlp_G3_blocked: spectrum R2 +0.0565 [+0.027, +0.091] | map R2 +0.0353 [+0.022, +0.047] (subspace +0.091) | 7 s
+13:45:25 r2_BR_knn_G1_random: spectrum R2 +0.1103 [+0.107, +0.113] | map R2 +0.0494 [+0.048, +0.051] (subspace +0.128) | 5 s
+13:45:46 r2_BR_mlp_G1_random: spectrum R2 +0.0318 [+0.025, +0.039] | map R2 +0.0160 [+0.015, +0.016] (subspace +0.041) | 21 s
+13:45:50 r2_BR_knn_G2_random: spectrum R2 +0.0576 [+0.054, +0.063] | map R2 +0.0105 [+0.009, +0.013] (subspace +0.027) | 5 s
+13:45:59 r2_BR_mlp_G2_random: spectrum R2 +0.0350 [+0.028, +0.044] | map R2 +0.0150 [+0.013, +0.018] (subspace +0.039) | 9 s
+13:46:04 r2_BR_mlp_G3_random: spectrum R2 +0.0011 [-0.003, +0.004] | map R2 +0.0011 [+0.000, +0.002] (subspace +0.003) | 6 s

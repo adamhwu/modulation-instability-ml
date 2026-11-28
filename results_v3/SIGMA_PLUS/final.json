@@ -1,0 +1,47 @@
+{
+ "name": "SIGMA_PLUS",
+ "mode": "sigma_plus",
+ "steps": 911,
+ "best_step": 600,
+ "minutes": 60.461394437154134,
+ "seed": 0,
+ "skipped_steps": 0,
+ "train_cases": 300,
+ "val_spec_rmse": 0.07082962244749069,
+ "val_map_rmse": 0.10509428381919861,
+ "lna_log_growth": null,
+ "top_r_var_frac": 0.1920300852721723,
+ "tech_sigma": {
+  "seed_amp": 0.06784442067146301,
+  "seed_phase": 0.08052493631839752,
+  "pump_timing_ps": 0.12243401259183884,
+  "pump_freq_rad_ps": 0.012297318316996098,
+  "pump_width_rel": 0.023509545251727104
+ },
+ "val_spec_rmse_mc2048": 0.07011988013982773,
+ "val_map_rmse_mc2048": 0.1012907549738884,
+ "grad": {
+  "median": 4.963764336585062,
+  "p99": 13.498667229343852,
+  "max": 17.032017443775445,
+  "frac_gt_1e3": 0.0,
+  "nonfinite_steps": 0
+ },
+ "chaos_log_growth": 2.8962831497192383,
+ "learned": {
+  "gP0": 50.04293441772461,
+  "noise_db": -39.957298278808594,
+  "seed_db": -23.857688903808594,
+  "det_fwhm": 0.3829963207244873,
+  "log_scale": -1.1140151023864746,
+  "bg": 0.011730648577213287,
+  "det_noise": 0.022229604423046112,
+  "pump_jitter": 0.042887210845947266,
+  "det_shift": 0.800000011920929,
+  "edge_lam": 1557.0157470703125,
+  "edge_w": 0.10721967369318008,
+  "free_net_gain_db_max": 4.854187488555908,
+  "free_net_gain_db_min": -7.114917755126953,
+  "c_w_rms": 0.0008131663198582828
+ }
+}

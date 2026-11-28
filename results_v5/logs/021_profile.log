@@ -1,0 +1,8 @@
+
+===== 2026-11-11 13:57:14 try 1: python src/v5_profile.py a b2
+arm a ckpt True: fwd 0.148 del 0.014 bwd 0.304 total 0.466 s | peak 0.86 GB
+arm a ckpt False: fwd 0.086 del 0.022 bwd 0.174 total 0.282 s | peak 4.51 GB
+arm a: eval forward 4 cases x 1024 shots 0.103 s
+arm b2 ckpt True: fwd 0.347 del 0.047 bwd 0.792 total 1.186 s | peak 10.88 GB
+arm b2 ckpt False: fwd 0.238 del 0.047 bwd 0.504 total 0.789 s | peak 10.88 GB
+arm b2: eval forward 4 cases x 1024 shots 0.357 s

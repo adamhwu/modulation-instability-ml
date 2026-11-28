@@ -1,0 +1,31 @@
+11:35:54 [SIGMA_PLUS] mode=sigma_plus minutes=60.0 B=8 k*=11 bins=297 shots=None del_lambda=0.1 gP0_ref=49.99 seed=0 init=ABC_s0_best
+C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train_v3.py:127: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  state["hist"].append(dict(step=0, t_min=0.0, val_spec=ev["spec_rmse"], val_map=ev["map_rmse"], gP0=float(m.gP0())))
+11:36:01 [SIGMA_PLUS] step 0 | VAL spec 0.0736 map 0.1096 | gP0 50.57
+restart 1
+11:37:01 [SIGMA_PLUS] mode=sigma_plus minutes=60.0 B=8 k*=11 bins=297 shots=None train_cases=300 del_lambda=0.1 gP0_ref=49.99 seed=0 init=ABC_s0_best
+C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train_v3.py:129: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  state["hist"].append(dict(step=0, t_min=0.0, val_spec=ev["spec_rmse"], val_map=ev["map_rmse"], gP0=float(m.gP0())))
+11:37:08 [SIGMA_PLUS] step 0 | VAL spec 0.0736 map 0.1096 | gP0 50.57
+11:40:53 [SIGMA_PLUS] step 50 t=3.6m | train spec 0.0492 map 0.0987 del 9.27e-02 | VAL spec 0.0733 map 0.1067 | gP0 50.15 noise -40.0dB seed -23.6dB pjit 0.045 |g| 4.52e+00 skipped 0 tech ['0.0362', '0.037', '0.13', '0.0115', '0.0189']
+11:43:05 [SIGMA_PLUS] step 100 t=5.9m | train spec 0.0448 map 0.0970 del 8.64e-02 | VAL spec 0.0716 map 0.1057 | gP0 49.84 noise -39.6dB seed -23.8dB pjit 0.044 |g| 2.67e+00 skipped 0 tech ['0.0616', '0.0552', '0.133', '0.015', '0.0265']
+11:45:18 [SIGMA_PLUS] step 150 t=8.1m | train spec 0.0421 map 0.0935 del 8.62e-02 | VAL spec 0.0715 map 0.1053 | gP0 49.85 noise -39.6dB seed -23.8dB pjit 0.044 |g| 4.04e+00 skipped 0 tech ['0.0769', '0.0804', '0.136', '0.0151', '0.0277']
+11:47:30 [SIGMA_PLUS] step 200 t=10.3m | train spec 0.0396 map 0.0931 del 8.80e-02 | VAL spec 0.0723 map 0.1056 | gP0 49.76 noise -39.7dB seed -23.8dB pjit 0.044 |g| 5.94e+00 skipped 0 tech ['0.0673', '0.0727', '0.119', '0.0151', '0.0253']
+11:49:40 [SIGMA_PLUS] step 250 t=12.4m | train spec 0.0372 map 0.0916 del 8.98e-02 | VAL spec 0.0726 map 0.1060 | gP0 50.22 noise -39.6dB seed -23.7dB pjit 0.044 |g| 9.90e+00 skipped 0 tech ['0.0567', '0.065', '0.117', '0.0121', '0.0267']
+11:51:51 [SIGMA_PLUS] step 300 t=14.6m | train spec 0.0383 map 0.0916 del 9.16e-02 | VAL spec 0.0723 map 0.1056 | gP0 49.99 noise -39.9dB seed -23.8dB pjit 0.044 |g| 6.66e+00 skipped 0 tech ['0.0694', '0.0674', '0.113', '0.013', '0.0262']
+11:54:00 [SIGMA_PLUS] step 350 t=16.8m | train spec 0.0367 map 0.0906 del 9.15e-02 | VAL spec 0.0724 map 0.1056 | gP0 49.82 noise -40.0dB seed -23.7dB pjit 0.044 |g| 8.13e+00 skipped 0 tech ['0.0734', '0.066', '0.128', '0.0126', '0.025']
+11:56:11 [SIGMA_PLUS] step 400 t=18.9m | train spec 0.0354 map 0.0879 del 9.07e-02 | VAL spec 0.0724 map 0.1053 | gP0 50.06 noise -40.3dB seed -23.7dB pjit 0.043 |g| 4.56e+00 skipped 0 tech ['0.0725', '0.083', '0.134', '0.0121', '0.0241']
+11:58:24 [SIGMA_PLUS] step 450 t=21.2m | train spec 0.0330 map 0.0851 del 9.45e-02 | VAL spec 0.0705 map 0.1057 | gP0 50.08 noise -40.1dB seed -23.8dB pjit 0.043 |g| 3.46e+00 skipped 0 tech ['0.0696', '0.0811', '0.119', '0.0124', '0.0232']
+12:00:34 [SIGMA_PLUS] step 500 t=23.3m | train spec 0.0326 map 0.0838 del 9.53e-02 | VAL spec 0.0714 map 0.1059 | gP0 49.98 noise -40.0dB seed -23.8dB pjit 0.043 |g| 6.91e+00 skipped 0 tech ['0.0669', '0.0714', '0.121', '0.0123', '0.0206']
+12:02:45 [SIGMA_PLUS] step 550 t=25.5m | train spec 0.0332 map 0.0826 del 9.70e-02 | VAL spec 0.0705 map 0.1061 | gP0 49.97 noise -39.9dB seed -23.8dB pjit 0.043 |g| 4.42e+00 skipped 0 tech ['0.0641', '0.0773', '0.116', '0.0135', '0.0218']
+12:04:55 [SIGMA_PLUS] step 600 t=27.7m | train spec 0.0322 map 0.0816 del 9.65e-02 | VAL spec 0.0708 map 0.1051 | gP0 50.04 noise -40.0dB seed -23.9dB pjit 0.043 |g| 4.88e+00 skipped 0 tech ['0.0678', '0.0805', '0.122', '0.0123', '0.0235']
+12:07:06 [SIGMA_PLUS] step 650 t=29.9m | train spec 0.0312 map 0.0796 del 9.97e-02 | VAL spec 0.0709 map 0.1058 | gP0 50.00 noise -40.0dB seed -23.8dB pjit 0.043 |g| 4.63e+00 skipped 0 tech ['0.0599', '0.0802', '0.124', '0.0126', '0.0239']
+12:09:23 [SIGMA_PLUS] step 700 t=32.1m | train spec 0.0292 map 0.0766 del 9.95e-02 | VAL spec 0.0706 map 0.1057 | gP0 50.01 noise -40.1dB seed -23.9dB pjit 0.043 |g| 4.57e+00 skipped 0 tech ['0.0643', '0.0815', '0.117', '0.0124', '0.0238']
+12:11:34 [SIGMA_PLUS] step 750 t=34.3m | train spec 0.0295 map 0.0749 del 1.01e-01 | VAL spec 0.0711 map 0.1060 | gP0 49.93 noise -40.0dB seed -23.9dB pjit 0.042 |g| 1.18e+01 skipped 0 tech ['0.0638', '0.0837', '0.116', '0.0127', '0.0234']
+12:14:12 [SIGMA_PLUS] step 800 t=36.5m | train spec 0.0271 map 0.0726 del 1.02e-01 | VAL spec 0.0711 map 0.1058 | gP0 49.91 noise -40.1dB seed -24.0dB pjit 0.042 |g| 3.77e+00 skipped 0 tech ['0.0668', '0.0813', '0.122', '0.0124', '0.0245']
+12:24:31 [SIGMA_PLUS] step 850 t=46.9m | train spec 0.0270 map 0.0713 del 1.03e-01 | VAL spec 0.0736 map 0.1054 | gP0 50.09 noise -40.0dB seed -24.0dB pjit 0.042 |g| 5.43e+00 skipped 0 tech ['0.0668', '0.0824', '0.125', '0.013', '0.0236']
+12:35:00 [SIGMA_PLUS] step 900 t=57.4m | train spec 0.0260 map 0.0713 del 1.03e-01 | VAL spec 0.0709 map 0.1055 | gP0 49.97 noise -40.1dB seed -24.0dB pjit 0.042 |g| 5.44e+00 skipped 0 tech ['0.0676', '0.078', '0.12', '0.0125', '0.0236']
+12:37:36 [SIGMA_PLUS] step 911 t=60.1m | train spec 0.0219 map 0.0672 del 1.00e-01 | VAL spec 0.0710 map 0.1055 | gP0 49.98 noise -40.1dB seed -24.0dB pjit 0.042 |g| 5.77e+00 skipped 0 tech ['0.0677', '0.079', '0.119', '0.0126', '0.0236']
+12:40:22 [SIGMA_PLUS] FINAL best step 600/911: VAL spec 0.0708 map 0.1051 | grad median 4.96 >1e3 0.0% | chaos 2.90

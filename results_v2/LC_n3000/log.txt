@@ -1,0 +1,18 @@
+02:38:17 [LC_n3000] init from C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\results_v2\checkpoints\A_fix_best.pt (step 1400); new params: 415 tensors ['c_wr', 'c_wi', 'c_rho']
+02:38:17 [LC_n3000] variant=ABC budget=240.0min steps=3600 B=4 shots=256 layers=154 dz=2.50m del_lambda=0.1 seed=0 train=train_n3000 (2989 cases) det_shift=+0.800 (trainable=False) edge=True stages=[{'frac': 1.0, 'groups': ['calib', 'corr', 'branch', 'free'], 'w_map': 1.0, 'desc': 'A + cone branch + free filters (+DEL)'}] 
+02:38:17 [LC_n3000] -> stage 0: {'frac': 1.0, 'groups': ['calib', 'corr', 'branch', 'free'], 'w_map': 1.0, 'desc': 'A + cone branch + free filters (+DEL)'}
+02:44:28 [LC_n3000] step 300 t=6.1m stage 0 | train spec 0.0788 map 0.1024 del 2.38e-02 | VAL spec 0.0794 map 0.1048 | DELmon 8.21e-02 | gP0 46.62 noise -36.3dB seed -23.5dB det 0.381 dnoise 2.05e-02 pjit 4.71e-02 shift +0.800 |g| 6.76e+00
+02:50:11 [LC_n3000] step 600 t=11.8m stage 0 | train spec 0.0737 map 0.1015 del 4.03e-02 | VAL spec 0.0723 map 0.1043 | DELmon 1.91e-01 | gP0 47.11 noise -36.7dB seed -23.4dB det 0.387 dnoise 1.88e-02 pjit 4.71e-02 shift +0.800 |g| 3.51e+00
+02:55:57 [LC_n3000] step 900 t=17.6m stage 0 | train spec 0.0692 map 0.1017 del 5.24e-02 | VAL spec 0.0705 map 0.1035 | DELmon 6.45e-01 | gP0 48.32 noise -37.5dB seed -23.6dB det 0.397 dnoise 1.94e-02 pjit 4.74e-02 shift +0.800 |g| 3.48e+00
+03:01:42 [LC_n3000] step 1200 t=23.3m stage 0 | train spec 0.0717 map 0.1006 del 4.99e-02 | VAL spec 0.0774 map 0.1033 | DELmon 4.67e-02 | gP0 52.23 noise -37.6dB seed -23.0dB det 0.385 dnoise 1.76e-02 pjit 4.69e-02 shift +0.800 |g| 3.78e+01
+03:07:28 [LC_n3000] step 1500 t=29.1m stage 0 | train spec 0.0692 map 0.1022 del 8.41e-02 | VAL spec 0.0744 map 0.1028 | DELmon 2.02e-02 | gP0 51.92 noise -37.6dB seed -23.2dB det 0.385 dnoise 1.73e-02 pjit 4.68e-02 shift +0.800 |g| 1.43e+01
+03:08:18 [LC_n3000] checkpoint saved (step 1544)
+03:13:14 [LC_n3000] step 1800 t=34.9m stage 0 | train spec 0.0670 map 0.1008 del 7.16e-02 | VAL spec 0.0697 map 0.1026 | DELmon 2.64e-02 | gP0 50.61 noise -37.5dB seed -23.3dB det 0.387 dnoise 1.84e-02 pjit 4.68e-02 shift +0.800 |g| 1.14e+01
+03:19:24 [LC_n3000] step 2100 t=41.0m stage 0 | train spec 0.0651 map 0.0997 del 7.80e-02 | VAL spec 0.0711 map 0.1023 | DELmon 1.38e-01 | gP0 50.64 noise -37.7dB seed -23.6dB det 0.382 dnoise 1.76e-02 pjit 4.68e-02 shift +0.800 |g| 5.41e+00
+03:26:00 [LC_n3000] step 2400 t=47.6m stage 0 | train spec 0.0634 map 0.1002 del 7.24e-02 | VAL spec 0.0664 map 0.1017 | DELmon 2.15e-01 | gP0 51.04 noise -38.1dB seed -24.0dB det 0.385 dnoise 1.84e-02 pjit 4.69e-02 shift +0.800 |g| 2.87e+00
+03:32:12 [LC_n3000] step 2700 t=53.8m stage 0 | train spec 0.0644 map 0.0993 del 6.45e-02 | VAL spec 0.0659 map 0.1016 | DELmon 1.63e-01 | gP0 51.74 noise -38.3dB seed -24.5dB det 0.391 dnoise 1.66e-02 pjit 4.75e-02 shift +0.800 |g| 3.55e+00
+03:38:19 [LC_n3000] checkpoint saved (step 2998)
+03:38:27 [LC_n3000] step 3000 t=60.1m stage 0 | train spec 0.0624 map 0.0986 del 6.06e-02 | VAL spec 0.0617 map 0.1008 | DELmon 2.90e-01 | gP0 52.45 noise -38.6dB seed -24.9dB det 0.393 dnoise 1.68e-02 pjit 4.73e-02 shift +0.800 |g| 1.43e+00
+03:44:40 [LC_n3000] step 3300 t=66.3m stage 0 | train spec 0.0590 map 0.0980 del 5.75e-02 | VAL spec 0.0614 map 0.1004 | DELmon 3.05e-01 | gP0 52.61 noise -39.0dB seed -25.1dB det 0.389 dnoise 1.72e-02 pjit 4.73e-02 shift +0.800 |g| 7.32e+00
+03:50:52 [LC_n3000] step 3600 t=72.5m stage 0 | train spec 0.0565 map 0.0979 del 5.43e-02 | VAL spec 0.0583 map 0.0998 | DELmon 2.58e-01 | gP0 52.61 noise -39.1dB seed -25.3dB det 0.386 dnoise 1.80e-02 pjit 4.74e-02 shift +0.800 |g| 5.21e+00
+03:51:05 [LC_n3000] FINAL (best step 3600, 1024 shots): VAL spec 0.0584 map 0.0987 | test locked

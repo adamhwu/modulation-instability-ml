@@ -1,0 +1,26 @@
+﻿usable non-band pool cases: 43189 | RMS spectrum 0.1813 | RMS about the pool mean 0.081
+additive drift, kernel sd    50 cases: leave-one-out mean squared residual 0.006343 (global mean: 0.006559)
+additive drift, kernel sd   100 cases: leave-one-out mean squared residual 0.006381 (global mean: 0.006559)
+additive drift, kernel sd   200 cases: leave-one-out mean squared residual 0.006402 (global mean: 0.006559)
+additive drift, kernel sd   400 cases: leave-one-out mean squared residual 0.006399 (global mean: 0.006559)
+additive drift, kernel sd   800 cases: leave-one-out mean squared residual 0.006398 (global mean: 0.006559)
+additive drift, kernel sd  1600 cases: leave-one-out mean squared residual 0.006400 (global mean: 0.006559)
+additive drift, kernel sd  3200 cases: leave-one-out mean squared residual 0.006409 (global mean: 0.006559)
+gain+offset drift, kernel sd   100: gain sd 0.0243, offset sd 0.447 px (range -1.03..+0.82); mean-part corrected residual 0.006433
+gain+offset drift, kernel sd   200: gain sd 0.0234, offset sd 0.443 px (range -0.89..+0.77); mean-part corrected residual 0.006440
+gain+offset drift, kernel sd   400: gain sd 0.0229, offset sd 0.440 px (range -0.82..+0.72); mean-part corrected residual 0.006441
+gain+offset drift, kernel sd   800: gain sd 0.0223, offset sd 0.435 px (range -0.78..+0.64); mean-part corrected residual 0.006442
+gain+offset drift, kernel sd  1600: gain sd 0.0208, offset sd 0.426 px (range -0.75..+0.57); mean-part corrected residual 0.006443
+after undoing gain+offset drift: RMS about the mean 0.0801706861372245
+pairs within (0.1, 0.6) : 144613
+[raw] floor by radius: 0.1nm_0.6rad: 0.0447 [0.0444, 0.0450] (n=144613, raw diff/sqrt2 0.0486) | 0.06nm_0.4rad: 0.0442 [0.0435, 0.0450] (n=23634, raw diff/sqrt2 0.0462) | 0.04nm_0.25rad: 0.0440 [0.0424, 0.0460] (n=4120, raw diff/sqrt2 0.0451)
+[raw] floor by acquisition separation [0, 150, 500, 1500, 5000, 15000, 60000]: 0.0315 0.0345 0.0348 0.0369 0.0426 0.0469  (pairs per bin [105, 271, 807, 2618, 6474, 13359])
+[additive] floor by radius: 0.1nm_0.6rad: 0.0423 [0.0419, 0.0426] (n=144613, raw diff/sqrt2 0.0464) | 0.06nm_0.4rad: 0.0418 [0.0411, 0.0425] (n=23634, raw diff/sqrt2 0.0438) | 0.04nm_0.25rad: 0.0413 [0.0397, 0.0430] (n=4120, raw diff/sqrt2 0.0426)
+[additive] floor by acquisition separation [0, 150, 500, 1500, 5000, 15000, 60000]: 0.0301 0.0337 0.0341 0.0357 0.0406 0.0439  (pairs per bin [105, 271, 807, 2618, 6474, 13359])
+[gain_offset] floor by radius: 0.1nm_0.6rad: 0.0407 [0.0404, 0.0410] (n=144613, raw diff/sqrt2 0.0450) | 0.06nm_0.4rad: 0.0402 [0.0394, 0.0409] (n=23634, raw diff/sqrt2 0.0424) | 0.04nm_0.25rad: 0.0400 [0.0385, 0.0417] (n=4120, raw diff/sqrt2 0.0410)
+[gain_offset] floor by acquisition separation [0, 150, 500, 1500, 5000, 15000, 60000]: 0.0313 0.0339 0.0344 0.0360 0.0401 0.0415  (pairs per bin [105, 271, 807, 2618, 6474, 13359])
+[pair_shift_level] floor by radius: 0.1nm_0.6rad: 0.0337 [0.0334, 0.0340] (n=144613, raw diff/sqrt2 0.0381) | 0.06nm_0.4rad: 0.0335 [0.0328, 0.0343] (n=23634, raw diff/sqrt2 0.0354) | 0.04nm_0.25rad: 0.0334 [0.0319, 0.0352] (n=4120, raw diff/sqrt2 0.0343)
+[pair_shift_level] floor by acquisition separation [0, 150, 500, 1500, 5000, 15000, 60000]: 0.0246 0.0267 0.0274 0.0289 0.0332 0.0350  (pairs per bin [105, 271, 807, 2618, 6474, 13359])
+pair-fitted shift RMS (px) by separation: [0.597, 0.635, 0.655, 0.701, 0.819, 1.044]
+pair-fitted level RMS by separation:    [0.0916, 0.1149, 0.1102, 0.1131, 0.1284, 0.1295]
+done in 2.2 min

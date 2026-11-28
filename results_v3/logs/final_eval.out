@@ -1,0 +1,40 @@
+[ABC_s0] test shots 256: map 0.1010 spec 0.0693 (8s)
+[ABC_s0] test shots 1024: map 0.0974 spec 0.0691 (23s)
+[ABC_s0] test shots 2048: map 0.0969 spec 0.0691 (23s)
+[ABC_s0] test shots 4096: map 0.0965 spec 0.0691 (48s)
+[ABC_s0] map fit {'e0': 0.09627432662259701, 'c': 0.23764801177966077, 'e0_noise_corrected': 0.094935483180076}  spec fit {'e0': 0.06908339314239366, 'c': 0.005914921512505671, 'e0_noise_corrected': 0.06720502368176447}
+[ABC_s1] test shots 256: map 0.1007 spec 0.0694 (8s)
+[ABC_s1] test shots 1024: map 0.0972 spec 0.0691 (24s)
+[ABC_s1] test shots 2048: map 0.0967 spec 0.0689 (23s)
+[ABC_s1] test shots 4096: map 0.0964 spec 0.0691 (48s)
+[ABC_s1] map fit {'e0': 0.09608211310323145, 'c': 0.23059468393247315, 'e0_noise_corrected': 0.09474055339917621}  spec fit {'e0': 0.0689554545721684, 'c': 0.016766522462913942, 'e0_noise_corrected': 0.06707350233329387}
+[ABC_s2] test shots 256: map 0.1008 spec 0.0669 (7s)
+[ABC_s2] test shots 1024: map 0.0973 spec 0.0667 (23s)
+[ABC_s2] test shots 2048: map 0.0967 spec 0.0665 (23s)
+[ABC_s2] test shots 4096: map 0.0964 spec 0.0665 (48s)
+[ABC_s2] map fit {'e0': 0.09609047035739582, 'c': 0.23542803410253366, 'e0_noise_corrected': 0.0947490289844997}  spec fit {'e0': 0.06648200526443827, 'c': 0.015992200355301862, 'e0_noise_corrected': 0.06452795536804802}
+{
+ "map_e0_mean": 0.09614897002774142,
+ "map_e0_std": 0.0001086423850512875,
+ "map_e0_noise_corrected_mean": 0.0948083551879173,
+ "spec_e0_mean": 0.06817361765966677,
+ "spec_e0_std": 0.0014663752729795517,
+ "data_floor": 0.016,
+ "map_rmse_by_shots": {
+  "256": 0.10080496145792127,
+  "1024": 0.09729802360485935,
+  "2048": 0.09678671260674794,
+  "4096": 0.0964331974585851
+ },
+ "spec_rmse_by_shots": {
+  "256": 0.0685427745334229,
+  "1024": 0.06828716424050985,
+  "2048": 0.06816205630699794,
+  "4096": 0.06823398421208064
+ }
+}
+LNA {'test_spec_rmse': 0.1348, 'test_map_rmse': 0.1133, 'test_spec_rmse_mc2048': 0.1559, 'test_map_rmse_mc2048': 0.114}
+MC65 {'test_spec_rmse_65': 0.0696, 'test_map_rmse_65': 0.1145, 'test_spec_rmse_2048': 0.0691, 'test_map_rmse_2048': 0.0976, 'test_spec_rmse': 0.0691, 'test_map_rmse': 0.0976}
+SIGMA {'test_spec_rmse': 0.0702, 'test_map_rmse': 0.1006, 'test_spec_rmse_mc2048': 0.069, 'test_map_rmse_mc2048': 0.0956}
+SIGMA_3K {'test_spec_rmse': 0.0588, 'test_map_rmse': 0.0974, 'test_spec_rmse_mc2048': 0.0617, 'test_map_rmse_mc2048': 0.0957}
+SIGMA_PLUS {'test_spec_rmse': 0.0709, 'test_map_rmse': 0.1003, 'test_spec_rmse_mc2048': 0.0698, 'test_map_rmse_mc2048': 0.0963}

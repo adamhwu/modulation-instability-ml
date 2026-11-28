@@ -1,0 +1,45 @@
+23:48:42 runner start, deadline 2026-11-16 07:25:00
+23:50:12 START 010_cache.cmd (try 1): python src/v9_common.py W_s0 J_s0 JS_s0
+00:04:29 DONE  010_cache.cmd in 14.3 min
+00:04:29 START 020_br_P_s0_sum_seeds.cmd (try 1): python src/v9_bridge.py --run P_s0 --variant sum_seeds --seeds 0 1 2
+00:06:57 DONE  020_br_P_s0_sum_seeds.cmd in 2.5 min
+00:06:57 START 021_br_P_s0_sum_seeds_dr.cmd (try 1): python src/v9_bridge.py --run P_s0 --variant sum_seeds --seeds 0 1 2 --drift
+00:10:03 DONE  021_br_P_s0_sum_seeds_dr.cmd in 3.1 min
+00:10:03 START 022_br_P_s0_llt_seeds.cmd (try 1): python src/v9_bridge.py --run P_s0 --variant llt_seeds --seeds 0 1 2
+00:12:23 DONE  022_br_P_s0_llt_seeds.cmd in 2.3 min
+00:12:23 START 023_br_P_s0_llt_seeds_dr.cmd (try 1): python src/v9_bridge.py --run P_s0 --variant llt_seeds --seeds 0 1 2 --drift
+00:14:55 DONE  023_br_P_s0_llt_seeds_dr.cmd in 2.5 min
+00:14:55 START 024_br_W_s0_sum_seeds.cmd (try 1): python src/v9_bridge.py --run W_s0 --variant sum_seeds --seeds 0 1 2
+00:17:23 DONE  024_br_W_s0_sum_seeds.cmd in 2.5 min
+00:17:23 START 025_br_W_s0_sum_seeds_dr.cmd (try 1): python src/v9_bridge.py --run W_s0 --variant sum_seeds --seeds 0 1 2 --drift
+00:19:57 DONE  025_br_W_s0_sum_seeds_dr.cmd in 2.6 min
+00:19:57 START 028_br_J_s0_sum_seeds.cmd (try 1): python src/v9_bridge.py --run J_s0 --variant sum_seeds --seeds 0 1 2
+00:22:29 DONE  028_br_J_s0_sum_seeds.cmd in 2.5 min
+00:22:29 START 029_br_J_s0_sum_seeds_dr.cmd (try 1): python src/v9_bridge.py --run J_s0 --variant sum_seeds --seeds 0 1 2 --drift
+00:25:39 DONE  029_br_J_s0_sum_seeds_dr.cmd in 3.2 min
+00:25:39 START 032_br8_W_s0.cmd (try 1): python src/v9_bridge.py --run W_s0 --variant sum_seeds --seeds 3 4 5 6 7
+00:29:54 DONE  032_br8_W_s0.cmd in 4.3 min
+00:29:54 START 033_br8_W_s0_dr.cmd (try 1): python src/v9_bridge.py --run W_s0 --variant sum_seeds --seeds 3 4 5 6 7 --drift
+00:35:49 DONE  033_br8_W_s0_dr.cmd in 5.9 min
+00:35:49 START 040_chain.cmd (try 1): python src/v9_chain.py
+02:26:22 DONE  040_chain.cmd in 110.5 min
+02:26:22 START 0405_control.cmd (try 1): python src/train_v7.py --name S1c_s0 --arm V9 --init S1_s0 --loss-arm WS --opts branch --steps 4000
+02:53:26 DONE  0405_control.cmd in 27.1 min
+02:53:26 START 0406_long.cmd (try 1): python src/v9_post.py long
+03:21:01 DONE  0406_long.cmd in 27.6 min
+03:21:01 START 041_heads_final.cmd (try 1): python src/v9_post.py heads
+03:41:22 DONE  041_heads_final.cmd in 20.4 min
+03:41:22 START 0425_seed2.cmd (try 1): python src/v9_post.py seeds 2
+04:36:21 DONE  0425_seed2.cmd in 55.0 min
+04:36:21 START 042_seeds.cmd (try 1): python src/v9_post.py seeds 1
+05:30:40 DONE  042_seeds.cmd in 54.3 min
+05:30:40 START 0430_opt_t6k.cmd (try 1): python src/v9_post.py t6k
+05:58:23 DONE  0430_opt_t6k.cmd in 27.7 min
+05:58:23 START 050_mkfinal.cmd (try 1): python src/v9_post.py mkfinal S4_s0
+05:58:26 DONE  050_mkfinal.cmd in 0.0 min
+05:58:26 START 060_final.cmd (try 1): python src/v9_final.py
+06:21:41 DONE  060_final.cmd in 23.2 min
+06:21:41 START 070_analyze.cmd (try 1): python src/v9_analyze.py
+06:21:46 DONE  070_analyze.cmd in 0.1 min
+06:24:16 STOP file found
+06:24:16 runner exit

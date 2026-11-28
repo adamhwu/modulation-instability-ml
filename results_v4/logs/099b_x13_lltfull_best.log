@@ -1,0 +1,31 @@
+
+===== 2026-11-11 03:25:13 try 1: python src/v4_p1.py --kind llt --n full --k 82 --sym --use-idx --tag _k82_sym_idx
+C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v4_p1.py:124: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  mp = torch.from_numpy(np.asarray(pool["r"])).to(DEV)
+[llt_nfull_s0_k82_sym_idx] train cases 59700 steps 30000 bs 256
+  step 0 val spec 0.0847 map 0.0987 (0.0 min)
+  step 5000 val spec 0.0394 map 0.0643 (0.7 min)
+  step 10000 val spec 0.0407 map 0.0649 (1.5 min)
+  step 15000 val spec 0.0415 map 0.0661 (2.2 min)
+  step 20000 val spec 0.0422 map 0.0656 (3.0 min)
+  step 25000 val spec 0.0429 map 0.0661 (3.7 min)
+  step 30000 val spec 0.0433 map 0.0660 (4.4 min)
+[llt_nfull_s0_k82_sym_idx] VAL spec 0.0380 map 0.0641 | map VRMSE 0.606 skill 0.579 valid 1.00 | 4.4 min
+[llt_nfull_s1_k82_sym_idx] train cases 59700 steps 30000 bs 256
+  step 0 val spec 0.0847 map 0.0987 (0.0 min)
+  step 5000 val spec 0.0393 map 0.0646 (0.7 min)
+  step 10000 val spec 0.0387 map 0.0643 (1.5 min)
+  step 15000 val spec 0.0395 map 0.0647 (2.2 min)
+  step 20000 val spec 0.0408 map 0.0652 (3.0 min)
+  step 25000 val spec 0.0419 map 0.0654 (3.7 min)
+  step 30000 val spec 0.0419 map 0.0654 (4.4 min)
+[llt_nfull_s1_k82_sym_idx] VAL spec 0.0371 map 0.0640 | map VRMSE 0.600 skill 0.580 valid 1.00 | 4.4 min
+[llt_nfull_s2_k82_sym_idx] train cases 59700 steps 30000 bs 256
+  step 0 val spec 0.0847 map 0.0987 (0.0 min)
+  step 5000 val spec 0.0396 map 0.0660 (0.7 min)
+  step 10000 val spec 0.0398 map 0.0653 (1.5 min)
+  step 15000 val spec 0.0389 map 0.0657 (2.2 min)
+  step 20000 val spec 0.0414 map 0.0657 (2.9 min)
+  step 25000 val spec 0.0423 map 0.0666 (3.7 min)
+  step 30000 val spec 0.0423 map 0.0667 (4.4 min)
+[llt_nfull_s2_k82_sym_idx] VAL spec 0.0376 map 0.0643 | map VRMSE 0.605 skill 0.577 valid 1.00 | 4.4 min

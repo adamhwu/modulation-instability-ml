@@ -1,0 +1,37 @@
+
+===== 2026-11-21 12:35:33 try 1: python src/v12_bridge_r0.py
+[L1_s0] 0/15000 | 0.0 min
+[L1_s0] 2000/15000 | 4.2 min
+[L1_s0] 4000/15000 | 8.7 min
+[L1_s0] 6000/15000 | 13.4 min
+[L1_s0] 8000/15000 | 18.2 min
+[L1_s0] 10000/15000 | 22.7 min
+[L1_s0] 12000/15000 | 27.2 min
+[L1_s0] 14000/15000 | 31.6 min
+[L1_s0] done in 33.9 min
+[W_s0] 0/15000 | 0.0 min
+[W_s0] 2000/15000 | 4.6 min
+[W_s0] 4000/15000 | 9.0 min
+[W_s0] 6000/15000 | 13.5 min
+[W_s0] 8000/15000 | 18.1 min
+[W_s0] 10000/15000 | 22.6 min
+[W_s0] 12000/15000 | 27.1 min
+[W_s0] 14000/15000 | 31.6 min
+[W_s0] done in 33.9 min
+head sum_seeds__W_s0__h0
+head sum_seeds__W_s0__h1
+head sum_seeds__W_s0__h2
+head sum_seeds__W_s0__h3
+head sum_seeds__W_s0__h4
+head sum_seeds__W_s0__h5
+head sum_seeds__W_s0__h6
+head sum_seeds__W_s0__h7
+head sum_seeds__L1_s0__h0
+head sum_seeds__L1_s0__h1
+head sum_seeds__L1_s0__h2
+head sum_seeds__L1_s0__h3
+head sum_seeds__L1_s0__h4
+head sum_seeds__L1_s0__h5
+head sum_seeds__L1_s0__h6
+head sum_seeds__L1_s0__h7
+bridge predictions written

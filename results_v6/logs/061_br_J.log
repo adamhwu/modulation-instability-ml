@@ -1,0 +1,3 @@
+
+===== 2026-11-13 06:42:34 try 1: python src/v6_bridge.py --physics J --variant sum_seeds --seeds 0
+[sum_seeds__J_s0] VAL(non-band) spec 0.0556 map 0.0854 skill +0.289 valid 1.00 | physics alone 0.1203 / 0.1114 | best step 750, stopped 6750 | 1.0 min | a mean 0.518

@@ -1,0 +1,29 @@
+
+===== 2026-11-16 21:26:27 try 1: python src/v10_final.py
+K12                                test 0.0566 / 0.0890 skill +0.103 | band 0.0567 / 0.0820 skill +0.131
+K39                                test 0.0561 / 0.0879 skill +0.125 | band 0.0568 / 0.0815 skill +0.143
+RF                                 test 0.0556 / 0.0877 skill +0.129 | band 0.0566 / 0.0811 skill +0.150
+S1a                                test 0.0550 / 0.0850 skill +0.182 | band 0.0572 / 0.0795 skill +0.183
+S1b                                test 0.0549 / 0.0856 skill +0.171 | band 0.0565 / 0.0800 skill +0.174
+S1d                                test 0.0555 / 0.0854 skill +0.175 | band 0.0577 / 0.0797 skill +0.179
+S2_D1                              test 0.0531 / 0.0827 skill +0.225 | band 0.0572 / 0.0786 skill +0.203
+S2_D2                              test 0.0545 / 0.0830 skill +0.220 | band 0.0583 / 0.0787 skill +0.200
+S2_D2__diag                        test 0.0487 / 0.0818 skill +0.243 | band 0.0528 / 0.0777 skill +0.220
+S2_ctl                             test 0.0529 / 0.0828 skill +0.224 | band 0.0572 / 0.0786 skill +0.201
+A1                                 test 0.0532 / 0.0828 skill +0.224 | band 0.0571 / 0.0785 skill +0.204
+A2                                 test 0.0551 / 0.0859 skill +0.164 | band 0.0571 / 0.0800 skill +0.173
+A3_reg                             test 0.0535 / 0.0862 skill +0.159 | band 0.0555 / 0.0802 skill +0.168
+A3_uni                             test 0.0534 / 0.0851 skill +0.180 | band 0.0545 / 0.0793 skill +0.188
+S3_s0                              test 0.0531 / 0.0832 skill +0.216 | band 0.0573 / 0.0788 skill +0.198
+S3_s1                              test 0.0537 / 0.0828 skill +0.224 | band 0.0572 / 0.0785 skill +0.204
+B                                  test 0.0531 / 0.0854 skill +0.174 | band 0.0553 / 0.0795 skill +0.183
+D_ens                              test 0.0535 / 0.0858 skill +0.166 | band 0.0544 / 0.0795 skill +0.184
+[cache V10_S1c] test: 200 cases
+[cache V10_S1c] band: 1000 cases
+V10_S1c                            test 0.0547 / 0.0865 skill +0.153 | band 0.0558 / 0.0802 skill +0.170
+L1_s0                              test 0.0498 / 0.0828 skill +0.225 | band 0.0542 / 0.0791 skill +0.193
+v9_bridge_16heads                  test 0.0495 / 0.0769 skill +0.330 | band 0.0543 / 0.0755 skill +0.265
+v5_llt_s0                          test 0.0603 / 0.0818 skill +0.242 | band 0.0685 / 0.0807 skill +0.159
+v5_llt_s1                          test 0.0593 / 0.0821 skill +0.237 | band 0.0686 / 0.0830 skill +0.111
+v5_llt_s2                          test 0.0594 / 0.0806 skill +0.264 | band 0.0704 / 0.0820 skill +0.131
+FINAL scoring done: 24 entries in 9.4 min; failed: []

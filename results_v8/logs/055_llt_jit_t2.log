@@ -1,0 +1,19 @@
+
+===== 2026-11-15 19:46:40 try 1: python src/v8_llt_jit.py --drift 0 --modes meas_t2 own_t2 bridge_t2
+C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v8_llt_jit.py:134: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  valid=met["map_valid_frac"], pattern_corr=dc["corr"], size=dc["size"], t=float(torch.exp(c.lt)), t2=float(torch.exp(c.lt2)), s0=float(torch.exp(c.ls0)), minutes=(time.time() - t0) / 60)
+[meas_t2_s0            ] VAL spec 0.0558 map 0.0793 skill +0.386 pattern corr +0.617 valid 1.00 | best step 750 | t 2.81 t2 0.18 s0 0.022 | 0.8 min
+[meas_t2_s1            ] VAL spec 0.0555 map 0.0780 skill +0.407 pattern corr +0.633 valid 1.00 | best step 750 | t 2.79 t2 0.18 s0 0.022 | 0.8 min
+[meas_t2_s2            ] VAL spec 0.0573 map 0.0790 skill +0.391 pattern corr +0.628 valid 1.00 | best step 1000 | t 2.99 t2 0.22 s0 0.021 | 0.8 min
+[own_t2_s0             ] VAL spec 0.0558 map 0.0861 skill +0.276 pattern corr +0.528 valid 1.00 | best step 750 | t 2.13 t2 0.11 s0 0.029 | 0.9 min
+[own_t2_s1             ] VAL spec 0.0553 map 0.0856 skill +0.285 pattern corr +0.537 valid 1.00 | best step 750 | t 2.09 t2 0.11 s0 0.030 | 0.9 min
+[own_t2_s2             ] VAL spec 0.0572 map 0.0864 skill +0.271 pattern corr +0.534 valid 1.00 | best step 1000 | t 2.03 t2 0.10 s0 0.032 | 0.9 min
+[bridge_t2_s0          ] VAL spec 0.0548 map 0.0867 skill +0.266 pattern corr +0.511 valid 1.00 | best step 750 | t 1.88 t2 0.10 s0 0.032 | 0.9 min
+[bridge_t2_s1          ] VAL spec 0.0560 map 0.0865 skill +0.271 pattern corr +0.518 valid 1.00 | best step 750 | t 1.88 t2 0.10 s0 0.032 | 0.9 min
+[bridge_t2_s2          ] VAL spec 0.0575 map 0.0863 skill +0.274 pattern corr +0.527 valid 1.00 | best step 2000 | t 1.67 t2 0.09 s0 0.037 | 0.9 min
+
+mode (3-seed mean)            val spec   val map   map skill   pattern corr
+meas_t2                      0.0562     0.0788    +0.394       +0.626   (n=3)
+own_t2                       0.0561     0.0861    +0.278       +0.533   (n=3)
+bridge_t2                    0.0561     0.0865    +0.270       +0.519   (n=3)

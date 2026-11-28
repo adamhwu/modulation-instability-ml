@@ -1,0 +1,1 @@
+[mlp_s1] n_train=300 seed=1 VAL spec 0.0802 map 0.0963 | test locked

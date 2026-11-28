@@ -1,0 +1,7 @@
+[S3] spectrum basis cover (10 comp) 0.930 | map basis cover (20 comp, own residuals) 0.358
+14:36:41 r2_S3_knn+gbt_G1_random: spectrum R2 +0.1795 [+0.173, +0.186] | map R2 +0.0743 [+0.073, +0.076] (subspace +0.207) | 49 s
+14:38:10 r2_S3_knn+gbt_G2_random: spectrum R2 +0.2268 [+0.219, +0.234] | map R2 +0.0787 [+0.077, +0.080] (subspace +0.220) | 90 s
+14:39:24 r2_S3_knn+gbt_G3_random: spectrum R2 +0.2219 [+0.215, +0.228] | map R2 +0.0778 [+0.076, +0.079] (subspace +0.217) | 74 s
+14:41:38 r2_S3_knn+gbt_G4_random: spectrum R2 +0.2999 [+0.291, +0.307] | map R2 +0.0888 [+0.087, +0.091] (subspace +0.248) | 133 s
+14:44:00 r2_S3_knn+gbt_G4w_random: spectrum R2 +0.3425 [+0.332, +0.350] | map R2 +0.0951 [+0.094, +0.097] (subspace +0.266) | 142 s
+14:46:58 r2_S3_knn+gbt_G5_random: spectrum R2 +0.5055 [+0.484, +0.522] | map R2 +0.1083 [+0.106, +0.110] (subspace +0.302) | 178 s

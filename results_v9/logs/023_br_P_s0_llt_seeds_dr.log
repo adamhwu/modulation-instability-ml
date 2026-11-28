@@ -1,0 +1,5 @@
+
+===== 2026-11-16 00:12:23 try 1: python src/v9_bridge.py --run P_s0 --variant llt_seeds --seeds 0 1 2 --drift
+[llt_seeds_dr__P_s0__h0] VAL spec 0.0548 map 0.0851 skill +0.293 | aligned 0.0507 / 0.0862 | pattern 0.542 | best step 750 | 0.8 min
+[llt_seeds_dr__P_s0__h1] VAL spec 0.0557 map 0.0847 skill +0.301 | aligned 0.0514 / 0.0852 | pattern 0.545 | best step 750 | 0.8 min
+[llt_seeds_dr__P_s0__h2] VAL spec 0.0563 map 0.0847 skill +0.299 | aligned 0.0521 / 0.0859 | pattern 0.561 | best step 1500 | 0.9 min

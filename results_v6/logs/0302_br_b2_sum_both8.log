@@ -1,0 +1,5 @@
+
+===== 2026-11-13 00:54:51 try 1: python src/v6_bridge.py --physics b2 --variant sum_both8
+[sum_both8__b2_s0] VAL(non-band) spec 0.0560 map 0.0896 skill +0.217 valid 1.00 | physics alone 0.0660 / 0.1040 | best step 250, stopped 6250 | 0.9 min | a mean 0.483
+[sum_both8__b2_s1] VAL(non-band) spec 0.0551 map 0.0902 skill +0.206 valid 1.00 | physics alone 0.0613 / 0.1027 | best step 500, stopped 6500 | 0.9 min | a mean 0.463
+[sum_both8__b2_s2] VAL(non-band) spec 0.0554 map 0.0892 skill +0.223 valid 1.00 | physics alone 0.0617 / 0.1026 | best step 250, stopped 6250 | 0.9 min | a mean 0.522

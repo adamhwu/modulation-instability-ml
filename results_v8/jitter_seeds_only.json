@@ -1,0 +1,20 @@
+{
+ "all pairs": {
+  "n": 2081,
+  "own_spectrum": 0.4949382293642351,
+  "partner_spectrum": 0.2967339733508647,
+  "partner_map": 0.5553834071505284
+ },
+ "pairs within 3,000 cases in time": {
+  "n": 225,
+  "own_spectrum": 0.46926308146812046,
+  "partner_spectrum": 0.34509091804935427,
+  "partner_map": 0.6546133116839533
+ },
+ "pairs more than 20,000 cases apart": {
+  "n": 908,
+  "own_spectrum": 0.5114561790688904,
+  "partner_spectrum": 0.27229650134065764,
+  "partner_map": 0.5074895612823253
+ }
+}

@@ -1,0 +1,33 @@
+14:17:06 [a_s0] {'name': 'a_s0', 'arm': 'a', 'seed': 0, 'steps': 3000, 'B': 4, 'shots': 256, 'train': 'train', 'kappa': 0.1, 'warm': 300, 'eval_every': 100, 'smoke': False, 'split_bounds': '', 'cons_mode': 'shot', 'noise_init': 'v2', 'ckpt': False} | arm a routes [77] sub-steps [77] shared False gates False no_dl False split [] | train shots 256 | params 2264663 | gP0_ref 49.99 | log_scale 0.529 bg -0.1020
+14:17:07 [a_s0] step 0 | VAL spec 0.1173 map 0.1354
+14:17:27 [a_s0] step 100 t=0.3m (0.20s/step) | train spec 0.0927 map 0.1300 del 1.04e-03 | VAL spec 0.0835 map 0.1230 | gP0 49.81 noise -33.6dB seed -25.8dB |g| 9.77e-02 skip 0
+14:17:48 [a_s0] step 200 t=0.7m (0.20s/step) | train spec 0.0836 map 0.1117 del 1.28e-03 | VAL spec 0.0834 map 0.1115 | gP0 49.95 noise -32.4dB seed -26.2dB |g| 1.85e-01 skip 0
+14:18:07 [a_s0] step 300 t=1.0m (0.18s/step) | train spec 0.0836 map 0.1080 del 2.01e-03 | VAL spec 0.0828 map 0.1115 | gP0 50.11 noise -31.8dB seed -26.4dB |g| 4.46e-02 skip 0
+14:18:32 [a_s0] step 400 t=1.4m (0.24s/step) | train spec 0.0819 map 0.1075 del 1.24e-02 | VAL spec 0.0824 map 0.1091 | gP0 49.96 noise -32.6dB seed -25.9dB |g| 5.05e+00 skip 0
+14:18:59 [a_s0] step 500 t=1.9m (0.26s/step) | train spec 0.0817 map 0.1063 del 2.13e-02 | VAL spec 0.0826 map 0.1072 | gP0 49.41 noise -33.1dB seed -25.7dB |g| 1.10e+01 skip 0
+14:19:24 [a_s0] step 600 t=2.3m (0.24s/step) | train spec 0.0805 map 0.1043 del 3.12e-02 | VAL spec 0.0836 map 0.1077 | gP0 49.89 noise -33.6dB seed -25.7dB |g| 3.67e+00 skip 0
+14:19:49 [a_s0] step 700 t=2.7m (0.24s/step) | train spec 0.0784 map 0.1041 del 3.14e-02 | VAL spec 0.0874 map 0.1073 | gP0 49.89 noise -34.4dB seed -25.4dB |g| 5.82e+00 skip 0
+14:20:17 [a_s0] step 800 t=3.2m (0.27s/step) | train spec 0.0768 map 0.1037 del 3.52e-02 | VAL spec 0.0838 map 0.1068 | gP0 49.87 noise -35.1dB seed -25.1dB |g| 3.33e+00 skip 0
+14:20:45 [a_s0] step 900 t=3.6m (0.28s/step) | train spec 0.0770 map 0.1047 del 3.65e-02 | VAL spec 0.0796 map 0.1069 | gP0 50.10 noise -35.5dB seed -25.0dB |g| 6.61e+00 skip 0
+14:21:12 [a_s0] step 1000 t=4.1m (0.26s/step) | train spec 0.0738 map 0.1037 del 4.43e-02 | VAL spec 0.0807 map 0.1068 | gP0 49.76 noise -36.9dB seed -24.9dB |g| 7.46e+00 skip 0
+14:21:40 [a_s0] step 1100 t=4.5m (0.27s/step) | train spec 0.0729 map 0.1050 del 6.48e-02 | VAL spec 0.0762 map 0.1065 | gP0 50.01 noise -36.9dB seed -25.1dB |g| 6.87e+00 skip 0
+14:22:08 [a_s0] step 1200 t=5.0m (0.27s/step) | train spec 0.0734 map 0.1038 del 6.75e-02 | VAL spec 0.0778 map 0.1067 | gP0 50.26 noise -36.9dB seed -25.2dB |g| 6.81e+00 skip 0
+14:22:43 [a_s0] step 1300 t=5.6m (0.33s/step) | train spec 0.0734 map 0.1050 del 6.95e-02 | VAL spec 0.0829 map 0.1068 | gP0 49.99 noise -36.9dB seed -25.4dB |g| 3.65e+00 skip 0
+14:23:18 [a_s0] step 1400 t=6.2m (0.34s/step) | train spec 0.0719 map 0.1056 del 6.10e-02 | VAL spec 0.0743 map 0.1064 | gP0 49.94 noise -37.2dB seed -25.3dB |g| 4.60e+00 skip 0
+14:23:52 [a_s0] step 1500 t=6.7m (0.33s/step) | train spec 0.0705 map 0.1037 del 5.88e-02 | VAL spec 0.0723 map 0.1064 | gP0 50.03 noise -37.3dB seed -25.3dB |g| 5.39e+00 skip 0
+14:24:23 [a_s0] step 1600 t=7.3m (0.30s/step) | train spec 0.0690 map 0.1038 del 5.56e-02 | VAL spec 0.0731 map 0.1065 | gP0 49.93 noise -37.2dB seed -25.6dB |g| 3.32e+00 skip 0
+14:24:54 [a_s0] step 1700 t=7.8m (0.30s/step) | train spec 0.0698 map 0.1037 del 5.46e-02 | VAL spec 0.0779 map 0.1060 | gP0 49.88 noise -37.4dB seed -25.6dB |g| 1.04e+01 skip 0
+14:25:25 [a_s0] step 1800 t=8.3m (0.30s/step) | train spec 0.0714 map 0.1050 del 5.70e-02 | VAL spec 0.0773 map 0.1063 | gP0 50.34 noise -38.0dB seed -25.3dB |g| 1.11e+01 skip 0
+14:25:56 [a_s0] step 1900 t=8.8m (0.30s/step) | train spec 0.0694 map 0.1040 del 7.61e-02 | VAL spec 0.0726 map 0.1064 | gP0 50.05 noise -37.4dB seed -25.5dB |g| 8.54e+00 skip 0
+14:26:27 [a_s0] step 2000 t=9.3m (0.30s/step) | train spec 0.0675 map 0.1023 del 7.26e-02 | VAL spec 0.0748 map 0.1061 | gP0 50.28 noise -37.5dB seed -25.5dB |g| 9.54e+00 skip 0
+14:26:58 [a_s0] step 2100 t=9.8m (0.30s/step) | train spec 0.0676 map 0.1030 del 6.82e-02 | VAL spec 0.0698 map 0.1062 | gP0 50.05 noise -37.6dB seed -25.5dB |g| 8.08e+00 skip 0
+14:27:29 [a_s0] step 2200 t=10.4m (0.30s/step) | train spec 0.0687 map 0.1027 del 6.66e-02 | VAL spec 0.0705 map 0.1059 | gP0 50.40 noise -37.7dB seed -25.5dB |g| 9.79e+00 skip 0
+14:28:00 [a_s0] step 2300 t=10.9m (0.30s/step) | train spec 0.0649 map 0.1038 del 6.30e-02 | VAL spec 0.0695 map 0.1060 | gP0 49.86 noise -37.2dB seed -25.9dB |g| 8.22e+00 skip 0
+14:28:32 [a_s0] step 2400 t=11.4m (0.30s/step) | train spec 0.0673 map 0.1046 del 5.97e-02 | VAL spec 0.0688 map 0.1060 | gP0 50.09 noise -37.4dB seed -25.9dB |g| 2.68e+00 skip 0
+14:29:03 [a_s0] step 2500 t=11.9m (0.30s/step) | train spec 0.0644 map 0.1027 del 5.83e-02 | VAL spec 0.0707 map 0.1059 | gP0 49.96 noise -37.4dB seed -25.9dB |g| 4.27e+00 skip 0
+14:29:34 [a_s0] step 2600 t=12.4m (0.30s/step) | train spec 0.0645 map 0.1015 del 5.60e-02 | VAL spec 0.0670 map 0.1053 | gP0 49.87 noise -37.6dB seed -26.0dB |g| 4.07e+00 skip 0
+14:30:06 [a_s0] step 2700 t=13.0m (0.30s/step) | train spec 0.0630 map 0.1041 del 5.63e-02 | VAL spec 0.0658 map 0.1049 | gP0 49.95 noise -37.8dB seed -26.1dB |g| 5.29e+00 skip 0
+14:30:37 [a_s0] step 2800 t=13.5m (0.30s/step) | train spec 0.0642 map 0.1019 del 5.36e-02 | VAL spec 0.0662 map 0.1054 | gP0 50.03 noise -37.8dB seed -26.2dB |g| 6.44e+00 skip 0
+14:31:07 [a_s0] step 2900 t=14.0m (0.30s/step) | train spec 0.0617 map 0.1039 del 5.21e-02 | VAL spec 0.0662 map 0.1048 | gP0 50.07 noise -37.8dB seed -26.3dB |g| 9.46e+00 skip 0
+14:31:39 [a_s0] step 3000 t=14.5m (0.30s/step) | train spec 0.0604 map 0.1025 del 5.26e-02 | VAL spec 0.0657 map 0.1050 | gP0 49.94 noise -37.8dB seed -26.3dB |g| 7.10e+00 skip 0
+14:31:42 [a_s0] FINAL best step 3000/3000: VAL(non-band) spec 0.0655 map 0.1041 skill -0.056 valid 1.00 | grad median 5.68 >1e3 0.0% | chaos 2.66 | 0.29 s/step | peak 4.522382848 GB

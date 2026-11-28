@@ -1,0 +1,26 @@
+{
+ "name": "sum_seeds_dr__L1_s0__h2",
+ "run": "L1_s0",
+ "variant": "sum_seeds",
+ "drift": true,
+ "wd": 1e-05,
+ "seed": 2,
+ "best_step": 750,
+ "minutes": 0.8413959741592407,
+ "val_nb": {
+  "spec_rmse": 0.04896740629424401,
+  "map_rmse": 0.08443840491376287,
+  "spec_vrmse": 0.33096237587117755,
+  "map_vrmse": 0.7939238584806921,
+  "map_valid_frac": 1.0,
+  "spec_skill": 0.6468435038150742,
+  "map_skill": 0.30449231579551583,
+  "n": 70,
+  "al_spec_rmse": 0.04470832211490311,
+  "al_map_rmse": 0.08483208549766577,
+  "al_map_skill": 0.2979918101487661,
+  "al_map_vrmse": 0.7912835257957593,
+  "shift_rms": 0.5250510179292784,
+  "pattern_corr": 0.54893565388708
+ }
+}

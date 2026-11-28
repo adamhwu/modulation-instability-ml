@@ -1,0 +1,1 @@
+[mlp_n20000] n_train=19896 VAL spec 0.0491 map 0.0735 | TEST spec 0.0517 map 0.0712

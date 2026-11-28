@@ -1,0 +1,60 @@
+12:13:25 [SIGMA_3K] mode=sigma minutes=42.0 B=8 k*=11 bins=297 shots=None train_cases=2989 del_lambda=0.1 gP0_ref=49.99 seed=0 init=ABC_s0_best
+C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train_v3.py:129: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  state["hist"].append(dict(step=0, t_min=0.0, val_spec=ev["spec_rmse"], val_map=ev["map_rmse"], gP0=float(m.gP0())))
+12:13:31 [SIGMA_3K] step 0 | VAL spec 0.0728 map 0.1081 | gP0 50.57
+12:24:07 [SIGMA_3K] step 50 t=10.0m | train spec 0.0694 map 0.1004 del 8.68e-02 | VAL spec 0.0721 map 0.1060 | gP0 49.98 noise -38.6dB seed -24.2dB pjit 0.044 |g| 5.05e+00 skipped 0
+12:34:36 [SIGMA_3K] step 100 t=20.6m | train spec 0.0650 map 0.1001 del 7.76e-02 | VAL spec 0.0700 map 0.1048 | gP0 49.96 noise -38.1dB seed -24.4dB pjit 0.044 |g| 4.65e+00 skipped 0
+12:40:58 [SIGMA_3K] step 150 t=27.4m | train spec 0.0675 map 0.0999 del 8.01e-02 | VAL spec 0.0703 map 0.1044 | gP0 50.01 noise -37.9dB seed -24.6dB pjit 0.044 |g| 3.68e+00 skipped 0
+Traceback (most recent call last):
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train_v3.py", line 243, in <module>
+    main()
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train_v3.py", line 108, in main
+    m.load_state_dict(ck["model"]); opt.load_state_dict(ck["opt"]); state = ck["state"]; gen.set_state(ck["gen"])
+                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: RNG state must be a torch.ByteTensor
+restart 1
+Traceback (most recent call last):
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train_v3.py", line 243, in <module>
+    main()
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train_v3.py", line 108, in main
+    m.load_state_dict(ck["model"]); opt.load_state_dict(ck["opt"]); state = ck["state"]; gen.set_state(ck["gen"])
+                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: RNG state must be a torch.ByteTensor
+restart 2
+Traceback (most recent call last):
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train_v3.py", line 243, in <module>
+    main()
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train_v3.py", line 108, in main
+    m.load_state_dict(ck["model"]); opt.load_state_dict(ck["opt"]); state = ck["state"]; gen.set_state(ck["gen"])
+                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: RNG state must be a torch.ByteTensor
+restart 3
+12:48:29 [SIGMA_3K] RESUMED at step 101 (21.1 min)
+C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train_v3.py:175: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  run["s"] += ls.item(); run["mp"] += lm.item(); run["d"] += float(o["del"]) if a.del_lambda > 0 else 0.0; run["n"] += 1
+12:49:34 [SIGMA_3K] step 150 t=22.1m | train spec 0.0673 map 0.0999 del 8.00e-02 | VAL spec 0.0703 map 0.1044 | gP0 50.01 noise -37.9dB seed -24.6dB pjit 0.044 |g| 3.68e+00 skipped 0
+12:50:37 [SIGMA_3K] step 200 t=23.2m | train spec 0.0660 map 0.0996 del 7.80e-02 | VAL spec 0.0689 map 0.1045 | gP0 50.12 noise -37.8dB seed -24.6dB pjit 0.044 |g| 5.42e+00 skipped 0
+12:51:41 [SIGMA_3K] step 250 t=24.2m | train spec 0.0640 map 0.0996 del 7.52e-02 | VAL spec 0.0684 map 0.1043 | gP0 49.98 noise -37.8dB seed -24.5dB pjit 0.044 |g| 2.62e+00 skipped 0
+12:52:44 [SIGMA_3K] step 300 t=25.3m | train spec 0.0662 map 0.1016 del 7.33e-02 | VAL spec 0.0685 map 0.1045 | gP0 49.97 noise -37.8dB seed -24.5dB pjit 0.044 |g| 3.04e+00 skipped 0
+12:53:46 [SIGMA_3K] step 350 t=26.3m | train spec 0.0638 map 0.0982 del 7.44e-02 | VAL spec 0.0688 map 0.1041 | gP0 49.97 noise -37.9dB seed -24.5dB pjit 0.045 |g| 6.14e+00 skipped 0
+12:54:49 [SIGMA_3K] step 400 t=27.4m | train spec 0.0630 map 0.1002 del 8.03e-02 | VAL spec 0.0690 map 0.1041 | gP0 49.99 noise -37.9dB seed -24.8dB pjit 0.044 |g| 5.71e+00 skipped 0
+12:55:52 [SIGMA_3K] step 450 t=28.4m | train spec 0.0643 map 0.1009 del 7.58e-02 | VAL spec 0.0679 map 0.1045 | gP0 49.96 noise -37.4dB seed -25.0dB pjit 0.044 |g| 2.84e+00 skipped 0
+12:56:54 [SIGMA_3K] step 500 t=29.4m | train spec 0.0607 map 0.0984 del 7.29e-02 | VAL spec 0.0655 map 0.1035 | gP0 49.96 noise -37.5dB seed -25.0dB pjit 0.045 |g| 2.90e+00 skipped 0
+12:57:57 [SIGMA_3K] step 550 t=30.5m | train spec 0.0636 map 0.0979 del 7.37e-02 | VAL spec 0.0660 map 0.1041 | gP0 49.87 noise -37.7dB seed -25.0dB pjit 0.045 |g| 3.91e+00 skipped 0
+12:58:59 [SIGMA_3K] step 600 t=31.5m | train spec 0.0601 map 0.0984 del 7.67e-02 | VAL spec 0.0697 map 0.1036 | gP0 50.10 noise -38.0dB seed -25.1dB pjit 0.045 |g| 2.73e+00 skipped 0
+13:00:02 [SIGMA_3K] step 650 t=32.6m | train spec 0.0628 map 0.0992 del 7.72e-02 | VAL spec 0.0667 map 0.1045 | gP0 50.11 noise -37.7dB seed -25.3dB pjit 0.045 |g| 3.82e+00 skipped 0
+13:01:03 [SIGMA_3K] step 700 t=33.6m | train spec 0.0626 map 0.0991 del 7.56e-02 | VAL spec 0.0632 map 0.1035 | gP0 50.22 noise -37.7dB seed -25.3dB pjit 0.045 |g| 2.96e+00 skipped 0
+13:02:07 [SIGMA_3K] step 750 t=34.7m | train spec 0.0611 map 0.0985 del 7.09e-02 | VAL spec 0.0655 map 0.1036 | gP0 49.99 noise -38.0dB seed -25.3dB pjit 0.045 |g| 4.00e+00 skipped 0
+13:03:09 [SIGMA_3K] step 800 t=35.7m | train spec 0.0601 map 0.0994 del 7.12e-02 | VAL spec 0.0681 map 0.1034 | gP0 49.91 noise -38.1dB seed -25.4dB pjit 0.045 |g| 3.12e+00 skipped 0
+13:04:12 [SIGMA_3K] step 850 t=36.7m | train spec 0.0593 map 0.0974 del 6.87e-02 | VAL spec 0.0632 map 0.1035 | gP0 50.09 noise -38.0dB seed -25.5dB pjit 0.045 |g| 3.28e+00 skipped 0
+13:05:16 [SIGMA_3K] step 900 t=37.8m | train spec 0.0609 map 0.0989 del 6.70e-02 | VAL spec 0.0623 map 0.1032 | gP0 50.06 noise -38.0dB seed -25.4dB pjit 0.044 |g| 5.63e+00 skipped 0
+13:06:21 [SIGMA_3K] step 950 t=38.9m | train spec 0.0585 map 0.0991 del 6.72e-02 | VAL spec 0.0606 map 0.1029 | gP0 50.05 noise -38.1dB seed -25.4dB pjit 0.044 |g| 2.47e+00 skipped 0
+13:07:26 [SIGMA_3K] step 1000 t=40.0m | train spec 0.0571 map 0.0974 del 6.48e-02 | VAL spec 0.0601 map 0.1027 | gP0 50.06 noise -38.2dB seed -25.4dB pjit 0.044 |g| 6.45e+00 skipped 0
+13:08:30 [SIGMA_3K] step 1050 t=41.0m | train spec 0.0573 map 0.0979 del 6.67e-02 | VAL spec 0.0607 map 0.1024 | gP0 49.98 noise -38.2dB seed -25.4dB pjit 0.044 |g| 2.89e+00 skipped 0
+13:09:35 [SIGMA_3K] step 1100 t=42.1m | train spec 0.0563 map 0.0983 del 6.63e-02 | VAL spec 0.0591 map 0.1024 | gP0 50.05 noise -38.2dB seed -25.5dB pjit 0.044 |g| 2.03e+00 skipped 0
+13:10:39 [SIGMA_3K] step 1150 t=43.2m | train spec 0.0546 map 0.0958 del 6.56e-02 | VAL spec 0.0595 map 0.1023 | gP0 49.97 noise -38.3dB seed -25.5dB pjit 0.044 |g| 1.58e+00 skipped 0
+13:11:41 [SIGMA_3K] step 1200 t=44.2m | train spec 0.0558 map 0.0977 del 6.56e-02 | VAL spec 0.0605 map 0.1024 | gP0 49.94 noise -38.3dB seed -25.5dB pjit 0.044 |g| 1.91e+00 skipped 0
+13:12:28 [SIGMA_3K] step 1236 t=45.0m | train spec 0.0519 map 0.0974 del 6.70e-02 | VAL spec 0.0591 map 0.1022 | gP0 50.03 noise -38.3dB seed -25.5dB pjit 0.044 |g| 3.88e+00 skipped 0
+13:12:44 [SIGMA_3K] FINAL best step 1236/1236: VAL spec 0.0591 map 0.1022 | grad median 3.58 >1e3 0.0% | chaos 2.51

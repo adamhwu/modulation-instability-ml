@@ -1,0 +1,25 @@
+18:28:51 runner start, deadline 2026-11-16 00:15:00
+18:31:11 START 010_gpu1.cmd (try 1): python src/v8_gpu1.py
+18:43:27 DONE  010_gpu1.cmd in 12.3 min
+18:51:47 START 020_scan.cmd (try 1): python src/v8_scan.py
+18:51:49 FAIL  020_scan.cmd rc=1 after 0.0 min (try 1)
+18:51:49 START 020_scan.cmd (try 2): python src/v8_scan.py
+18:51:52 FAIL  020_scan.cmd rc=1 after 0.0 min (try 2)
+18:51:52 START 020_scan.cmd (try 3): python src/v8_scan.py
+18:51:54 FAIL  020_scan.cmd rc=1 after 0.0 min (try 3)
+18:53:44 START 021_scan.cmd (try 1): python src/v8_scan.py
+19:03:00 DONE  021_scan.cmd in 9.3 min
+19:03:00 START 030_scan_jitter.cmd (try 1): python src/v8_scan2.py
+19:08:59 DONE  030_scan_jitter.cmd in 6.0 min
+19:08:59 START 040_J_s0.cmd (try 1): python src/train_v7.py --name J_s0 --arm J
+19:27:52 DONE  040_J_s0.cmd in 18.9 min
+19:27:52 START 050_llt_jit.cmd (try 1): python src/v8_llt_jit.py --drift 0
+19:46:40 DONE  050_llt_jit.cmd in 18.8 min
+19:46:40 START 055_llt_jit_t2.cmd (try 1): python src/v8_llt_jit.py --drift 0 --modes meas_t2 own_t2 bridge_t2
+19:54:25 DONE  055_llt_jit_t2.cmd in 7.7 min
+19:54:25 START 058_llt_scale.cmd (try 1): python src/v8_llt_scale.py
+20:07:55 DONE  058_llt_scale.cmd in 13.5 min
+20:07:55 START 060_JE_s0.cmd (try 1): python src/train_v7.py --name JE_s0 --arm JE --init E_s0 --loss-arm W
+20:26:44 DONE  060_JE_s0.cmd in 18.8 min
+20:26:44 START 061_JS_s0.cmd (try 1): python src/train_v7.py --name JS_s0 --arm J --loss-arm WS
+20:45:36 DONE  061_JS_s0.cmd in 18.9 min

@@ -1,0 +1,8 @@
+
+===== 2026-11-15 19:54:25 try 1: python src/v8_llt_scale.py
+[plain_n3000       ] VAL spec 0.0547 map 0.0849 skill +0.297 pattern corr +0.548 | spectrum corr 0.750 slope corr 0.736 | best step 500/6000 t 0.50 | 0.8 min
+[own_t2_n3000      ] VAL spec 0.0544 map 0.0849 skill +0.296 pattern corr +0.555 | spectrum corr 0.757 slope corr 0.745 | best step 750/6000 t 2.02 | 1.0 min
+[plain_n10000      ] VAL spec 0.0495 map 0.0788 skill +0.394 pattern corr +0.628 | spectrum corr 0.800 slope corr 0.780 | best step 1500/20000 t 0.50 | 2.5 min
+[own_t2_n10000     ] VAL spec 0.0500 map 0.0795 skill +0.384 pattern corr +0.619 | spectrum corr 0.796 slope corr 0.781 | best step 1250/20000 t 2.22 | 3.3 min
+[plain_n40000      ] VAL spec 0.0471 map 0.0733 skill +0.476 pattern corr +0.690 | spectrum corr 0.821 slope corr 0.799 | best step 6000/20000 t 0.50 | 2.5 min
+[own_t2_n40000     ] VAL spec 0.0470 map 0.0736 skill +0.472 pattern corr +0.686 | spectrum corr 0.822 slope corr 0.802 | best step 6500/20000 t 2.78 | 3.3 min

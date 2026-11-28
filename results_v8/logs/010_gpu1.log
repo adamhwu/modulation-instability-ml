@@ -1,0 +1,19 @@
+
+===== 2026-11-15 18:31:11 try 1: python src/v8_gpu1.py
+val base noise -10 dB: spec 0.0782 map 0.1142 (0.1 min)
+val base noise +0 dB: spec 0.0604 map 0.1028 (0.3 min)
+val plain noise -10 dB: spec 0.1203 map 0.1212 (0.4 min)
+val plain noise +0 dB: spec 0.1089 map 0.1156 (0.5 min)
+val no_branch noise -10 dB: spec 0.2765 map 0.1323 (0.6 min)
+val no_branch noise +0 dB: spec 0.2111 map 0.1130 (0.7 min)
+val no_filters noise -10 dB: spec 0.1177 map 0.1076 (0.8 min)
+val no_filters noise +0 dB: spec 0.1196 map 0.1060 (0.9 min)
+val no_disp noise -10 dB: spec 0.0974 map 0.1267 (1.0 min)
+val no_disp noise +0 dB: spec 0.0754 map 0.1059 (1.2 min)
+val no_gates noise -10 dB: spec 0.0770 map 0.1131 (1.3 min)
+val no_gates noise +0 dB: spec 0.0628 map 0.1261 (1.4 min)
+members noise -10 dB: 5524 cases (5.5 min)
+grid noise -10 dB: 3840 cases (6.8 min)
+members noise +0 dB: 5524 cases (11.0 min)
+grid noise +0 dB: 3840 cases (12.2 min)
+gpu1 done in 12.2 min

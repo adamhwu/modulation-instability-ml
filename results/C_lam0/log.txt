@@ -1,0 +1,13 @@
+02:12:49 [C_lam0] init from A_best (step 7327); new params: 3 tensors
+02:12:49 [C_lam0] variant=C budget=40.0min B=4 shots=256 layers=154 dz=2.50m del_lambda=0.0 stages=[{'frac': 1.0, 'groups': ['calib', 'corr', 'free'], 'w_map': 1.0, 'desc': 'free layers'}] 
+02:12:49 [C_lam0] -> stage 0: {'frac': 1.0, 'groups': ['calib', 'corr', 'free'], 'w_map': 1.0, 'desc': 'free layers'}
+02:12:56 [C_lam0] step 1 t=0.0m stage 0 | train spec 0.0851 map 0.1099 | VAL spec 0.0876 map 0.1073 | DELmon 1.16e-01 | gP0 46.84 noise -37.4dB seed -20.9dB det 0.383 dnoise 1.71e-02 pjit 4.80e-02 shift +0.517 |g| 4.42e+01
+02:18:56 [C_lam0] step 698 t=6.0m stage 0 | train spec 0.0852 map 0.1055 | VAL spec 0.0887 map 0.1074 | DELmon 1.39e-02 | gP0 44.03 noise -37.2dB seed -20.7dB det 0.392 dnoise 2.32e-02 pjit 4.83e-02 shift +0.533 |g| 6.06e+00
+02:24:57 [C_lam0] step 1879 t=12.0m stage 0 | train spec 0.0822 map 0.1053 | VAL spec 0.0855 map 0.1071 | DELmon 5.10e-01 | gP0 53.36 noise -33.6dB seed -20.8dB det 0.371 dnoise 1.85e-02 pjit 4.89e-02 shift +0.538 |g| 1.68e+03
+02:30:57 [C_lam0] step 3051 t=18.0m stage 0 | train spec 0.0838 map 0.1056 | VAL spec 0.0859 map 0.1072 | DELmon 1.33e-01 | gP0 57.23 noise -36.3dB seed -21.2dB det 0.378 dnoise 2.25e-02 pjit 4.86e-02 shift +0.556 |g| 3.28e+04
+02:36:57 [C_lam0] step 4240 t=24.0m stage 0 | train spec 0.0842 map 0.1052 | VAL spec 0.0863 map 0.1073 | DELmon 1.46e-01 | gP0 57.70 noise -34.8dB seed -20.5dB det 0.376 dnoise 1.84e-02 pjit 4.86e-02 shift +0.538 |g| 8.41e+07
+02:42:50 [C_lam0] checkpoint saved (step 5425)
+02:42:57 [C_lam0] step 5430 t=30.0m stage 0 | train spec 0.0841 map 0.1053 | VAL spec 0.0878 map 0.1077 | DELmon 1.15e+00 | gP0 58.01 noise -35.7dB seed -20.1dB det 0.372 dnoise 1.38e-02 pjit 4.80e-02 shift +0.681 |g| 3.63e+05
+02:48:57 [C_lam0] step 6623 t=36.0m stage 0 | train spec 0.0847 map 0.1056 | VAL spec 0.0863 map 0.1076 | DELmon 3.51e-01 | gP0 51.42 noise -35.7dB seed -19.2dB det 0.379 dnoise 1.58e-02 pjit 4.81e-02 shift +0.515 |g| 1.70e+03
+02:52:55 [C_lam0] step 7405 t=40.0m stage 0 | train spec 0.0837 map 0.1058 | VAL spec 0.0865 map 0.1075 | DELmon 3.08e-01 | gP0 51.03 noise -35.5dB seed -19.2dB det 0.376 dnoise 1.52e-02 pjit 4.81e-02 shift +0.513 |g| 4.68e+02
+02:53:38 [C_lam0] FINAL (best step 1879, 1024 shots): VAL spec 0.0851 map 0.1061 | TEST spec 0.0877 map 0.1022

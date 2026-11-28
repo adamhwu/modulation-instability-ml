@@ -1,0 +1,4 @@
+
+===== 2026-11-16 05:58:23 try 1: python src/v9_post.py mkfinal S4_s0
+final models: ['P_s0', 'W_s0', 'J_s0', 'S1_s0', 'S2_s0', 'S3_s0', 'S5_s0', 'S1c_s0', 'L1_s0', 'V9F_s1', 'V9F_s2', 'T6K_s0', 'JS_s0', 'JE_s0', 'W_s1'] {'llt_seeds__P_s0': 3, 'llt_seeds_dr__P_s0': 3, 'sum_seeds__L1_s0': 8, 'sum_seeds__P_s0': 3, 'sum_seeds__W_s0': 8, 'sum_seeds_dr__L1_s0': 8, 'sum_seeds_dr__P_s0': 3, 'sum_seeds_dr__W_s0': 8}
+post mkfinal done

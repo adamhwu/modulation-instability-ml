@@ -1,0 +1,28 @@
+
+===== 2026-11-16 17:24:03 try 1: python src/train_v10.py --name RH3 --mode single --zb regional:134.75:27:3 --steps 2000
+17:24:07 [RH3] spec {"mode": "single", "width_mult": 1.0, "zb": "30 layers"} | init J_s0 route 1 | params 297,310 | GFLOPs/case@1024 4.3 | missing at load []
+17:24:08 [RH3] step 0 | VAL spec 0.1407 map 0.1164
+17:24:21 [RH3] step 100 t=0.2m (0.12s/step) | train spec 0.0754 map 0.1037 | VAL spec 0.0723 map 0.1060 | gP0 50.16 noise -34.4dB seed -30.5dB jit 1.16 |g| 5.09e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:24:33 [RH3] step 200 t=0.4m (0.12s/step) | train spec 0.0667 map 0.0996 | VAL spec 0.0704 map 0.1046 | gP0 50.29 noise -34.1dB seed -30.6dB jit 1.16 |g| 1.53e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:24:45 [RH3] step 300 t=0.6m (0.12s/step) | train spec 0.0655 map 0.0992 | VAL spec 0.0663 map 0.1039 | gP0 50.00 noise -34.3dB seed -30.9dB jit 1.10 |g| 1.84e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:24:58 [RH3] step 400 t=0.8m (0.12s/step) | train spec 0.0652 map 0.0992 | VAL spec 0.0679 map 0.1043 | gP0 50.17 noise -33.8dB seed -30.9dB jit 1.14 |g| 2.44e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:25:10 [RH3] step 500 t=1.0m (0.12s/step) | train spec 0.0644 map 0.0997 | VAL spec 0.0677 map 0.1036 | gP0 49.82 noise -34.4dB seed -30.9dB jit 1.09 |g| 5.10e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:25:22 [RH3] step 600 t=1.2m (0.12s/step) | train spec 0.0602 map 0.0976 | VAL spec 0.0649 map 0.1028 | gP0 50.02 noise -35.1dB seed -30.9dB jit 0.99 |g| 2.55e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:25:35 [RH3] step 700 t=1.4m (0.12s/step) | train spec 0.0611 map 0.0981 | VAL spec 0.0666 map 0.1031 | gP0 50.20 noise -35.4dB seed -30.8dB jit 1.02 |g| 2.29e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:25:47 [RH3] step 800 t=1.7m (0.12s/step) | train spec 0.0616 map 0.0974 | VAL spec 0.0661 map 0.1024 | gP0 50.05 noise -35.2dB seed -30.9dB jit 1.09 |g| 6.02e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:25:59 [RH3] step 900 t=1.9m (0.12s/step) | train spec 0.0615 map 0.0970 | VAL spec 0.0649 map 0.1020 | gP0 50.06 noise -35.3dB seed -31.1dB jit 1.04 |g| 2.78e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:26:11 [RH3] step 1000 t=2.1m (0.12s/step) | train spec 0.0575 map 0.0970 | VAL spec 0.0652 map 0.1021 | gP0 50.21 noise -35.4dB seed -30.9dB jit 1.00 |g| 2.62e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:26:23 [RH3] step 1100 t=2.3m (0.12s/step) | train spec 0.0609 map 0.0974 | VAL spec 0.0630 map 0.1014 | gP0 49.74 noise -35.1dB seed -31.0dB jit 0.91 |g| 4.61e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:26:36 [RH3] step 1200 t=2.5m (0.12s/step) | train spec 0.0610 map 0.0962 | VAL spec 0.0665 map 0.1016 | gP0 50.01 noise -35.4dB seed -30.9dB jit 0.96 |g| 2.75e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:26:49 [RH3] step 1300 t=2.7m (0.13s/step) | train spec 0.0616 map 0.0937 | VAL spec 0.0668 map 0.1017 | gP0 50.31 noise -35.7dB seed -30.6dB jit 0.94 |g| 7.06e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:27:03 [RH3] step 1400 t=2.9m (0.13s/step) | train spec 0.0600 map 0.0965 | VAL spec 0.0668 map 0.1018 | gP0 49.67 noise -35.6dB seed -30.7dB jit 0.94 |g| 3.01e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:27:17 [RH3] step 1500 t=3.1m (0.13s/step) | train spec 0.0571 map 0.0952 | VAL spec 0.0620 map 0.1013 | gP0 50.11 noise -35.2dB seed -30.8dB jit 0.94 |g| 3.67e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:27:31 [RH3] step 1600 t=3.4m (0.13s/step) | train spec 0.0597 map 0.0940 | VAL spec 0.0616 map 0.1009 | gP0 50.23 noise -35.4dB seed -30.9dB jit 0.92 |g| 3.62e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:27:44 [RH3] step 1700 t=3.6m (0.13s/step) | train spec 0.0579 map 0.0957 | VAL spec 0.0646 map 0.1005 | gP0 49.92 noise -35.6dB seed -30.9dB jit 0.90 |g| 4.39e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:27:58 [RH3] step 1800 t=3.8m (0.13s/step) | train spec 0.0549 map 0.0949 | VAL spec 0.0600 map 0.0999 | gP0 50.02 noise -35.6dB seed -30.9dB jit 0.86 |g| 3.11e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:28:12 [RH3] step 1900 t=4.1m (0.13s/step) | train spec 0.0541 map 0.0942 | VAL spec 0.0602 map 0.0999 | gP0 49.91 noise -35.6dB seed -31.0dB jit 0.94 |g| 4.82e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:28:25 [RH3] step 2000 t=4.3m (0.13s/step) | train spec 0.0542 map 0.0953 | VAL spec 0.0588 map 0.0998 | gP0 49.99 noise -35.7dB seed -30.9dB jit 0.94 |g| 3.37e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train_v10.py:274: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  dels = [float(d) for d in o["dels"]]
+17:28:26 [RH3] FINAL best step 2000/2000: VAL spec 0.0585 map 0.0983 skill +0.0569 pattern 0.278 | params 297,310 GFLOPs/case 4.3 | 0.12 s/step | DEL 0.044476110488176346 | peak 3.97475328 GB

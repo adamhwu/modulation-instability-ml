@@ -1,0 +1,26 @@
+
+===== 2026-11-11 13:37:22 try 1: python src/v5_ref.py --seeds 0 1 2
+  [llt_s0] step 0 val_nb spec 0.0824 map 0.1012 (0.0 min)
+  [llt_s0] step 5000 val_nb spec 0.0637 map 0.0899 (0.5 min)
+  [llt_s0] step 10000 val_nb spec 0.0619 map 0.0909 (1.1 min)
+  [llt_s0] step 15000 val_nb spec 0.0617 map 0.0914 (1.8 min)
+  [llt_s0] step 20000 val_nb spec 0.0615 map 0.0918 (2.4 min)
+  [llt_s0] step 25000 val_nb spec 0.0619 map 0.0919 (3.1 min)
+  [llt_s0] step 30000 val_nb spec 0.0619 map 0.0919 (3.8 min)
+[llt_s0] VAL(non-band, 70) spec 0.0551 map 0.0863 skill 0.273 valid 1.00 best step 750 | 3.8 min
+  [llt_s1] step 0 val_nb spec 0.0824 map 0.1012 (0.0 min)
+  [llt_s1] step 5000 val_nb spec 0.0622 map 0.0898 (0.7 min)
+  [llt_s1] step 10000 val_nb spec 0.0606 map 0.0903 (1.3 min)
+  [llt_s1] step 15000 val_nb spec 0.0606 map 0.0909 (2.2 min)
+  [llt_s1] step 20000 val_nb spec 0.0611 map 0.0910 (3.5 min)
+  [llt_s1] step 25000 val_nb spec 0.0615 map 0.0912 (5.1 min)
+  [llt_s1] step 30000 val_nb spec 0.0616 map 0.0912 (6.8 min)
+[llt_s1] VAL(non-band, 70) spec 0.0558 map 0.0857 skill 0.284 valid 1.00 best step 750 | 6.8 min
+  [llt_s2] step 0 val_nb spec 0.0824 map 0.1012 (0.0 min)
+  [llt_s2] step 5000 val_nb spec 0.0638 map 0.0903 (1.2 min)
+  [llt_s2] step 10000 val_nb spec 0.0632 map 0.0913 (1.9 min)
+  [llt_s2] step 15000 val_nb spec 0.0638 map 0.0918 (2.6 min)
+  [llt_s2] step 20000 val_nb spec 0.0634 map 0.0916 (3.2 min)
+  [llt_s2] step 25000 val_nb spec 0.0634 map 0.0918 (3.9 min)
+  [llt_s2] step 30000 val_nb spec 0.0636 map 0.0918 (4.7 min)
+[llt_s2] VAL(non-band, 70) spec 0.0576 map 0.0862 skill 0.275 valid 1.00 best step 1000 | 4.7 min

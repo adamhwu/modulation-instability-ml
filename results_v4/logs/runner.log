@@ -1,0 +1,115 @@
+19:12:56 runner start, deadline 2026-11-11 08:05:00
+19:12:56 START 010_p0.cmd (try 1): python src/v4_p0.py
+19:14:04 DONE  010_p0.cmd in 1.1 min
+19:14:04 START 020_p0b.cmd (try 1): python src/v4_p0b.py
+19:14:10 DONE  020_p0b.cmd in 0.1 min
+19:15:40 START 030_p1_llt_300.cmd (try 1): python src/v4_p1.py --kind llt --n 300
+19:18:38 DONE  030_p1_llt_300.cmd in 3.0 min
+19:18:38 START 031_p1_llt_2989.cmd (try 1): python src/v4_p1.py --kind llt --n 2989
+19:22:21 DONE  031_p1_llt_2989.cmd in 3.7 min
+19:22:21 START 032_p1_llt_full.cmd (try 1): python src/v4_p1.py --kind llt --n full
+19:27:23 DONE  032_p1_llt_full.cmd in 5.0 min
+19:27:23 START 033_p1_paper_full.cmd (try 1): python src/v4_p1.py --kind paper --n full
+19:37:10 DONE  033_p1_paper_full.cmd in 9.8 min
+19:37:10 START 034_p1_llt_300_meaninit.cmd (try 1): python src/v4_p1.py --kind llt --n 300
+19:39:36 DONE  034_p1_llt_300_meaninit.cmd in 2.4 min
+19:39:36 START 035_p0b_rerun.cmd (try 1): python src/v4_p0b.py
+19:39:47 DONE  035_p0b_rerun.cmd in 0.2 min
+19:39:47 START 036_timing.cmd (try 1): python src/train_v4.py --name timing_B4 --steps 12 --eval-every 1000 --smoke --shots 512 --B 4
+19:40:00 DONE  036_timing.cmd in 0.2 min
+19:40:00 START 037_timing_p6.cmd (try 1): python src/train_v4_sigma.py --name timing_P6c --regrow 51,103 --steps 8 --B 4 --eval-every 1000 --smoke
+19:40:15 DONE  037_timing_p6.cmd in 0.3 min
+19:40:15 START 038_timing_p4.cmd (try 1): python src/train_v4.py --name timing_P4 --layers 77 --spacing learn --steps 12 --eval-every 1000 --smoke --shots 512 --B 4
+19:40:28 DONE  038_timing_p4.cmd in 0.2 min
+19:40:28 START 039_p1_llt_300_ev50.cmd (try 1): python src/v4_p1.py --kind llt --n 300
+19:42:55 DONE  039_p1_llt_300_ev50.cmd in 2.5 min
+19:42:55 START 038b_p6_diag.cmd (try 1): python src/v4_p6_diag.py
+19:43:44 DONE  038b_p6_diag.cmd in 0.8 min
+19:43:44 START 040_p2_cache_train.cmd (try 1): python src/v4_p2.py cache train
+19:46:50 DONE  040_p2_cache_train.cmd in 3.1 min
+19:46:50 START 041_p2_cache_val.cmd (try 1): python src/v4_p2.py cache val
+19:47:00 DONE  041_p2_cache_val.cmd in 0.2 min
+19:47:00 START 042_p2_n300_mu0.01.cmd (try 1): python src/v4_p2.py train --n 300 --mu 0.01
+19:49:44 DONE  042_p2_n300_mu0.01.cmd in 2.7 min
+19:49:44 START 042_p2_n300_mu0.01_rerun.cmd (try 1): python src/v4_p2.py train --n 300 --mu 0.01 --rename-old _ev500
+19:52:29 DONE  042_p2_n300_mu0.01_rerun.cmd in 2.7 min
+19:52:29 START 042_p2_n300_mu0.1.cmd (try 1): python src/v4_p2.py train --n 300 --mu 0.1
+19:55:14 DONE  042_p2_n300_mu0.1.cmd in 2.8 min
+19:55:14 START 042_p2_n300_mu1.cmd (try 1): python src/v4_p2.py train --n 300 --mu 1
+19:57:57 DONE  042_p2_n300_mu1.cmd in 2.7 min
+19:57:57 START 045_p2_n2989_mu0.01.cmd (try 1): python src/v4_p2.py train --n 2989 --mu 0.01
+20:02:12 DONE  045_p2_n2989_mu0.01.cmd in 4.2 min
+20:02:12 START 045_p2_n2989_mu0.1.cmd (try 1): python src/v4_p2.py train --n 2989 --mu 0.1
+20:06:25 DONE  045_p2_n2989_mu0.1.cmd in 4.2 min
+20:06:25 START 045_p2_n2989_mu1.cmd (try 1): python src/v4_p2.py train --n 2989 --mu 1
+20:10:40 DONE  045_p2_n2989_mu1.cmd in 4.3 min
+20:10:40 START 050_p3a_s0.cmd (try 1): python src/train_v4.py --name P3a_s0 --steps 2400
+20:36:50 DONE  050_p3a_s0.cmd in 26.2 min
+20:36:50 START 051_p3b_s0.cmd (try 1): python src/train_v4.py --name P3b_s0 --cond prior --steps 2400
+21:03:00 DONE  051_p3b_s0.cmd in 26.2 min
+21:03:00 START 052_p3c_s0.cmd (try 1): python src/train_v4.py --name P3c_s0 --cond prior_seed --steps 2400
+21:29:12 DONE  052_p3c_s0.cmd in 26.2 min
+21:29:12 START 053_p3a_s1.cmd (try 1): python src/train_v4.py --name P3a_s1 --steps 2400 --seed 1
+21:55:27 DONE  053_p3a_s1.cmd in 26.3 min
+21:55:27 START 054_p3b_s1.cmd (try 1): python src/train_v4.py --name P3b_s1 --cond prior --steps 2400 --seed 1
+22:21:42 DONE  054_p3b_s1.cmd in 26.2 min
+22:21:42 START 055_p3c_s1.cmd (try 1): python src/train_v4.py --name P3c_s1 --cond prior_seed --steps 2400 --seed 1
+22:48:12 DONE  055_p3c_s1.cmd in 26.5 min
+22:48:12 START 060_p4b_s0.cmd (try 1): python src/train_v4.py --name P4b_s0 --layers 77 --spacing uniform --steps 2400
+23:07:53 DONE  060_p4b_s0.cmd in 19.7 min
+23:07:53 START 061_p4c_s0.cmd (try 1): python src/train_v4.py --name P4c_s0 --layers 77 --spacing adaptive --steps 2400
+23:29:24 DONE  061_p4c_s0.cmd in 21.5 min
+23:29:24 START 062_p4d_s0.cmd (try 1): python src/train_v4.py --name P4d_s0 --layers 77 --spacing learn --steps 2400
+23:50:11 DONE  062_p4d_s0.cmd in 20.8 min
+23:50:11 START 070_p5b_s0.cmd (try 1): python src/train_v4.py --name P5b_s0 --del-scales 1,2,4 --steps 2400
+00:17:20 DONE  070_p5b_s0.cmd in 27.1 min
+00:17:20 START 071_p5c_s0.cmd (try 1): python src/train_v4.py --name P5c_s0 --del-scales 2,4 --steps 2400
+00:43:03 DONE  071_p5c_s0.cmd in 25.7 min
+00:43:03 START 080_p6a_s0.cmd (try 1): python src/train_v4_sigma.py --name P6a_s0 --steps 1500 --B 4
+01:03:17 DONE  080_p6a_s0.cmd in 20.2 min
+01:03:17 START 081_p6b_s0.cmd (try 1): python src/train_v4_sigma.py --name P6b_s0 --regrow 122,132 --steps 1500 --B 4
+01:29:10 DONE  081_p6b_s0.cmd in 25.9 min
+01:29:10 START 082_p6c_s0.cmd (try 1): python src/train_v4_sigma.py --name P6c_s0 --regrow 51,103 --steps 1500 --B 4
+01:54:26 DONE  082_p6c_s0.cmd in 25.3 min
+01:54:26 START 090_x1_llt300_sym.cmd (try 1): python src/v4_p1.py --kind llt --n 300 --sym --tag _sym
+02:02:31 DONE  090_x1_llt300_sym.cmd in 8.1 min
+02:02:31 START 091_x1_llt2989_sym.cmd (try 1): python src/v4_p1.py --kind llt --n 2989 --sym --tag _sym
+02:14:01 DONE  091_x1_llt2989_sym.cmd in 11.5 min
+02:14:01 START 092_x1_lltfull_sym.cmd (try 1): python src/v4_p1.py --kind llt --n full --sym --tag _sym
+02:25:55 DONE  092_x1_lltfull_sym.cmd in 11.9 min
+02:25:55 START 093_x4_paper300_sym.cmd (try 1): python src/v4_p1.py --kind paper --n 300 --sym --tag _sym
+02:34:34 DONE  093_x4_paper300_sym.cmd in 8.6 min
+02:34:34 START 094_x2_llt2989_k82.cmd (try 1): python src/v4_p1.py --kind llt --n 2989 --k 82 --tag _k82
+02:42:13 DONE  094_x2_llt2989_k82.cmd in 7.7 min
+02:42:13 START 095_x2_lltfull_k82.cmd (try 1): python src/v4_p1.py --kind llt --n full --k 82 --tag _k82
+02:50:44 DONE  095_x2_lltfull_k82.cmd in 8.5 min
+02:50:44 START 096_x3_lltfull_idx.cmd (try 1): python src/v4_p1.py --kind llt --n full --use-idx --tag _idx
+02:58:30 DONE  096_x3_lltfull_idx.cmd in 7.8 min
+02:58:30 START 097_x2_llt300_k82.cmd (try 1): python src/v4_p1.py --kind llt --n 300 --k 82 --tag _k82
+03:03:47 DONE  097_x2_llt300_k82.cmd in 5.3 min
+03:03:47 START 098_x12_llt300_k82_sym.cmd (try 1): python src/v4_p1.py --kind llt --n 300 --k 82 --sym --tag _k82_sym
+03:11:45 DONE  098_x12_llt300_k82_sym.cmd in 8.0 min
+03:11:45 START 099_x12_lltfull_k82_sym.cmd (try 1): python src/v4_p1.py --kind llt --n full --k 82 --sym --tag _k82_sym
+03:25:13 DONE  099_x12_lltfull_k82_sym.cmd in 13.5 min
+03:25:13 START 099b_x13_lltfull_best.cmd (try 1): python src/v4_p1.py --kind llt --n full --k 82 --sym --use-idx --tag _k82_sym_idx
+03:38:33 DONE  099b_x13_lltfull_best.cmd in 13.3 min
+03:38:33 START 099c_x13_llt2989_best.cmd (try 1): python src/v4_p1.py --kind llt --n 2989 --k 82 --sym --use-idx --tag _k82_sym_idx
+03:47:53 DONE  099c_x13_llt2989_best.cmd in 9.3 min
+03:47:53 START 104_x7_prior_n2989.cmd (try 1): python src/train_v4.py --name X7_prior_n2989_s0 --cond prior --train-n 3000 --steps 2400
+04:12:23 DONE  104_x7_prior_n2989.cmd in 24.5 min
+04:12:23 START 105_x8_prior_frozen.cmd (try 1): python src/train_v4.py --name X8_prior_frozenbranch_s0 --cond prior --freeze-branch --steps 2400
+04:33:08 DONE  105_x8_prior_frozen.cmd in 20.7 min
+04:33:08 START 106_x9_layers39.cmd (try 1): python src/train_v4.py --name X9_layers39_s0 --layers 39 --spacing uniform --steps 2400
+04:48:50 DONE  106_x9_layers39.cmd in 15.7 min
+04:48:50 START 107_x10_layers20.cmd (try 1): python src/train_v4.py --name X10_layers20_s0 --layers 20 --spacing uniform --steps 2400
+05:01:51 DONE  107_x10_layers20.cmd in 13.0 min
+05:01:51 START 110_p4b_s1.cmd (try 1): python src/train_v4.py --name P4b_s1 --layers 77 --spacing uniform --steps 2400 --seed 1
+05:21:48 DONE  110_p4b_s1.cmd in 20.0 min
+05:21:48 START 111_p4c_s1.cmd (try 1): python src/train_v4.py --name P4c_s1 --layers 77 --spacing adaptive --steps 2400 --seed 1
+05:43:32 DONE  111_p4c_s1.cmd in 21.7 min
+05:43:32 START 112_p4d_s1.cmd (try 1): python src/train_v4.py --name P4d_s1 --layers 77 --spacing learn --steps 2400 --seed 1
+06:04:51 DONE  112_p4d_s1.cmd in 21.3 min
+06:04:51 START 120_final_test.cmd (try 1): python src/v4_final.py
+06:11:08 DONE  120_final_test.cmd in 6.3 min
+06:11:38 STOP file found
+06:11:38 runner exit

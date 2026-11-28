@@ -1,0 +1,27 @@
+23:56:14 [A] variant=A budget=105.0min B=8 shots=256 layers=154 dz=2.50m del_lambda=0.0 stages=[{'frac': 0.15, 'groups': ['calib'], 'w_map': 0.0, 'desc': 'spectrum only'}, {'frac': 0.3, 'groups': ['calib'], 'w_map': 1.0, 'desc': '+map'}, {'frac': 0.55, 'groups': ['calib', 'corr'], 'w_map': 1.0, 'desc': '+corrections'}] 
+23:56:14 [A] -> stage 0: {'frac': 0.15, 'groups': ['calib'], 'w_map': 0.0, 'desc': 'spectrum only'}
+23:56:20 [A] step 1 t=0.0m stage 0 | train spec 0.1461 map 0.1258 | VAL spec 0.1330 map 0.1278 | DELmon 1.52e-03 | gP0 39.12 noise -60.0dB seed -25.0dB det 0.480 dnoise 1.01e-02 pjit 3.03e-03 shift +0.003 |g| 4.85e-02
+00:02:21 [A] step 423 t=6.0m stage 0 | train spec 0.1113 map 0.1173 | VAL spec 0.0964 map 0.1142 | DELmon 4.09e-03 | gP0 42.71 noise -44.3dB seed -21.7dB det 0.480 dnoise 9.45e-02 pjit 4.33e-02 shift +0.120 |g| 6.86e-02
+00:08:21 [A] step 851 t=12.0m stage 0 | train spec 0.0961 map 0.1086 | VAL spec 0.0945 map 0.1097 | DELmon 7.74e-03 | gP0 52.25 noise -41.4dB seed -19.6dB det 0.480 dnoise 2.14e-02 pjit 4.67e-02 shift +0.072 |g| 1.28e-01
+00:11:59 [A] -> stage 1: {'frac': 0.3, 'groups': ['calib'], 'w_map': 1.0, 'desc': '+map'}
+00:14:21 [A] step 1277 t=18.0m stage 1 | train spec 0.0940 map 0.1092 | VAL spec 0.0925 map 0.1091 | DELmon 9.04e-03 | gP0 56.53 noise -39.9dB seed -19.5dB det 0.480 dnoise 2.62e-02 pjit 4.79e-02 shift -0.096 |g| 3.70e+00
+00:20:22 [A] step 1717 t=24.0m stage 1 | train spec 0.0914 map 0.1071 | VAL spec 0.0923 map 0.1090 | DELmon 8.47e-03 | gP0 55.20 noise -39.0dB seed -19.8dB det 0.480 dnoise 2.80e-02 pjit 4.78e-02 shift -0.223 |g| 2.14e+00
+00:26:15 [A] checkpoint saved (step 2003)
+00:26:32 [A] step 2004 t=30.1m stage 1 | train spec 0.0922 map 0.1082 | VAL spec 0.0919 map 0.1090 | DELmon 7.75e-03 | gP0 52.39 noise -38.8dB seed -20.2dB det 0.480 dnoise 2.76e-02 pjit 4.75e-02 shift -0.171 |g| 2.22e-01
+00:32:25 [A] step 2261 t=36.1m stage 1 | train spec 0.0933 map 0.1081 | VAL spec 0.0923 map 0.1093 | DELmon 7.02e-03 | gP0 49.07 noise -39.2dB seed -19.9dB det 0.480 dnoise 2.91e-02 pjit 4.72e-02 shift -0.141 |g| 9.72e-01
+00:38:25 [A] step 2683 t=42.1m stage 1 | train spec 0.0926 map 0.1074 | VAL spec 0.0920 map 0.1093 | DELmon 7.17e-03 | gP0 50.81 noise -39.1dB seed -20.1dB det 0.480 dnoise 2.68e-02 pjit 4.75e-02 shift -0.103 |g| 8.46e-02
+00:43:29 [A] -> stage 2: {'frac': 0.55, 'groups': ['calib', 'corr'], 'w_map': 1.0, 'desc': '+corrections'}
+00:44:25 [A] step 3115 t=48.1m stage 2 | train spec 0.0934 map 0.1076 | VAL spec 0.0915 map 0.1081 | DELmon 3.95e-03 | gP0 51.31 noise -39.9dB seed -19.8dB det 0.436 dnoise 2.38e-02 pjit 4.78e-02 shift -0.117 |g| 2.66e+01
+00:50:25 [A] step 3568 t=54.1m stage 2 | train spec 0.0939 map 0.1065 | VAL spec 0.0945 map 0.1081 | DELmon 3.77e-02 | gP0 50.61 noise -40.9dB seed -19.3dB det 0.432 dnoise 1.72e-02 pjit 4.77e-02 shift -0.128 |g| 3.97e+00
+00:56:15 [A] checkpoint saved (step 4016)
+00:56:26 [A] step 4022 t=60.1m stage 2 | train spec 0.0930 map 0.1068 | VAL spec 0.0916 map 0.1079 | DELmon 2.72e-01 | gP0 54.56 noise -40.4dB seed -19.2dB det 0.408 dnoise 1.56e-02 pjit 4.78e-02 shift +0.080 |g| 5.32e-01
+01:02:27 [A] step 4472 t=66.1m stage 2 | train spec 0.0896 map 0.1067 | VAL spec 0.0885 map 0.1075 | DELmon 9.74e-02 | gP0 53.11 noise -38.1dB seed -20.2dB det 0.390 dnoise 1.70e-02 pjit 4.81e-02 shift +0.493 |g| 2.18e+00
+01:08:27 [A] step 4917 t=72.1m stage 2 | train spec 0.0871 map 0.1059 | VAL spec 0.0886 map 0.1075 | DELmon 5.25e-02 | gP0 49.18 noise -37.9dB seed -20.4dB det 0.383 dnoise 1.62e-02 pjit 4.76e-02 shift +0.538 |g| 6.27e+00
+01:14:28 [A] step 5365 t=78.1m stage 2 | train spec 0.0871 map 0.1064 | VAL spec 0.0882 map 0.1078 | DELmon 5.55e-02 | gP0 49.34 noise -38.1dB seed -20.1dB det 0.392 dnoise 1.67e-02 pjit 4.79e-02 shift +0.552 |g| 3.41e+00
+01:20:28 [A] step 5804 t=84.1m stage 2 | train spec 0.0864 map 0.1059 | VAL spec 0.0875 map 0.1074 | DELmon 1.88e-01 | gP0 49.41 noise -37.5dB seed -20.3dB det 0.390 dnoise 1.59e-02 pjit 4.77e-02 shift +0.463 |g| 8.14e+00
+01:26:16 [A] checkpoint saved (step 6244)
+01:26:28 [A] step 6252 t=90.1m stage 2 | train spec 0.0855 map 0.1058 | VAL spec 0.0877 map 0.1074 | DELmon 4.40e-02 | gP0 45.89 noise -37.8dB seed -20.8dB det 0.385 dnoise 1.82e-02 pjit 4.79e-02 shift +0.510 |g| 9.45e-01
+01:32:28 [A] step 6691 t=96.1m stage 2 | train spec 0.0853 map 0.1061 | VAL spec 0.0874 map 0.1074 | DELmon 1.51e-01 | gP0 46.96 noise -37.5dB seed -20.9dB det 0.386 dnoise 1.70e-02 pjit 4.80e-02 shift +0.536 |g| 1.49e+00
+01:38:29 [A] step 7127 t=102.2m stage 2 | train spec 0.0852 map 0.1056 | VAL spec 0.0872 map 0.1075 | DELmon 9.17e-02 | gP0 46.65 noise -37.5dB seed -20.9dB det 0.386 dnoise 1.66e-02 pjit 4.80e-02 shift +0.534 |g| 4.68e+00
+01:41:20 [A] step 7327 t=105.0m stage 2 | train spec 0.0842 map 0.1046 | VAL spec 0.0871 map 0.1075 | DELmon 1.05e-01 | gP0 46.70 noise -37.4dB seed -20.9dB det 0.384 dnoise 1.72e-02 pjit 4.80e-02 shift +0.520 |g| 1.01e+00
+01:42:05 [A] FINAL (best step 7327, 1024 shots): VAL spec 0.0873 map 0.1062 | TEST spec 0.0890 map 0.1022

@@ -1,0 +1,16 @@
+01:38:44 [B_s2] init from C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\results_v2\checkpoints\A_fix_best.pt (step 1400); new params: 412 tensors []
+01:38:44 [B_s2] variant=B budget=240.0min steps=1200 B=8 shots=256 layers=154 dz=2.50m del_lambda=0.0 seed=2 train=train (300 cases) det_shift=+0.800 (trainable=False) edge=True stages=[{'frac': 1.0, 'groups': ['calib', 'corr', 'branch'], 'w_map': 1.0, 'desc': 'A+cone branch'}] 
+01:38:44 [B_s2] -> stage 0: {'frac': 1.0, 'groups': ['calib', 'corr', 'branch'], 'w_map': 1.0, 'desc': 'A+cone branch'}
+01:40:46 [B_s2] step 100 t=2.0m stage 0 | train spec 0.0805 map 0.1042 | VAL spec 0.0825 map 0.1047 | DELmon 6.01e-02 | gP0 52.22 noise -36.1dB seed -23.3dB det 0.371 dnoise 1.77e-02 pjit 4.72e-02 shift +0.800 |g| 2.16e+00
+01:42:42 [B_s2] step 200 t=3.9m stage 0 | train spec 0.0767 map 0.1022 | VAL spec 0.0817 map 0.1043 | DELmon 1.59e-01 | gP0 51.96 noise -37.1dB seed -23.0dB det 0.373 dnoise 1.89e-02 pjit 4.71e-02 shift +0.800 |g| 3.14e+00
+01:44:36 [B_s2] step 300 t=5.8m stage 0 | train spec 0.0771 map 0.1032 | VAL spec 0.0793 map 0.1045 | DELmon 1.12e-01 | gP0 51.14 noise -37.1dB seed -23.1dB det 0.371 dnoise 1.79e-02 pjit 4.68e-02 shift +0.800 |g| 1.33e+01
+01:46:32 [B_s2] step 400 t=7.7m stage 0 | train spec 0.0761 map 0.1013 | VAL spec 0.0824 map 0.1045 | DELmon 1.17e-01 | gP0 53.77 noise -35.6dB seed -23.4dB det 0.369 dnoise 1.84e-02 pjit 4.70e-02 shift +0.800 |g| 1.58e+01
+01:48:27 [B_s2] step 500 t=9.7m stage 0 | train spec 0.0794 map 0.1032 | VAL spec 0.0809 map 0.1041 | DELmon 1.24e-01 | gP0 55.85 noise -35.8dB seed -23.3dB det 0.372 dnoise 1.77e-02 pjit 4.62e-02 shift +0.800 |g| 5.11e+01
+01:50:21 [B_s2] step 600 t=11.6m stage 0 | train spec 0.0740 map 0.1013 | VAL spec 0.0822 map 0.1045 | DELmon 8.69e-02 | gP0 55.51 noise -35.7dB seed -23.5dB det 0.379 dnoise 1.76e-02 pjit 4.65e-02 shift +0.800 |g| 9.47e+01
+01:52:16 [B_s2] step 700 t=13.5m stage 0 | train spec 0.0775 map 0.1022 | VAL spec 0.0847 map 0.1043 | DELmon 1.29e-01 | gP0 54.76 noise -34.9dB seed -23.6dB det 0.379 dnoise 1.70e-02 pjit 4.61e-02 shift +0.800 |g| 5.05e+02
+01:54:11 [B_s2] step 800 t=15.4m stage 0 | train spec 0.0808 map 0.1024 | VAL spec 0.0828 map 0.1040 | DELmon 2.51e+00 | gP0 55.57 noise -34.8dB seed -23.9dB det 0.380 dnoise 1.61e-02 pjit 4.56e-02 shift +0.800 |g| 4.88e+01
+01:56:05 [B_s2] step 900 t=17.3m stage 0 | train spec 0.0810 map 0.1025 | VAL spec 0.0826 map 0.1042 | DELmon 3.62e+00 | gP0 54.30 noise -34.5dB seed -23.9dB det 0.383 dnoise 1.63e-02 pjit 4.52e-02 shift +0.800 |g| 1.30e+01
+01:57:59 [B_s2] step 1000 t=19.2m stage 0 | train spec 0.0797 map 0.1019 | VAL spec 0.0825 map 0.1042 | DELmon 2.61e+00 | gP0 54.17 noise -34.6dB seed -23.9dB det 0.383 dnoise 1.63e-02 pjit 4.48e-02 shift +0.800 |g| 7.93e+00
+01:59:51 [B_s2] step 1100 t=21.1m stage 0 | train spec 0.0790 map 0.1028 | VAL spec 0.0818 map 0.1043 | DELmon 2.65e+00 | gP0 56.15 noise -34.9dB seed -23.7dB det 0.381 dnoise 1.62e-02 pjit 4.49e-02 shift +0.800 |g| 1.75e+01
+02:01:46 [B_s2] step 1200 t=23.0m stage 0 | train spec 0.0787 map 0.1013 | VAL spec 0.0816 map 0.1041 | DELmon 2.67e+00 | gP0 55.99 noise -35.0dB seed -23.7dB det 0.377 dnoise 1.62e-02 pjit 4.49e-02 shift +0.800 |g| 3.18e+01
+02:01:56 [B_s2] FINAL (best step 300, 1024 shots): VAL spec 0.0791 map 0.1033 | test locked

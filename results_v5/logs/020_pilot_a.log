@@ -1,0 +1,18 @@
+
+===== 2026-11-11 13:52:41 try 1: python src/train_v5.py --name pilot_a --arm a --seed 0 --steps 500 --eval-every 50
+13:52:48 [pilot_a] {'name': 'pilot_a', 'arm': 'a', 'seed': 0, 'steps': 500, 'B': 4, 'shots': 256, 'train': 'train', 'kappa': 0.1, 'warm': 300, 'eval_every': 50, 'smoke': False, 'split_bounds': '', 'cons_mode': 'shot'} | arm a routes [77] sub-steps [77] shared False gates False no_dl False split [] | train shots 256 | params 2264663 | gP0_ref 49.99 | log_scale -0.676 bg 0.0456
+13:52:49 [pilot_a] step 0 | VAL spec 0.1372 map 0.1350
+C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train_v5.py:680: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  val_spec=vs, val_map=vm, gP0=float(model.base.gP0()), noise_db=float(model.base.noise_db), seed_db=float(model.base.seed_db),
+13:53:13 [pilot_a] step 50 t=0.4m (0.48s/step) | train spec 0.1328 map 0.1212 del 1.06e-03 | VAL spec 0.1240 map 0.1210 | gP0 50.05 noise -61.5dB seed -24.8dB |g| 5.61e-02 skip 0
+13:53:37 [pilot_a] step 100 t=0.8m (0.46s/step) | train spec 0.1183 map 0.1223 del 9.60e-04 | VAL spec 0.1119 map 0.1208 | gP0 49.91 noise -62.2dB seed -25.1dB |g| 1.28e-01 skip 0
+13:54:02 [pilot_a] step 150 t=1.2m (0.47s/step) | train spec 0.1128 map 0.1206 del 9.48e-04 | VAL spec 0.1104 map 0.1202 | gP0 49.95 noise -62.6dB seed -25.4dB |g| 2.06e-01 skip 0
+13:54:27 [pilot_a] step 200 t=1.6m (0.49s/step) | train spec 0.1082 map 0.1175 del 9.20e-04 | VAL spec 0.1098 map 0.1199 | gP0 49.89 noise -62.6dB seed -25.6dB |g| 1.00e-01 skip 0
+13:54:51 [pilot_a] step 250 t=2.0m (0.47s/step) | train spec 0.1135 map 0.1182 del 9.60e-04 | VAL spec 0.1092 map 0.1199 | gP0 49.71 noise -62.2dB seed -25.8dB |g| 1.78e-01 skip 0
+13:55:15 [pilot_a] step 300 t=2.4m (0.47s/step) | train spec 0.1091 map 0.1173 del 9.36e-04 | VAL spec 0.1095 map 0.1199 | gP0 49.80 noise -61.6dB seed -25.9dB |g| 9.99e-02 skip 0
+13:55:45 [pilot_a] step 350 t=2.9m (0.57s/step) | train spec 0.1060 map 0.1171 del 2.37e-02 | VAL spec 0.1006 map 0.1194 | gP0 50.19 noise -59.9dB seed -25.4dB |g| 2.91e+01 skip 0
+13:56:14 [pilot_a] step 400 t=3.4m (0.55s/step) | train spec 0.0893 map 0.1166 del 4.01e-02 | VAL spec 0.0909 map 0.1146 | gP0 49.77 noise -57.3dB seed -25.6dB |g| 3.69e+01 skip 0
+13:56:42 [pilot_a] step 450 t=3.9m (0.55s/step) | train spec 0.0877 map 0.1122 del 4.86e-02 | VAL spec 0.0873 map 0.1125 | gP0 50.07 noise -57.1dB seed -25.8dB |g| 2.51e+02 skip 0
+13:57:10 [pilot_a] step 500 t=4.3m (0.54s/step) | train spec 0.0834 map 0.1105 del 4.77e-02 | VAL spec 0.0865 map 0.1122 | gP0 49.92 noise -57.0dB seed -25.9dB |g| 9.01e+01 skip 0
+13:57:13 [pilot_a] FINAL best step 500/500: VAL(non-band) spec 0.0864 map 0.1113 skill -0.209 valid 1.00 | grad median 0.177 >1e3 0.0% | chaos 7.51 | 0.50 s/step | peak 0.87543296 GB

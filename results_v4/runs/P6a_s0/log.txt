@@ -1,0 +1,34 @@
+00:43:06 [P6a_s0] {'name': 'P6a_s0', 'regrow': '', 'steps': 1500, 'B': 4, 'seed': 0, 'eval_every': 50, 'init': None, 'smoke': False} init C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\results_v2\checkpoints\ABC_s0_best.pt seed_corr False
+00:43:10 [P6a_s0] init fidelity vs 4096-shot MC: map gap 0.0379 spec gap 0.0219 {'frac_switch': 0.3228785731581096, 'regrow': []}
+00:43:13 [P6a_s0] step 0 | VAL spec 0.0728 map 0.1081
+00:43:54 [P6a_s0] step 50 t=0.6m (0.76s/step) | train spec 0.0530 map 0.0979 del 9.29e-02 | VAL spec 0.0737 map 0.1062 | gP0 50.07 |g| 3.73e+00 mem 4.620210688
+00:44:34 [P6a_s0] step 100 t=1.3m (0.73s/step) | train spec 0.0497 map 0.0983 del 8.63e-02 | VAL spec 0.0705 map 0.1056 | gP0 50.16 |g| 8.47e+00 mem 4.620210688
+00:45:14 [P6a_s0] step 150 t=2.0m (0.74s/step) | train spec 0.0492 map 0.0988 del 8.30e-02 | VAL spec 0.0737 map 0.1060 | gP0 50.21 |g| 2.11e+00 mem 4.620210688
+00:45:54 [P6a_s0] step 200 t=2.6m (0.73s/step) | train spec 0.0471 map 0.0959 del 8.69e-02 | VAL spec 0.0762 map 0.1060 | gP0 49.90 |g| 5.70e+00 mem 4.620210688
+00:46:34 [P6a_s0] step 250 t=3.3m (0.73s/step) | train spec 0.0471 map 0.0950 del 8.93e-02 | VAL spec 0.0761 map 0.1058 | gP0 50.23 |g| 4.87e+00 mem 4.620210688
+00:47:14 [P6a_s0] step 300 t=4.0m (0.73s/step) | train spec 0.0478 map 0.0954 del 8.49e-02 | VAL spec 0.0710 map 0.1060 | gP0 50.03 |g| 4.37e+00 mem 4.620210688
+00:47:53 [P6a_s0] step 350 t=4.6m (0.73s/step) | train spec 0.0475 map 0.0969 del 8.91e-02 | VAL spec 0.0759 map 0.1060 | gP0 50.37 |g| 1.04e+01 mem 4.620210688
+00:48:33 [P6a_s0] step 400 t=5.3m (0.73s/step) | train spec 0.0478 map 0.0968 del 8.80e-02 | VAL spec 0.0770 map 0.1051 | gP0 49.99 |g| 4.90e+00 mem 4.620210688
+00:49:13 [P6a_s0] step 450 t=5.9m (0.73s/step) | train spec 0.0473 map 0.0964 del 9.24e-02 | VAL spec 0.0712 map 0.1057 | gP0 49.90 |g| 3.82e+00 mem 4.620210688
+00:49:52 [P6a_s0] step 500 t=6.6m (0.72s/step) | train spec 0.0440 map 0.0958 del 9.12e-02 | VAL spec 0.0730 map 0.1063 | gP0 50.21 |g| 1.49e+01 mem 4.620210688
+00:50:32 [P6a_s0] step 550 t=7.3m (0.73s/step) | train spec 0.0453 map 0.0952 del 9.47e-02 | VAL spec 0.0757 map 0.1056 | gP0 49.98 |g| 6.82e+00 mem 4.620210688
+00:51:11 [P6a_s0] step 600 t=7.9m (0.73s/step) | train spec 0.0431 map 0.0957 del 9.34e-02 | VAL spec 0.0736 map 0.1063 | gP0 49.95 |g| 4.05e+00 mem 4.620210688
+00:51:51 [P6a_s0] step 650 t=8.6m (0.73s/step) | train spec 0.0413 map 0.0936 del 9.70e-02 | VAL spec 0.0736 map 0.1060 | gP0 50.25 |g| 4.65e+00 mem 4.620210688
+00:52:31 [P6a_s0] step 700 t=9.2m (0.73s/step) | train spec 0.0425 map 0.0938 del 9.37e-02 | VAL spec 0.0747 map 0.1056 | gP0 49.99 |g| 4.97e+00 mem 4.620210688
+00:53:11 [P6a_s0] step 750 t=9.9m (0.73s/step) | train spec 0.0413 map 0.0906 del 9.56e-02 | VAL spec 0.0718 map 0.1055 | gP0 49.85 |g| 1.63e+01 mem 4.620210688
+00:53:50 [P6a_s0] step 800 t=10.6m (0.73s/step) | train spec 0.0398 map 0.0926 del 9.81e-02 | VAL spec 0.0717 map 0.1051 | gP0 50.04 |g| 6.01e+00 mem 4.620210688
+00:54:30 [P6a_s0] step 850 t=11.2m (0.73s/step) | train spec 0.0399 map 0.0925 del 9.54e-02 | VAL spec 0.0738 map 0.1058 | gP0 50.02 |g| 5.51e+00 mem 4.620210688
+00:55:10 [P6a_s0] step 900 t=11.9m (0.73s/step) | train spec 0.0385 map 0.0892 del 9.73e-02 | VAL spec 0.0726 map 0.1058 | gP0 50.10 |g| 9.63e+00 mem 4.620210688
+00:55:49 [P6a_s0] step 950 t=12.6m (0.73s/step) | train spec 0.0386 map 0.0899 del 9.84e-02 | VAL spec 0.0726 map 0.1052 | gP0 50.05 |g| 7.57e+00 mem 4.620210688
+00:56:29 [P6a_s0] step 1000 t=13.2m (0.73s/step) | train spec 0.0375 map 0.0878 del 9.84e-02 | VAL spec 0.0712 map 0.1056 | gP0 50.09 |g| 3.41e+00 mem 4.620210688
+00:57:09 [P6a_s0] step 1050 t=13.9m (0.73s/step) | train spec 0.0366 map 0.0899 del 1.02e-01 | VAL spec 0.0715 map 0.1058 | gP0 50.05 |g| 1.03e+01 mem 4.620210688
+00:57:48 [P6a_s0] step 1100 t=14.5m (0.73s/step) | train spec 0.0365 map 0.0859 del 1.06e-01 | VAL spec 0.0728 map 0.1055 | gP0 49.97 |g| 4.80e+00 mem 4.620210688
+00:58:28 [P6a_s0] step 1150 t=15.2m (0.73s/step) | train spec 0.0351 map 0.0864 del 1.05e-01 | VAL spec 0.0722 map 0.1066 | gP0 50.12 |g| 7.94e+00 mem 4.620210688
+00:59:08 [P6a_s0] step 1200 t=15.9m (0.73s/step) | train spec 0.0351 map 0.0860 del 1.05e-01 | VAL spec 0.0722 map 0.1054 | gP0 50.08 |g| 3.42e+00 mem 4.620210688
+00:59:47 [P6a_s0] step 1250 t=16.5m (0.73s/step) | train spec 0.0335 map 0.0867 del 1.03e-01 | VAL spec 0.0724 map 0.1059 | gP0 49.94 |g| 8.26e+00 mem 4.620210688
+01:00:27 [P6a_s0] step 1300 t=17.2m (0.72s/step) | train spec 0.0298 map 0.0802 del 1.05e-01 | VAL spec 0.0712 map 0.1063 | gP0 50.03 |g| 4.81e+00 mem 4.620210688
+01:01:06 [P6a_s0] step 1350 t=17.8m (0.73s/step) | train spec 0.0283 map 0.0789 del 1.04e-01 | VAL spec 0.0719 map 0.1057 | gP0 50.02 |g| 6.67e+00 mem 4.620210688
+01:01:46 [P6a_s0] step 1400 t=18.5m (0.72s/step) | train spec 0.0267 map 0.0770 del 1.02e-01 | VAL spec 0.0716 map 0.1059 | gP0 50.00 |g| 6.86e+00 mem 4.620210688
+01:02:25 [P6a_s0] step 1450 t=19.2m (0.73s/step) | train spec 0.0260 map 0.0766 del 1.01e-01 | VAL spec 0.0714 map 0.1060 | gP0 50.00 |g| 5.44e+00 mem 4.620210688
+01:03:05 [P6a_s0] step 1500 t=19.8m (0.73s/step) | train spec 0.0231 map 0.0738 del 1.02e-01 | VAL spec 0.0713 map 0.1061 | gP0 50.00 |g| 4.10e+00 mem 4.620210688
+01:03:16 [P6a_s0] FINAL best 100/1500: VAL spec 0.0705 map 0.1056 (MC1024 0.1027) | fidelity map gap init 0.0379 final 0.0280 | grad median 5.28 >1e3 0.0% | chaos 3.04 | 0.71s/step | peak mem 4.620210688

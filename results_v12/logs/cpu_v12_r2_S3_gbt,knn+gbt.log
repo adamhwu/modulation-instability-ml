@@ -1,0 +1,16 @@
+[S3] spectrum basis cover (10 comp) 0.930 | map basis cover (20 comp, own residuals) 0.358
+12:32:40 r2_S3_gbt_G1_blocked: spectrum R2 +0.0833 [+0.076, +0.101] | map R2 +0.0464 [+0.036, +0.058] (subspace +0.130) | 45 s
+12:32:55 r2_S3_knn+gbt_G1_blocked: spectrum R2 +0.1431 [+0.096, +0.165] | map R2 +0.0650 [+0.049, +0.078] (subspace +0.181) | 15 s
+12:33:55 r2_S3_gbt_G2_blocked: spectrum R2 +0.0566 [+0.014, +0.142] | map R2 +0.0404 [+0.017, +0.057] (subspace +0.113) | 59 s
+12:34:15 r2_S3_knn+gbt_G2_blocked: spectrum R2 +0.1169 [+0.063, +0.200] | map R2 +0.0636 [+0.045, +0.080] (subspace +0.178) | 21 s
+12:35:03 r2_S3_gbt_G3_blocked: spectrum R2 +0.0305 [-0.025, +0.065] | map R2 +0.0214 [+0.011, +0.032] (subspace +0.060) | 48 s
+12:35:33 r2_S3_knn+gbt_G3_blocked: spectrum R2 +0.1206 [+0.068, +0.189] | map R2 +0.0640 [+0.047, +0.080] (subspace +0.179) | 29 s
+12:37:23 r2_S3_gbt_G4_blocked: spectrum R2 +0.1203 [+0.024, +0.166] | map R2 +0.0278 [+0.010, +0.039] (subspace +0.077) | 111 s
+12:39:26 r2_S3_knn+gbt_G4_blocked: spectrum R2 +0.2123 [+0.126, +0.250] | map R2 +0.0730 [+0.051, +0.090] (subspace +0.204) | 122 s
+12:45:34 r2_S3_gbt_G5_blocked: spectrum R2 +0.4254 [+0.334, +0.461] | map R2 +0.0564 [+0.035, +0.071] (subspace +0.158) | 368 s
+12:52:25 r2_S3_knn+gbt_G5_blocked: spectrum R2 +0.4420 [+0.353, +0.492] | map R2 +0.0951 [+0.070, +0.114] (subspace +0.265) | 411 s
+12:55:44 r2_S3_gbt_G1_random: spectrum R2 +0.1202 [+0.115, +0.123] | map R2 +0.0548 [+0.053, +0.056] (subspace +0.153) | 199 s
+12:57:31 r2_S3_gbt_G2_random: spectrum R2 +0.1718 [+0.165, +0.178] | map R2 +0.0593 [+0.057, +0.060] (subspace +0.165) | 107 s
+12:59:08 r2_S3_gbt_G3_random: spectrum R2 +0.1098 [+0.108, +0.111] | map R2 +0.0325 [+0.031, +0.033] (subspace +0.091) | 97 s
+13:02:31 r2_S3_gbt_G4_random: spectrum R2 +0.1740 [+0.172, +0.181] | map R2 +0.0374 [+0.036, +0.039] (subspace +0.104) | 202 s
+13:06:45 r2_S3_gbt_G5_random: spectrum R2 +0.4649 [+0.460, +0.473] | map R2 +0.0651 [+0.064, +0.067] (subspace +0.182) | 254 s

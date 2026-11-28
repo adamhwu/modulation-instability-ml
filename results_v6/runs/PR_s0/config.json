@@ -1,0 +1,21 @@
+{
+ "args": {
+  "name": "PR_s0",
+  "arm": "parareal",
+  "bridge": null,
+  "seed": 0,
+  "steps": 3000,
+  "B": 4,
+  "shots": 256,
+  "train": "train",
+  "kappa": 0.1,
+  "warm": 300,
+  "eval_every": 100,
+  "noise_init": "v2",
+  "smoke": false,
+  "pr_mode": "band_norm"
+ },
+ "n_params": 4725903,
+ "w_prg": 0.01,
+ "n_trunk": 5
+}

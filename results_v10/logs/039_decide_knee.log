@@ -1,0 +1,47 @@
+
+===== 2026-11-16 17:41:18 try 1: python src/v10_decide.py knee
+{
+ "N_knee": 12,
+ "K20_skill": 0.10150728153868016,
+ "within": [
+  12,
+  16
+ ],
+ "regional": {
+  "low": {
+   "knee_layers": null,
+   "knee_step_m": null,
+   "finest_tested_step_m": 14.972222222222221,
+   "skills": {
+    "RL1": 0.11637469769113984,
+    "RL3": 0.11811285046969122,
+    "RL9": 0.11797620172679646
+   },
+   "sweep_gain": 0.0016015040356566201
+  },
+  "high": {
+   "knee_layers": null,
+   "knee_step_m": null,
+   "finest_tested_step_m": 9.268518518518519,
+   "skills": {
+    "RH3": 0.056853747250626085,
+    "RH9": 0.10337889225231855,
+    "RH27": 0.12348534154999902
+   },
+   "sweep_gain": 0.06663159429937293
+  }
+ },
+ "open_side": "late",
+ "step_ratio": 0.06503009026371631,
+ "placement": {
+  "coarse": 4,
+  "fine_per_segment": 6,
+  "fine_total": 24,
+  "adapt_opts": [
+   1,
+   2,
+   4
+  ]
+ },
+ "time": "17:41:20"
+}

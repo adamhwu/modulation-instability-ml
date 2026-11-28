@@ -1,0 +1,21 @@
+12:42:38 START src/v12_r2.py --base L1 --models gbt,knn+gbt --groups G4w --threads 8
+12:55:06 restarted as a sequential part 2 (contention); earlier G4w GBT units kept
+13:57:07 START src/v12_r2.py --base L1 --models knn+gbt --groups G4w --schemes blocked --threads 14
+13:59:34 END rc=0 src/v12_r2.py --base L1 --models knn+gbt --groups G4w --schemes blocked --threads 14
+13:59:34 START src/v12_r2.py --base S3 --models knn+gbt --groups G4w --schemes blocked --threads 14
+14:01:59 END rc=0 src/v12_r2.py --base S3 --models knn+gbt --groups G4w --schemes blocked --threads 14
+14:01:59 START src/v12_r2.py --base LLT --models knn+gbt --groups G4w --schemes blocked --threads 14
+14:04:49 END rc=0 src/v12_r2.py --base LLT --models knn+gbt --groups G4w --schemes blocked --threads 14
+14:04:49 START src/v12_r2.py --base BR --models gbt,knn+gbt --groups G1,G2,G3 --threads 14
+14:24:50 END rc=0 src/v12_r2.py --base BR --models gbt,knn+gbt --groups G1,G2,G3 --threads 14
+14:24:50 START src/v12_r2.py --base L1 --models knn+gbt --groups G1,G2,G3,G4,G4w,G5 --schemes random --stack-random --threads 14
+14:35:42 END rc=0 src/v12_r2.py --base L1 --models knn+gbt --groups G1,G2,G3,G4,G4w,G5 --schemes random --stack-random --threads 14
+14:35:42 START src/v12_r2.py --base S3 --models knn+gbt --groups G1,G2,G3,G4,G4w,G5 --schemes random --stack-random --threads 14
+14:46:59 END rc=0 src/v12_r2.py --base S3 --models knn+gbt --groups G1,G2,G3,G4,G4w,G5 --schemes random --stack-random --threads 14
+14:46:59 START src/v12_r2.py --base LLT --models knn+gbt --groups G1,G2,G3,G4,G4w,G5 --schemes random --stack-random --threads 14
+14:59:46 END rc=0 src/v12_r2.py --base LLT --models knn+gbt --groups G1,G2,G3,G4,G4w,G5 --schemes random --stack-random --threads 14
+14:59:46 START src/v12_r4.py --base S3 --models gbt,knn+gbt --threads 14
+15:12:05 END rc=0 src/v12_r4.py --base S3 --models gbt,knn+gbt --threads 14
+15:12:05 START src/v12_r4.py --base LLT --models gbt,knn+gbt --threads 14
+15:23:11 END rc=0 src/v12_r4.py --base LLT --models gbt,knn+gbt --threads 14
+15:23:11 chain exit

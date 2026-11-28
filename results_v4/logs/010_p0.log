@@ -1,0 +1,19 @@
+
+===== 2026-11-10 19:12:56 try 1: python src/v4_p0.py
+extrap split {'threshold_nm': 1555.55, 'rule': 'held out if max(lambda1, lambda2) > threshold (either seed in the top 15% of 1551.3-1556.3 nm)', 'n_total': 60000, 'n_held_out': 16596, 'frac_held_out': 0.2766, 'n_in_range': 43404, 'overlap_with_standard_split': {'train': 92, 'val': 30, 'test': 55}, 'note': 'split file only; nothing in v4 trains or evaluates on it'}
+backfilled 35 models
+case-to-case ABC_s0: map std 0.0244 (ratio 0.25) spec std 0.0354 (ratio 0.64)
+case-to-case ABC_s1: map std 0.0156 (ratio 0.16) spec std 0.0289 (ratio 0.52)
+case-to-case ABC_s2: map std 0.0203 (ratio 0.21) spec std 0.0333 (ratio 0.60)
+case-to-case SIGMA_v3: map std 0.0463 (ratio 0.48) spec std 0.0371 (ratio 0.67)
+case-to-case MLP_s0: map std 0.0386 (ratio 0.40) spec std 0.0267 (ratio 0.48)
+case-to-case MLP_s1: map std 0.0389 (ratio 0.41) spec std 0.0247 (ratio 0.44)
+case-to-case MLP_s2: map std 0.0365 (ratio 0.38) spec std 0.0427 (ratio 0.77)
+case-to-case MLP_n2989_s0: map std 0.0574 (ratio 0.60) spec std 0.0448 (ratio 0.81)
+sweep ABC_s0: std over phi2 0.0196; rms diff vs dphi [0.0, 0.0265, 0.0322, 0.0339, 0.0348, 0.035, 0.0331, 0.0266]
+sweep ABC_s1: std over phi2 0.0147; rms diff vs dphi [0.0, 0.0198, 0.0224, 0.0244, 0.0247, 0.0236, 0.0213, 0.0193]
+sweep ABC_s2: std over phi2 0.0171; rms diff vs dphi [0.0, 0.0238, 0.0275, 0.03, 0.0299, 0.0283, 0.0255, 0.0218]
+sweep SIGMA_v3: std over phi2 0.0287; rms diff vs dphi [0.0, 0.048, 0.0571, 0.059, 0.0581, 0.0582, 0.0583, 0.047]
+neighbour map change by |dphi2| bin: data [0.08334594894939973, 0.09933668773250055, 0.11058018255885388, 0.10961747811509218] ABC [0.025670688549006306, 0.031239065753166064, 0.03268634042412531, 0.03651065238919415] SIGMA [0.04824808028501433, 0.053843666777707806, 0.057533863565472305, 0.05858924697901382]
+noise budget ABC_s0: {'gP0_per_km': 50.57466125488281, 'P0_W': 6.020793006533668, 'pump_energy_pJ': np.float64(76.90722703532717), 'pump_photons': np.float64(602730622.498193), 'noise_db_param': -40.27124786376953, 'pump_jitter_rel': 0.0447976216673851, 'seed_db_param': -23.572647094726562, 'noise_photons_per_bin_ase_band_mean_db': 42.515975582732736, 'noise_photons_per_bin_outside_ase_mean_db': 36.2002150797392, 'noise_photons_per_bin_mi_band_mean_db': 41.53820309158299, 'noise_photons_per_bin_max_db': 42.79876822858924, 'lam_at_noise_max': 1551.0811767578125, 'noise_energy_mi_band_pJ': np.float64(0.5407479643725744), 'noise_to_pump_db': -19.66569832465872, 'bin_width_GHz': 10.0}
+P0 done

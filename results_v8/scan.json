@@ -1,0 +1,2454 @@
+{
+ "noise level|{\"noise\": 0.0}": {
+  "factor": "noise level",
+  "setting": {
+   "noise": 0.0
+  },
+  "size": 0.31037838248370764,
+  "corr": 0.15328651556438988,
+  "offdiag_skill": -0.0011810987983247034,
+  "spec_rmse": 0.06037954241037369,
+  "map_rmse": 0.10363612323999405,
+  "finite": true
+ },
+ "noise level|{\"noise\": -5.0}": {
+  "factor": "noise level",
+  "setting": {
+   "noise": -5.0
+  },
+  "size": 0.4211099760253371,
+  "corr": 0.1297879462032133,
+  "offdiag_skill": -0.0680236140800342,
+  "spec_rmse": 0.06704200804233551,
+  "map_rmse": 0.10704818367958069,
+  "finite": true
+ },
+ "noise level|{\"noise\": -10.0}": {
+  "factor": "noise level",
+  "setting": {
+   "noise": -10.0
+  },
+  "size": 0.5835183945784997,
+  "corr": 0.0966365046503203,
+  "offdiag_skill": -0.2277153607090045,
+  "spec_rmse": 0.07827511429786682,
+  "map_rmse": 0.11472515016794205,
+  "finite": true
+ },
+ "noise level|{\"noise\": -15.0}": {
+  "factor": "noise level",
+  "setting": {
+   "noise": -15.0
+  },
+  "size": 0.7821247742835417,
+  "corr": 0.07148744019031898,
+  "offdiag_skill": -0.49989496650215814,
+  "spec_rmse": 0.08734344691038132,
+  "map_rmse": 0.12653550505638123,
+  "finite": true
+ },
+ "noise level|{\"noise\": -20.0}": {
+  "factor": "noise level",
+  "setting": {
+   "noise": -20.0
+  },
+  "size": 0.9776815121793178,
+  "corr": 0.05120804636133026,
+  "offdiag_skill": -0.8557308188526496,
+  "spec_rmse": 0.0929371640086174,
+  "map_rmse": 0.1404724419116974,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": -0.2}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": -0.2
+  },
+  "size": 0.8076098483606285,
+  "corr": 0.03261183932395893,
+  "offdiag_skill": -0.5995583819467101,
+  "spec_rmse": 0.10871405154466629,
+  "map_rmse": 0.13126124441623688,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": -0.18}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": -0.18
+  },
+  "size": 0.7924647868148633,
+  "corr": 0.039556533659380506,
+  "offdiag_skill": -0.5653061183144948,
+  "spec_rmse": 0.10551652312278748,
+  "map_rmse": 0.12982957065105438,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": -0.16}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": -0.16
+  },
+  "size": 0.7780338930342797,
+  "corr": 0.04617870974158377,
+  "offdiag_skill": -0.5334795360789881,
+  "spec_rmse": 0.10220883041620255,
+  "map_rmse": 0.1284586489200592,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": -0.14}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": -0.14
+  },
+  "size": 0.7624685479384343,
+  "corr": 0.053912258637987966,
+  "offdiag_skill": -0.4991454834757685,
+  "spec_rmse": 0.09881916642189026,
+  "map_rmse": 0.12695695459842682,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": -0.12}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": -0.12
+  },
+  "size": 0.7452335868248312,
+  "corr": 0.06283275316580637,
+  "offdiag_skill": -0.46172294290813687,
+  "spec_rmse": 0.09541066735982895,
+  "map_rmse": 0.12531353533267975,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": -0.1}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": -0.1
+  },
+  "size": 0.7246216066674777,
+  "corr": 0.07242631507657601,
+  "offdiag_skill": -0.4201131272577697,
+  "spec_rmse": 0.09210792183876038,
+  "map_rmse": 0.12348051369190216,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": -0.08}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": -0.08
+  },
+  "size": 0.6991263852914607,
+  "corr": 0.08100979084337157,
+  "offdiag_skill": -0.3755055381196166,
+  "spec_rmse": 0.08893764764070511,
+  "map_rmse": 0.12149301171302795,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": -0.06}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": -0.06
+  },
+  "size": 0.6709125251001227,
+  "corr": 0.08718251533566662,
+  "offdiag_skill": -0.3331399333193582,
+  "spec_rmse": 0.08583579957485199,
+  "map_rmse": 0.11958658695220947,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": -0.04}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": -0.04
+  },
+  "size": 0.641096037999806,
+  "corr": 0.09169843044246741,
+  "offdiag_skill": -0.2934291290441154,
+  "spec_rmse": 0.08291570097208023,
+  "map_rmse": 0.11778862029314041,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": -0.02}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": -0.02
+  },
+  "size": 0.6117752456211009,
+  "corr": 0.09511576551744139,
+  "offdiag_skill": -0.2578900095310148,
+  "spec_rmse": 0.0803711861371994,
+  "map_rmse": 0.11615050584077835,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": -0.0}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": -0.0
+  },
+  "size": 0.5835183945784997,
+  "corr": 0.0966365046503203,
+  "offdiag_skill": -0.2277153607090045,
+  "spec_rmse": 0.07827511429786682,
+  "map_rmse": 0.11472515016794205,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": 0.02}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": 0.02
+  },
+  "size": 0.5573781394351636,
+  "corr": 0.09641446464610133,
+  "offdiag_skill": -0.20319176048204202,
+  "spec_rmse": 0.07668167352676392,
+  "map_rmse": 0.11352723836898804,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": 0.04}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": 0.04
+  },
+  "size": 0.5328199010716389,
+  "corr": 0.09631176669469202,
+  "offdiag_skill": -0.18126339497338995,
+  "spec_rmse": 0.07546773552894592,
+  "map_rmse": 0.11245720088481903,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": 0.06}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": 0.06
+  },
+  "size": 0.5099860107212754,
+  "corr": 0.09636848751379447,
+  "offdiag_skill": -0.1617925701185946,
+  "spec_rmse": 0.07438423484563828,
+  "map_rmse": 0.11150703579187393,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": 0.08}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": 0.08
+  },
+  "size": 0.4893465373611497,
+  "corr": 0.09565148837145879,
+  "offdiag_skill": -0.1458465843713198,
+  "spec_rmse": 0.07346062362194061,
+  "map_rmse": 0.11072434484958649,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": 0.1}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": 0.1
+  },
+  "size": 0.47111322800756716,
+  "corr": 0.09403392173100472,
+  "offdiag_skill": -0.13334642478590086,
+  "spec_rmse": 0.07281987369060516,
+  "map_rmse": 0.11010230332612991,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": 0.12}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": 0.12
+  },
+  "size": 0.4550030437673451,
+  "corr": 0.09321703890711774,
+  "offdiag_skill": -0.12219969697011332,
+  "spec_rmse": 0.07243607193231583,
+  "map_rmse": 0.1095389649271965,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": 0.14}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": 0.14
+  },
+  "size": 0.43967179326590994,
+  "corr": 0.09127450395126058,
+  "offdiag_skill": -0.11304963613024681,
+  "spec_rmse": 0.07238605618476868,
+  "map_rmse": 0.10907161235809326,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": 0.16}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": 0.16
+  },
+  "size": 0.4251802659190888,
+  "corr": 0.08931633730989255,
+  "offdiag_skill": -0.10482717043034877,
+  "spec_rmse": 0.07265564054250717,
+  "map_rmse": 0.1086539477109909,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": 0.18}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": 0.18
+  },
+  "size": 0.41127392672374,
+  "corr": 0.08709472859424895,
+  "offdiag_skill": -0.09750666075097393,
+  "spec_rmse": 0.07313104718923569,
+  "map_rmse": 0.10830685496330261,
+  "finite": true
+ },
+ "pump power|{\"noise\": -10.0, \"pump\": 0.2}": {
+  "factor": "pump power",
+  "setting": {
+   "noise": -10.0,
+   "pump": 0.2
+  },
+  "size": 0.39888783327553595,
+  "corr": 0.08327574288121596,
+  "offdiag_skill": -0.09267614225065403,
+  "spec_rmse": 0.07374083250761032,
+  "map_rmse": 0.10807067900896072,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": -0.2, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": -0.2
+  },
+  "size": 0.4976412812800427,
+  "corr": 0.09539450135230519,
+  "offdiag_skill": -0.15270236107397875,
+  "spec_rmse": 0.07544069737195969,
+  "map_rmse": 0.1111559048295021,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": -0.18, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": -0.18
+  },
+  "size": 0.5058552387503543,
+  "corr": 0.09647473293217358,
+  "offdiag_skill": -0.15828502444961529,
+  "spec_rmse": 0.07554105669260025,
+  "map_rmse": 0.1114407628774643,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": -0.16, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": -0.16
+  },
+  "size": 0.5136500875825034,
+  "corr": 0.09868861970278225,
+  "offdiag_skill": -0.16245357616605247,
+  "spec_rmse": 0.07574937492609024,
+  "map_rmse": 0.11166097968816757,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": -0.14, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": -0.14
+  },
+  "size": 0.5212715484329759,
+  "corr": 0.10007158953666968,
+  "offdiag_skill": -0.16739508234185435,
+  "spec_rmse": 0.07598064839839935,
+  "map_rmse": 0.11189863085746765,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": -0.12, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": -0.12
+  },
+  "size": 0.5297924405595852,
+  "corr": 0.09978120177941563,
+  "offdiag_skill": -0.17495337724871154,
+  "spec_rmse": 0.07620153576135635,
+  "map_rmse": 0.11224941909313202,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": -0.1, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": -0.1
+  },
+  "size": 0.5387311430631908,
+  "corr": 0.09931698082338103,
+  "offdiag_skill": -0.18322094329704203,
+  "spec_rmse": 0.07647115737199783,
+  "map_rmse": 0.11264273524284363,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": -0.08, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": -0.08
+  },
+  "size": 0.5476336742398288,
+  "corr": 0.09876533892170886,
+  "offdiag_skill": -0.1917281902789401,
+  "spec_rmse": 0.07677872478961945,
+  "map_rmse": 0.1130472719669342,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": -0.06, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": -0.06
+  },
+  "size": 0.5561542284622006,
+  "corr": 0.0982738970308442,
+  "offdiag_skill": -0.19999663907405985,
+  "spec_rmse": 0.0771043673157692,
+  "map_rmse": 0.11342412233352661,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": -0.04, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": -0.04
+  },
+  "size": 0.5657123946056943,
+  "corr": 0.09767954782394986,
+  "offdiag_skill": -0.20951345160353257,
+  "spec_rmse": 0.07746748626232147,
+  "map_rmse": 0.11386782675981522,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": -0.02, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": -0.02
+  },
+  "size": 0.5748436453129945,
+  "corr": 0.09735066093999462,
+  "offdiag_skill": -0.2185223989399801,
+  "spec_rmse": 0.0778382271528244,
+  "map_rmse": 0.1142924576997757,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": -0.0, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": -0.0
+  },
+  "size": 0.5835183945784997,
+  "corr": 0.0966365046503203,
+  "offdiag_skill": -0.2277153607090045,
+  "spec_rmse": 0.07827511429786682,
+  "map_rmse": 0.11472515016794205,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": 0.02, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": 0.02
+  },
+  "size": 0.5929680044945974,
+  "corr": 0.094997868373893,
+  "offdiag_skill": -0.2389496614724894,
+  "spec_rmse": 0.07872573286294937,
+  "map_rmse": 0.11524330079555511,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": 0.04, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": 0.04
+  },
+  "size": 0.6031413755223266,
+  "corr": 0.09304119178581598,
+  "offdiag_skill": -0.2515455340790969,
+  "spec_rmse": 0.07922069728374481,
+  "map_rmse": 0.11581501364707947,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": 0.06, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": 0.06
+  },
+  "size": 0.6135529098128325,
+  "corr": 0.09206383312566413,
+  "offdiag_skill": -0.2634751077342452,
+  "spec_rmse": 0.0797649696469307,
+  "map_rmse": 0.1163521409034729,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": 0.08, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": 0.08
+  },
+  "size": 0.6241870339309744,
+  "corr": 0.09078960259833595,
+  "offdiag_skill": -0.276270067812293,
+  "spec_rmse": 0.08034682273864746,
+  "map_rmse": 0.11691610515117645,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": 0.1, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": 0.1
+  },
+  "size": 0.6339862695053208,
+  "corr": 0.08923755016172391,
+  "offdiag_skill": -0.28878782686762267,
+  "spec_rmse": 0.08091020584106445,
+  "map_rmse": 0.11746585369110107,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": 0.12, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": 0.12
+  },
+  "size": 0.6437477239901964,
+  "corr": 0.08775453660622472,
+  "offdiag_skill": -0.301427565722415,
+  "spec_rmse": 0.08145231008529663,
+  "map_rmse": 0.11800795793533325,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": 0.14, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": 0.14
+  },
+  "size": 0.6532700155735701,
+  "corr": 0.08713006165305417,
+  "offdiag_skill": -0.3129227997814589,
+  "spec_rmse": 0.08200991898775101,
+  "map_rmse": 0.11851096898317337,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": 0.16, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": 0.16
+  },
+  "size": 0.6625630630403763,
+  "corr": 0.08623379393054328,
+  "offdiag_skill": -0.3247191592170189,
+  "spec_rmse": 0.08262060582637787,
+  "map_rmse": 0.11902035027742386,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": 0.18, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": 0.18
+  },
+  "size": 0.6723066097465786,
+  "corr": 0.08543208478052577,
+  "offdiag_skill": -0.33712306694418326,
+  "spec_rmse": 0.08324752748012543,
+  "map_rmse": 0.11956394463777542,
+  "finite": true
+ },
+ "beta2 scale|{\"beta2\": 0.2, \"noise\": -10.0}": {
+  "factor": "beta2 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta2": 0.2
+  },
+  "size": 0.6813538134131257,
+  "corr": 0.08469329452118397,
+  "offdiag_skill": -0.34883082066754917,
+  "spec_rmse": 0.0838923454284668,
+  "map_rmse": 0.12008129060268402,
+  "finite": true
+ },
+ "beta3 scale|{\"beta3\": -2.0, \"noise\": -10.0}": {
+  "factor": "beta3 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta3": -2.0
+  },
+  "size": 0.5543267825486224,
+  "corr": 0.0833378461919282,
+  "offdiag_skill": -0.2148853815625007,
+  "spec_rmse": 0.08020169287919998,
+  "map_rmse": 0.11511066555976868,
+  "finite": true
+ },
+ "beta3 scale|{\"beta3\": -1.0, \"noise\": -10.0}": {
+  "factor": "beta3 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta3": -1.0
+  },
+  "size": 0.5603271147047828,
+  "corr": 0.08929527325891234,
+  "offdiag_skill": -0.2138973498295038,
+  "spec_rmse": 0.07918304949998856,
+  "map_rmse": 0.11452410370111465,
+  "finite": true
+ },
+ "beta3 scale|{\"beta3\": -0.5, \"noise\": -10.0}": {
+  "factor": "beta3 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta3": -0.5
+  },
+  "size": 0.5650022887605195,
+  "corr": 0.09199140073246805,
+  "offdiag_skill": -0.2152768823843643,
+  "spec_rmse": 0.07884141057729721,
+  "map_rmse": 0.1143648773431778,
+  "finite": true
+ },
+ "beta3 scale|{\"beta3\": 0.5, \"noise\": -10.0}": {
+  "factor": "beta3 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta3": 0.5
+  },
+  "size": 0.6205424095162555,
+  "corr": 0.09535303085194693,
+  "offdiag_skill": -0.2667316829691501,
+  "spec_rmse": 0.07830984890460968,
+  "map_rmse": 0.11624184250831604,
+  "finite": true
+ },
+ "beta3 scale|{\"beta3\": 1.0, \"noise\": -10.0}": {
+  "factor": "beta3 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta3": 1.0
+  },
+  "size": 0.6565229211781727,
+  "corr": 0.0902850381567442,
+  "offdiag_skill": -0.31247395205362416,
+  "spec_rmse": 0.07872692495584488,
+  "map_rmse": 0.11807505786418915,
+  "finite": true
+ },
+ "beta3 scale|{\"beta3\": 2.0, \"noise\": -10.0}": {
+  "factor": "beta3 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta3": 2.0
+  },
+  "size": 0.7169583127663178,
+  "corr": 0.07659733434302635,
+  "offdiag_skill": -0.40419503105877785,
+  "spec_rmse": 0.08109880238771439,
+  "map_rmse": 0.12177544832229614,
+  "finite": true
+ },
+ "beta3 scale|{\"beta3\": 4.0, \"noise\": -10.0}": {
+  "factor": "beta3 scale",
+  "setting": {
+   "noise": -10.0,
+   "beta3": 4.0
+  },
+  "size": 0.8327260419409078,
+  "corr": 0.037085980043594376,
+  "offdiag_skill": -0.6316677381801669,
+  "spec_rmse": 0.0884016826748848,
+  "map_rmse": 0.1306808590888977,
+  "finite": true
+ },
+ "seed power|{\"noise\": -10.0, \"seed\": -6.0}": {
+  "factor": "seed power",
+  "setting": {
+   "noise": -10.0,
+   "seed": -6.0
+  },
+  "size": 0.5693322865523158,
+  "corr": 0.08635662351039085,
+  "offdiag_skill": -0.22580802466667166,
+  "spec_rmse": 0.09092509746551514,
+  "map_rmse": 0.11449699848890305,
+  "finite": true
+ },
+ "seed power|{\"noise\": -10.0, \"seed\": -3.0}": {
+  "factor": "seed power",
+  "setting": {
+   "noise": -10.0,
+   "seed": -3.0
+  },
+  "size": 0.5849714169069216,
+  "corr": 0.10386090123723603,
+  "offdiag_skill": -0.22068024148213983,
+  "spec_rmse": 0.08252283930778503,
+  "map_rmse": 0.11438770592212677,
+  "finite": true
+ },
+ "seed power|{\"noise\": -10.0, \"seed\": 3.0}": {
+  "factor": "seed power",
+  "setting": {
+   "noise": -10.0,
+   "seed": 3.0
+  },
+  "size": 0.6026183748152446,
+  "corr": 0.07377757138241572,
+  "offdiag_skill": -0.27422946533639253,
+  "spec_rmse": 0.08131884783506393,
+  "map_rmse": 0.11662071198225021,
+  "finite": true
+ },
+ "seed power|{\"noise\": -10.0, \"seed\": 6.0}": {
+  "factor": "seed power",
+  "setting": {
+   "noise": -10.0,
+   "seed": 6.0
+  },
+  "size": 0.6581163981511196,
+  "corr": 0.02503875764950362,
+  "offdiag_skill": -0.4001603595184627,
+  "spec_rmse": 0.08737701922655106,
+  "map_rmse": 0.12170856446027756,
+  "finite": true
+ },
+ "seed duration|{\"dur\": 0.25, \"noise\": -10.0}": {
+  "factor": "seed duration",
+  "setting": {
+   "noise": -10.0,
+   "dur": 0.25
+  },
+  "size": 0.611958301915573,
+  "corr": 0.04793074117447482,
+  "offdiag_skill": -0.3158297333260187,
+  "spec_rmse": 0.08131420612335205,
+  "map_rmse": 0.11835534870624542,
+  "finite": true
+ },
+ "seed duration|{\"dur\": 0.5, \"noise\": -10.0}": {
+  "factor": "seed duration",
+  "setting": {
+   "noise": -10.0,
+   "dur": 0.5
+  },
+  "size": 0.5925033919276422,
+  "corr": 0.08371725436957714,
+  "offdiag_skill": -0.2518547550920739,
+  "spec_rmse": 0.07986614108085632,
+  "map_rmse": 0.11579190939664841,
+  "finite": true
+ },
+ "seed duration|{\"dur\": 0.75, \"noise\": -10.0}": {
+  "factor": "seed duration",
+  "setting": {
+   "noise": -10.0,
+   "dur": 0.75
+  },
+  "size": 0.5843933018635199,
+  "corr": 0.08850330966661622,
+  "offdiag_skill": -0.23807404853910022,
+  "spec_rmse": 0.07905007153749466,
+  "map_rmse": 0.11515698581933975,
+  "finite": true
+ },
+ "seed duration|{\"dur\": 1.5, \"noise\": -10.0}": {
+  "factor": "seed duration",
+  "setting": {
+   "noise": -10.0,
+   "dur": 1.5
+  },
+  "size": 0.5864742243035794,
+  "corr": 0.10260390575830819,
+  "offdiag_skill": -0.22360292369224247,
+  "spec_rmse": 0.07971274107694626,
+  "map_rmse": 0.11456463485956192,
+  "finite": true
+ },
+ "seed duration|{\"dur\": 2.0, \"noise\": -10.0}": {
+  "factor": "seed duration",
+  "setting": {
+   "noise": -10.0,
+   "dur": 2.0
+  },
+  "size": 0.5867650434226406,
+  "corr": 0.10512824436539121,
+  "offdiag_skill": -0.22092205844276375,
+  "spec_rmse": 0.08210539817810059,
+  "map_rmse": 0.11443352699279785,
+  "finite": true
+ },
+ "seed duration|{\"dur\": 4.0, \"noise\": -10.0}": {
+  "factor": "seed duration",
+  "setting": {
+   "noise": -10.0,
+   "dur": 4.0
+  },
+  "size": 0.5746041004445267,
+  "corr": 0.08848328444474188,
+  "offdiag_skill": -0.22848415612216758,
+  "spec_rmse": 0.08970700949430466,
+  "map_rmse": 0.11462900042533875,
+  "finite": true
+ },
+ "pump duration|{\"noise\": -10.0, \"pdur\": 0.25}": {
+  "factor": "pump duration",
+  "setting": {
+   "noise": -10.0,
+   "pdur": 0.25
+  },
+  "size": 0.51879082089962,
+  "corr": 0.017113112176862757,
+  "offdiag_skill": -0.25138766482093783,
+  "spec_rmse": 0.15414060652256012,
+  "map_rmse": 0.11976755410432816,
+  "finite": true
+ },
+ "pump duration|{\"noise\": -10.0, \"pdur\": 0.5}": {
+  "factor": "pump duration",
+  "setting": {
+   "noise": -10.0,
+   "pdur": 0.5
+  },
+  "size": 0.5426446541195423,
+  "corr": -0.011496712140971997,
+  "offdiag_skill": -0.30694047941101715,
+  "spec_rmse": 0.11977784335613251,
+  "map_rmse": 0.11991515010595322,
+  "finite": true
+ },
+ "pump duration|{\"noise\": -10.0, \"pdur\": 0.75}": {
+  "factor": "pump duration",
+  "setting": {
+   "noise": -10.0,
+   "pdur": 0.75
+  },
+  "size": 0.5648698656001642,
+  "corr": 0.07018233145596016,
+  "offdiag_skill": -0.23979019678907873,
+  "spec_rmse": 0.08531080186367035,
+  "map_rmse": 0.11562371253967285,
+  "finite": true
+ },
+ "pump duration|{\"noise\": -10.0, \"pdur\": 1.5}": {
+  "factor": "pump duration",
+  "setting": {
+   "noise": -10.0,
+   "pdur": 1.5
+  },
+  "size": 0.536064288683079,
+  "corr": 0.04134931063642464,
+  "offdiag_skill": -0.24303314401359416,
+  "spec_rmse": 0.12740416824817657,
+  "map_rmse": 0.1149723157286644,
+  "finite": true
+ },
+ "pump duration|{\"noise\": -10.0, \"pdur\": 2.0}": {
+  "factor": "pump duration",
+  "setting": {
+   "noise": -10.0,
+   "pdur": 2.0
+  },
+  "size": 0.5318596788739017,
+  "corr": 0.02943335746336615,
+  "offdiag_skill": -0.25156588591455653,
+  "spec_rmse": 0.1868136078119278,
+  "map_rmse": 0.11549174785614014,
+  "finite": true
+ },
+ "seed delay (envelope + carrier)|{\"noise\": -10.0, \"tau\": -1.0}": {
+  "factor": "seed delay (envelope + carrier)",
+  "setting": {
+   "noise": -10.0,
+   "tau": -1.0
+  },
+  "size": 0.5777489588689617,
+  "corr": 0.07151312217045266,
+  "offdiag_skill": -0.25116059571527344,
+  "spec_rmse": 0.08732852339744568,
+  "map_rmse": 0.11598668247461319,
+  "finite": true
+ },
+ "seed delay (envelope + carrier)|{\"noise\": -10.0, \"tau\": -0.5}": {
+  "factor": "seed delay (envelope + carrier)",
+  "setting": {
+   "noise": -10.0,
+   "tau": -0.5
+  },
+  "size": 0.5904275245511844,
+  "corr": 0.09261189434252824,
+  "offdiag_skill": -0.23924343870632991,
+  "spec_rmse": 0.0818072259426117,
+  "map_rmse": 0.1154080480337143,
+  "finite": true
+ },
+ "seed delay (envelope + carrier)|{\"noise\": -10.0, \"tau\": -0.25}": {
+  "factor": "seed delay (envelope + carrier)",
+  "setting": {
+   "noise": -10.0,
+   "tau": -0.25
+  },
+  "size": 0.5841425697713314,
+  "corr": 0.09423390394267231,
+  "offdiag_skill": -0.23113047220173996,
+  "spec_rmse": 0.07882397621870041,
+  "map_rmse": 0.11500432342290878,
+  "finite": true
+ },
+ "seed delay (envelope + carrier)|{\"noise\": -10.0, \"tau\": -0.1}": {
+  "factor": "seed delay (envelope + carrier)",
+  "setting": {
+   "noise": -10.0,
+   "tau": -0.1
+  },
+  "size": 0.583083414441326,
+  "corr": 0.09528617260773758,
+  "offdiag_skill": -0.22886669445022484,
+  "spec_rmse": 0.07804816961288452,
+  "map_rmse": 0.11481902003288269,
+  "finite": true
+ },
+ "seed delay (envelope + carrier)|{\"noise\": -10.0, \"tau\": -0.05}": {
+  "factor": "seed delay (envelope + carrier)",
+  "setting": {
+   "noise": -10.0,
+   "tau": -0.05
+  },
+  "size": 0.5836129846316785,
+  "corr": 0.09542917023302262,
+  "offdiag_skill": -0.2292167101094581,
+  "spec_rmse": 0.07808325439691544,
+  "map_rmse": 0.1148030012845993,
+  "finite": true
+ },
+ "seed delay (envelope + carrier)|{\"noise\": -10.0, \"tau\": 0.05}": {
+  "factor": "seed delay (envelope + carrier)",
+  "setting": {
+   "noise": -10.0,
+   "tau": 0.05
+  },
+  "size": 0.5848504991871013,
+  "corr": 0.09421587577853302,
+  "offdiag_skill": -0.23184570243855165,
+  "spec_rmse": 0.07847832143306732,
+  "map_rmse": 0.11489082127809525,
+  "finite": true
+ },
+ "seed delay (envelope + carrier)|{\"noise\": -10.0, \"tau\": 0.1}": {
+  "factor": "seed delay (envelope + carrier)",
+  "setting": {
+   "noise": -10.0,
+   "tau": 0.1
+  },
+  "size": 0.5858747554660825,
+  "corr": 0.09304324847345417,
+  "offdiag_skill": -0.23422584819813208,
+  "spec_rmse": 0.0787724107503891,
+  "map_rmse": 0.11498843133449554,
+  "finite": true
+ },
+ "seed delay (envelope + carrier)|{\"noise\": -10.0, \"tau\": 0.25}": {
+  "factor": "seed delay (envelope + carrier)",
+  "setting": {
+   "noise": -10.0,
+   "tau": 0.25
+  },
+  "size": 0.5884770853078842,
+  "corr": 0.08410222252950218,
+  "offdiag_skill": -0.24732081836830982,
+  "spec_rmse": 0.07988204807043076,
+  "map_rmse": 0.1155824288725853,
+  "finite": true
+ },
+ "seed delay (envelope + carrier)|{\"noise\": -10.0, \"tau\": 0.5}": {
+  "factor": "seed delay (envelope + carrier)",
+  "setting": {
+   "noise": -10.0,
+   "tau": 0.5
+  },
+  "size": 0.5879656455979339,
+  "corr": 0.06999181056661316,
+  "offdiag_skill": -0.26339804023066116,
+  "spec_rmse": 0.08156996220350266,
+  "map_rmse": 0.11632081121206284,
+  "finite": true
+ },
+ "seed delay (envelope + carrier)|{\"noise\": -10.0, \"tau\": 1.0}": {
+  "factor": "seed delay (envelope + carrier)",
+  "setting": {
+   "noise": -10.0,
+   "tau": 1.0
+  },
+  "size": 0.5749628752779259,
+  "corr": 0.07417008941014229,
+  "offdiag_skill": -0.24529221221410724,
+  "spec_rmse": 0.08622659742832184,
+  "map_rmse": 0.11562038213014603,
+  "finite": true
+ },
+ "seed phase linear in frequency|{\"noise\": -10.0, \"ph_lin\": -1.0}": {
+  "factor": "seed phase linear in frequency",
+  "setting": {
+   "noise": -10.0,
+   "ph_lin": -1.0
+  },
+  "size": 0.5776871194808257,
+  "corr": 0.07012286041655712,
+  "offdiag_skill": -0.25270426152646003,
+  "spec_rmse": 0.08749563992023468,
+  "map_rmse": 0.11607306450605392,
+  "finite": true
+ },
+ "seed phase linear in frequency|{\"noise\": -10.0, \"ph_lin\": -0.5}": {
+  "factor": "seed phase linear in frequency",
+  "setting": {
+   "noise": -10.0,
+   "ph_lin": -0.5
+  },
+  "size": 0.5904958679507362,
+  "corr": 0.09278178013724678,
+  "offdiag_skill": -0.23911085448257746,
+  "spec_rmse": 0.0820125862956047,
+  "map_rmse": 0.11541580408811569,
+  "finite": true
+ },
+ "seed phase linear in frequency|{\"noise\": -10.0, \"ph_lin\": -0.25}": {
+  "factor": "seed phase linear in frequency",
+  "setting": {
+   "noise": -10.0,
+   "ph_lin": -0.25
+  },
+  "size": 0.5842792920893557,
+  "corr": 0.09432657791303152,
+  "offdiag_skill": -0.23115615882796361,
+  "spec_rmse": 0.07892581820487976,
+  "map_rmse": 0.1150158941745758,
+  "finite": true
+ },
+ "seed phase linear in frequency|{\"noise\": -10.0, \"ph_lin\": -0.1}": {
+  "factor": "seed phase linear in frequency",
+  "setting": {
+   "noise": -10.0,
+   "ph_lin": -0.1
+  },
+  "size": 0.5831280848534918,
+  "corr": 0.09526652255490094,
+  "offdiag_skill": -0.2289331936487184,
+  "spec_rmse": 0.0780685767531395,
+  "map_rmse": 0.11482641845941544,
+  "finite": true
+ },
+ "seed phase linear in frequency|{\"noise\": -10.0, \"ph_lin\": 0.1}": {
+  "factor": "seed phase linear in frequency",
+  "setting": {
+   "noise": -10.0,
+   "ph_lin": 0.1
+  },
+  "size": 0.5859288459838967,
+  "corr": 0.09294951515792463,
+  "offdiag_skill": -0.23438900825352998,
+  "spec_rmse": 0.07877316325902939,
+  "map_rmse": 0.11499197036027908,
+  "finite": true
+ },
+ "seed phase linear in frequency|{\"noise\": -10.0, \"ph_lin\": 0.25}": {
+  "factor": "seed phase linear in frequency",
+  "setting": {
+   "noise": -10.0,
+   "ph_lin": 0.25
+  },
+  "size": 0.5885466128925151,
+  "corr": 0.08383166522435752,
+  "offdiag_skill": -0.24770943030538228,
+  "spec_rmse": 0.07988542318344116,
+  "map_rmse": 0.11559314280748367,
+  "finite": true
+ },
+ "seed phase linear in frequency|{\"noise\": -10.0, \"ph_lin\": 0.5}": {
+  "factor": "seed phase linear in frequency",
+  "setting": {
+   "noise": -10.0,
+   "ph_lin": 0.5
+  },
+  "size": 0.5875081194625092,
+  "corr": 0.06957630385094564,
+  "offdiag_skill": -0.26341250356513163,
+  "spec_rmse": 0.0815611407160759,
+  "map_rmse": 0.11630444973707199,
+  "finite": true
+ },
+ "seed phase linear in frequency|{\"noise\": -10.0, \"ph_lin\": 1.0}": {
+  "factor": "seed phase linear in frequency",
+  "setting": {
+   "noise": -10.0,
+   "ph_lin": 1.0
+  },
+  "size": 0.5733613913672903,
+  "corr": 0.07402625931613745,
+  "offdiag_skill": -0.2438556870322022,
+  "spec_rmse": 0.08631465584039688,
+  "map_rmse": 0.11555526405572891,
+  "finite": true
+ },
+ "seed phase quadratic in frequency|{\"noise\": -10.0, \"ph_quad\": -0.5}": {
+  "factor": "seed phase quadratic in frequency",
+  "setting": {
+   "noise": -10.0,
+   "ph_quad": -0.5
+  },
+  "size": 0.5814033324370718,
+  "corr": 0.07837915710301617,
+  "offdiag_skill": -0.2468900287023274,
+  "spec_rmse": 0.08413251489400864,
+  "map_rmse": 0.1158316433429718,
+  "finite": true
+ },
+ "seed phase quadratic in frequency|{\"noise\": -10.0, \"ph_quad\": -0.2}": {
+  "factor": "seed phase quadratic in frequency",
+  "setting": {
+   "noise": -10.0,
+   "ph_quad": -0.2
+  },
+  "size": 0.5675265478981898,
+  "corr": 0.09068040435134134,
+  "offdiag_skill": -0.21915930888217885,
+  "spec_rmse": 0.07653218507766724,
+  "map_rmse": 0.11454775929450989,
+  "finite": true
+ },
+ "seed phase quadratic in frequency|{\"noise\": -10.0, \"ph_quad\": -0.1}": {
+  "factor": "seed phase quadratic in frequency",
+  "setting": {
+   "noise": -10.0,
+   "ph_quad": -0.1
+  },
+  "size": 0.575241729355704,
+  "corr": 0.09339438382987353,
+  "offdiag_skill": -0.22345435345932724,
+  "spec_rmse": 0.07745499908924103,
+  "map_rmse": 0.11459197849035263,
+  "finite": true
+ },
+ "seed phase quadratic in frequency|{\"noise\": -10.0, \"ph_quad\": 0.1}": {
+  "factor": "seed phase quadratic in frequency",
+  "setting": {
+   "noise": -10.0,
+   "ph_quad": 0.1
+  },
+  "size": 0.5881624963337111,
+  "corr": 0.08939719965331785,
+  "offdiag_skill": -0.24077496186682548,
+  "spec_rmse": 0.07822910696268082,
+  "map_rmse": 0.1152205839753151,
+  "finite": true
+ },
+ "seed phase quadratic in frequency|{\"noise\": -10.0, \"ph_quad\": 0.2}": {
+  "factor": "seed phase quadratic in frequency",
+  "setting": {
+   "noise": -10.0,
+   "ph_quad": 0.2
+  },
+  "size": 0.5856683903751206,
+  "corr": 0.07881449892880996,
+  "offdiag_skill": -0.25068914203286913,
+  "spec_rmse": 0.08002184331417084,
+  "map_rmse": 0.11566560715436935,
+  "finite": true
+ },
+ "seed phase quadratic in frequency|{\"noise\": -10.0, \"ph_quad\": 0.5}": {
+  "factor": "seed phase quadratic in frequency",
+  "setting": {
+   "noise": -10.0,
+   "ph_quad": 0.5
+  },
+  "size": 0.5839521289284172,
+  "corr": 0.06794325865605082,
+  "offdiag_skill": -0.26164886780296076,
+  "spec_rmse": 0.08488886058330536,
+  "map_rmse": 0.11604300141334534,
+  "finite": true
+ },
+ "seed-pump phase offset|{\"noise\": -10.0, \"phi_off\": 0.5}": {
+  "factor": "seed-pump phase offset",
+  "setting": {
+   "noise": -10.0,
+   "phi_off": 0.5
+  },
+  "size": 0.57727239812363,
+  "corr": 0.0816520691064523,
+  "offdiag_skill": -0.23897245014573054,
+  "spec_rmse": 0.07966438680887222,
+  "map_rmse": 0.11517074704170227,
+  "finite": true
+ },
+ "seed-pump phase offset|{\"noise\": -10.0, \"phi_off\": 1.0}": {
+  "factor": "seed-pump phase offset",
+  "setting": {
+   "noise": -10.0,
+   "phi_off": 1.0
+  },
+  "size": 0.5760335814585485,
+  "corr": 0.06597014260144776,
+  "offdiag_skill": -0.25581265194387603,
+  "spec_rmse": 0.08109326660633087,
+  "map_rmse": 0.1157870963215828,
+  "finite": true
+ },
+ "seed-pump phase offset|{\"noise\": -10.0, \"phi_off\": 1.5}": {
+  "factor": "seed-pump phase offset",
+  "setting": {
+   "noise": -10.0,
+   "phi_off": 1.5
+  },
+  "size": 0.5712481228872425,
+  "corr": 0.06713062654757954,
+  "offdiag_skill": -0.24962792909509948,
+  "spec_rmse": 0.0840584933757782,
+  "map_rmse": 0.11557342857122421,
+  "finite": true
+ },
+ "seed-pump phase offset|{\"noise\": -10.0, \"phi_off\": 2.0}": {
+  "factor": "seed-pump phase offset",
+  "setting": {
+   "noise": -10.0,
+   "phi_off": 2.0
+  },
+  "size": 0.575272568716181,
+  "corr": 0.07407544501597402,
+  "offdiag_skill": -0.24571138525104602,
+  "spec_rmse": 0.08728277683258057,
+  "map_rmse": 0.11559032648801804,
+  "finite": true
+ },
+ "seed-pump phase offset|{\"noise\": -10.0, \"phi_off\": 2.5}": {
+  "factor": "seed-pump phase offset",
+  "setting": {
+   "noise": -10.0,
+   "phi_off": 2.5
+  },
+  "size": 0.5838051722051268,
+  "corr": 0.07140269960182463,
+  "offdiag_skill": -0.2574579484195495,
+  "spec_rmse": 0.09021306037902832,
+  "map_rmse": 0.11628058552742004,
+  "finite": true
+ },
+ "seed-pump phase offset|{\"noise\": -10.0, \"phi_off\": 3.0}": {
+  "factor": "seed-pump phase offset",
+  "setting": {
+   "noise": -10.0,
+   "phi_off": 3.0
+  },
+  "size": 0.5832932844422487,
+  "corr": 0.06024541045052361,
+  "offdiag_skill": -0.26994956900691147,
+  "spec_rmse": 0.09268441051244736,
+  "map_rmse": 0.11671821773052216,
+  "finite": true
+ },
+ "seed-pump phase offset|{\"noise\": -10.0, \"phi_off\": 3.5}": {
+  "factor": "seed-pump phase offset",
+  "setting": {
+   "noise": -10.0,
+   "phi_off": 3.5
+  },
+  "size": 0.5880496528978241,
+  "corr": 0.055096748036918414,
+  "offdiag_skill": -0.2810031471554339,
+  "spec_rmse": 0.09213860332965851,
+  "map_rmse": 0.11700885742902756,
+  "finite": true
+ },
+ "seed-pump phase offset|{\"noise\": -10.0, \"phi_off\": 4.0}": {
+  "factor": "seed-pump phase offset",
+  "setting": {
+   "noise": -10.0,
+   "phi_off": 4.0
+  },
+  "size": 0.5880880581971032,
+  "corr": 0.05719333895094803,
+  "offdiag_skill": -0.2785781249030959,
+  "spec_rmse": 0.09123951196670532,
+  "map_rmse": 0.11694654822349548,
+  "finite": true
+ },
+ "seed-pump phase offset|{\"noise\": -10.0, \"phi_off\": 4.5}": {
+  "factor": "seed-pump phase offset",
+  "setting": {
+   "noise": -10.0,
+   "phi_off": 4.5
+  },
+  "size": 0.589896249676484,
+  "corr": 0.0746328410140214,
+  "offdiag_skill": -0.25992631934863575,
+  "spec_rmse": 0.0881572812795639,
+  "map_rmse": 0.11625443398952484,
+  "finite": true
+ },
+ "seed-pump phase offset|{\"noise\": -10.0, \"phi_off\": 5.0}": {
+  "factor": "seed-pump phase offset",
+  "setting": {
+   "noise": -10.0,
+   "phi_off": 5.0
+  },
+  "size": 0.5926793655906446,
+  "corr": 0.0907200092389092,
+  "offdiag_skill": -0.24373307535274072,
+  "spec_rmse": 0.08520182967185974,
+  "map_rmse": 0.11569374799728394,
+  "finite": true
+ },
+ "seed-pump phase offset|{\"noise\": -10.0, \"phi_off\": 5.5}": {
+  "factor": "seed-pump phase offset",
+  "setting": {
+   "noise": -10.0,
+   "phi_off": 5.5
+  },
+  "size": 0.5861464780493496,
+  "corr": 0.0931422345858464,
+  "offdiag_skill": -0.2343777082093763,
+  "spec_rmse": 0.08131192624568939,
+  "map_rmse": 0.11525274068117142,
+  "finite": true
+ },
+ "seed-pump phase offset|{\"noise\": -10.0, \"phi_off\": 6.0}": {
+  "factor": "seed-pump phase offset",
+  "setting": {
+   "noise": -10.0,
+   "phi_off": 6.0
+  },
+  "size": 0.5870600996964235,
+  "corr": 0.09432607585805217,
+  "offdiag_skill": -0.23388940966117366,
+  "spec_rmse": 0.07815162092447281,
+  "map_rmse": 0.11504629254341125,
+  "finite": true
+ },
+ "phase sign|{\"noise\": -10.0, \"phi_sign\": -1.0}": {
+  "factor": "phase sign",
+  "setting": {
+   "noise": -10.0,
+   "phi_sign": -1.0
+  },
+  "size": 0.585249260072992,
+  "corr": 0.07381186743114762,
+  "offdiag_skill": -0.25612001481861485,
+  "spec_rmse": 0.09183314442634583,
+  "map_rmse": 0.11592976748943329,
+  "finite": true
+ },
+ "seed chirp|{\"chirp\": -1.0, \"noise\": -10.0}": {
+  "factor": "seed chirp",
+  "setting": {
+   "noise": -10.0,
+   "chirp": -1.0
+  },
+  "size": 0.5862420358773129,
+  "corr": 0.10148037490655444,
+  "offdiag_skill": -0.22469560145595377,
+  "spec_rmse": 0.07922279089689255,
+  "map_rmse": 0.11462496966123581,
+  "finite": true
+ },
+ "seed chirp|{\"chirp\": -0.5, \"noise\": -10.0}": {
+  "factor": "seed chirp",
+  "setting": {
+   "noise": -10.0,
+   "chirp": -0.5
+  },
+  "size": 0.5849875975378556,
+  "corr": 0.10034742354072536,
+  "offdiag_skill": -0.22480649284070692,
+  "spec_rmse": 0.07827341556549072,
+  "map_rmse": 0.1146332323551178,
+  "finite": true
+ },
+ "seed chirp|{\"chirp\": 0.5, \"noise\": -10.0}": {
+  "factor": "seed chirp",
+  "setting": {
+   "noise": -10.0,
+   "chirp": 0.5
+  },
+  "size": 0.5835280129850395,
+  "corr": 0.10105474255816194,
+  "offdiag_skill": -0.2225683956829106,
+  "spec_rmse": 0.07845545560121536,
+  "map_rmse": 0.11451345682144165,
+  "finite": true
+ },
+ "seed chirp|{\"chirp\": 1.0, \"noise\": -10.0}": {
+  "factor": "seed chirp",
+  "setting": {
+   "noise": -10.0,
+   "chirp": 1.0
+  },
+  "size": 0.5849718309806652,
+  "corr": 0.10326310716582884,
+  "offdiag_skill": -0.22138002529777684,
+  "spec_rmse": 0.07945825904607773,
+  "map_rmse": 0.11445401608943939,
+  "finite": true
+ },
+ "detector resolution|{\"det_fwhm\": 0.5, \"noise\": -10.0}": {
+  "factor": "detector resolution",
+  "setting": {
+   "noise": -10.0,
+   "det_fwhm": 0.5
+  },
+  "size": 0.5936676933927738,
+  "corr": 0.08427568808991767,
+  "offdiag_skill": -0.2523778234634359,
+  "spec_rmse": 0.09223996847867966,
+  "map_rmse": 0.11604509502649307,
+  "finite": true
+ },
+ "detector resolution|{\"det_fwhm\": 0.75, \"noise\": -10.0}": {
+  "factor": "detector resolution",
+  "setting": {
+   "noise": -10.0,
+   "det_fwhm": 0.75
+  },
+  "size": 0.5877560105323986,
+  "corr": 0.09331934624604211,
+  "offdiag_skill": -0.23575911460683047,
+  "spec_rmse": 0.08354876935482025,
+  "map_rmse": 0.11492671817541122,
+  "finite": true
+ },
+ "detector resolution|{\"det_fwhm\": 1.5, \"noise\": -10.0}": {
+  "factor": "detector resolution",
+  "setting": {
+   "noise": -10.0,
+   "det_fwhm": 1.5
+  },
+  "size": 0.5915873063796342,
+  "corr": 0.08511476805025106,
+  "offdiag_skill": -0.24926990834156043,
+  "spec_rmse": 0.07391349971294403,
+  "map_rmse": 0.11719689518213272,
+  "finite": true
+ },
+ "detector resolution|{\"det_fwhm\": 2.0, \"noise\": -10.0}": {
+  "factor": "detector resolution",
+  "setting": {
+   "noise": -10.0,
+   "det_fwhm": 2.0
+  },
+  "size": 0.6189271986948597,
+  "corr": 0.06255106648253089,
+  "offdiag_skill": -0.30564176457744874,
+  "spec_rmse": 0.07398879528045654,
+  "map_rmse": 0.12123092263936996,
+  "finite": true
+ },
+ "detector noise|{\"det_noise\": 0.0, \"noise\": -10.0}": {
+  "factor": "detector noise",
+  "setting": {
+   "noise": -10.0,
+   "det_noise": 0.0
+  },
+  "size": 1.0414485312363617,
+  "corr": 0.07590029601885209,
+  "offdiag_skill": -0.9265225395958979,
+  "spec_rmse": 0.07819218188524246,
+  "map_rmse": 0.15138226747512817,
+  "finite": true
+ },
+ "detector noise|{\"det_noise\": 4.0, \"noise\": -10.0}": {
+  "factor": "detector noise",
+  "setting": {
+   "noise": -10.0,
+   "det_noise": 4.0
+  },
+  "size": 0.358207371938979,
+  "corr": 0.060081640781771146,
+  "offdiag_skill": -0.08526914801898998,
+  "spec_rmse": 0.07875862717628479,
+  "map_rmse": 0.11392495036125183,
+  "finite": true
+ },
+ "noise shape|{\"noise\": -10.0, \"white\": 1.0}": {
+  "factor": "noise shape",
+  "setting": {
+   "noise": -10.0,
+   "white": 1.0
+  },
+  "size": 1.1339589378639159,
+  "corr": 0.034163965137326995,
+  "offdiag_skill": -1.208381805520774,
+  "spec_rmse": 0.09594560414552689,
+  "map_rmse": 0.15307113528251648,
+  "finite": true
+ },
+ "pump wavelength|{\"dlam_pump\": -0.4, \"noise\": -10.0}": {
+  "factor": "pump wavelength",
+  "setting": {
+   "noise": -10.0,
+   "dlam_pump": -0.4
+  },
+  "size": 0.5383268167043801,
+  "corr": 0.004534351849875646,
+  "offdiag_skill": -0.2849138351887489,
+  "spec_rmse": 0.09251692146062851,
+  "map_rmse": 0.11686807125806808,
+  "finite": true
+ },
+ "pump wavelength|{\"dlam_pump\": -0.2, \"noise\": -10.0}": {
+  "factor": "pump wavelength",
+  "setting": {
+   "noise": -10.0,
+   "dlam_pump": -0.2
+  },
+  "size": 0.528431371644033,
+  "corr": 0.05309451945287561,
+  "offdiag_skill": -0.22312609505506642,
+  "spec_rmse": 0.08746211975812912,
+  "map_rmse": 0.11429958045482635,
+  "finite": true
+ },
+ "pump wavelength|{\"dlam_pump\": 0.2, \"noise\": -10.0}": {
+  "factor": "pump wavelength",
+  "setting": {
+   "noise": -10.0,
+   "dlam_pump": 0.2
+  },
+  "size": 0.6582887025165991,
+  "corr": 0.09354475763807221,
+  "offdiag_skill": -0.310185101595395,
+  "spec_rmse": 0.09708288311958313,
+  "map_rmse": 0.11858297884464264,
+  "finite": true
+ },
+ "pump wavelength|{\"dlam_pump\": 0.4, \"noise\": -10.0}": {
+  "factor": "pump wavelength",
+  "setting": {
+   "noise": -10.0,
+   "dlam_pump": 0.4
+  },
+  "size": 0.646926157075837,
+  "corr": 0.0342285302650313,
+  "offdiag_skill": -0.37422678961548916,
+  "spec_rmse": 0.11752749979496002,
+  "map_rmse": 0.12114936858415604,
+  "finite": true
+ },
+ "seed wavelength|{\"dlam_seed\": -0.3, \"noise\": -10.0}": {
+  "factor": "seed wavelength",
+  "setting": {
+   "noise": -10.0,
+   "dlam_seed": -0.3
+  },
+  "size": 0.6135838106244998,
+  "corr": 0.06369687376851808,
+  "offdiag_skill": -0.29831835159697195,
+  "spec_rmse": 0.09512980282306671,
+  "map_rmse": 0.11778993904590607,
+  "finite": true
+ },
+ "seed wavelength|{\"dlam_seed\": -0.15, \"noise\": -10.0}": {
+  "factor": "seed wavelength",
+  "setting": {
+   "noise": -10.0,
+   "dlam_seed": -0.15
+  },
+  "size": 0.6037698996093871,
+  "corr": 0.07731497008842587,
+  "offdiag_skill": -0.2711771882171461,
+  "spec_rmse": 0.08382675051689148,
+  "map_rmse": 0.1165013462305069,
+  "finite": true
+ },
+ "seed wavelength|{\"dlam_seed\": 0.15, \"noise\": -10.0}": {
+  "factor": "seed wavelength",
+  "setting": {
+   "noise": -10.0,
+   "dlam_seed": 0.15
+  },
+  "size": 0.5803802000625847,
+  "corr": 0.08727909899237643,
+  "offdiag_skill": -0.23553105475573075,
+  "spec_rmse": 0.07856988906860352,
+  "map_rmse": 0.11507678776979446,
+  "finite": true
+ },
+ "seed wavelength|{\"dlam_seed\": 0.3, \"noise\": -10.0}": {
+  "factor": "seed wavelength",
+  "setting": {
+   "noise": -10.0,
+   "dlam_seed": 0.3
+  },
+  "size": 0.5809109279420207,
+  "corr": 0.06154411962757297,
+  "offdiag_skill": -0.2659542029180033,
+  "spec_rmse": 0.08474082499742508,
+  "map_rmse": 0.11633075773715973,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.0, \"seed_amp\": 0.0, \"seed_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.0,
+   "seed_amp": 0.0,
+   "seed_phase": 0.3
+  },
+  "size": 0.5180443461785216,
+  "corr": 0.10462138323411704,
+  "offdiag_skill": -0.15997291245991047,
+  "spec_rmse": 0.07460614293813705,
+  "map_rmse": 0.1115347370505333,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.0, \"seed_amp\": 0.0, \"seed_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.0,
+   "seed_amp": 0.0,
+   "seed_phase": 1.0
+  },
+  "size": 0.41370109767369767,
+  "corr": 0.13010794848652235,
+  "offdiag_skill": -0.06349699600652792,
+  "spec_rmse": 0.07077271491289139,
+  "map_rmse": 0.1067628264427185,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.0, \"seed_amp\": 0.1, \"seed_phase\": 0.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.0,
+   "seed_amp": 0.1,
+   "seed_phase": 0.0
+  },
+  "size": 0.5576179387960893,
+  "corr": 0.09923324681774771,
+  "offdiag_skill": -0.20026928856608706,
+  "spec_rmse": 0.07691293209791183,
+  "map_rmse": 0.11349194496870041,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.0, \"seed_amp\": 0.1, \"seed_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.0,
+   "seed_amp": 0.1,
+   "seed_phase": 0.3
+  },
+  "size": 0.4999309141200529,
+  "corr": 0.10681379217708117,
+  "offdiag_skill": -0.1431318853654766,
+  "spec_rmse": 0.07370292395353317,
+  "map_rmse": 0.11076036840677261,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.0, \"seed_amp\": 0.1, \"seed_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.0,
+   "seed_amp": 0.1,
+   "seed_phase": 1.0
+  },
+  "size": 0.4041591159731443,
+  "corr": 0.1321981580319262,
+  "offdiag_skill": -0.056486409657270864,
+  "spec_rmse": 0.07053206115961075,
+  "map_rmse": 0.10642685741186142,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.0, \"seed_amp\": 0.3, \"seed_phase\": 0.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.0,
+   "seed_amp": 0.3,
+   "seed_phase": 0.0
+  },
+  "size": 0.47432601456863555,
+  "corr": 0.10630066336556637,
+  "offdiag_skill": -0.12414282809618295,
+  "spec_rmse": 0.07346552610397339,
+  "map_rmse": 0.10997703671455383,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.0, \"seed_amp\": 0.3, \"seed_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.0,
+   "seed_amp": 0.3,
+   "seed_phase": 0.3
+  },
+  "size": 0.4381444847732206,
+  "corr": 0.11457649574038593,
+  "offdiag_skill": -0.09156847015060593,
+  "spec_rmse": 0.07151488214731216,
+  "map_rmse": 0.10835232585668564,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.0, \"seed_amp\": 0.3, \"seed_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.0,
+   "seed_amp": 0.3,
+   "seed_phase": 1.0
+  },
+  "size": 0.3691030450097432,
+  "corr": 0.12791144679656857,
+  "offdiag_skill": -0.04181204882703407,
+  "spec_rmse": 0.07049860805273056,
+  "map_rmse": 0.10575932264328003,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.03, \"seed_amp\": 0.0, \"seed_phase\": 0.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.03,
+   "seed_amp": 0.0,
+   "seed_phase": 0.0
+  },
+  "size": 0.5420418255303128,
+  "corr": 0.1008920283145381,
+  "offdiag_skill": -0.18443394220609755,
+  "spec_rmse": 0.07627056539058685,
+  "map_rmse": 0.11255457252264023,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.03, \"seed_amp\": 0.0, \"seed_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.03,
+   "seed_amp": 0.0,
+   "seed_phase": 0.3
+  },
+  "size": 0.48638629794068483,
+  "corr": 0.10956903232091551,
+  "offdiag_skill": -0.12998587882541796,
+  "spec_rmse": 0.07307405769824982,
+  "map_rmse": 0.11000920087099075,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.03, \"seed_amp\": 0.0, \"seed_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.03,
+   "seed_amp": 0.0,
+   "seed_phase": 1.0
+  },
+  "size": 0.39578530795186156,
+  "corr": 0.1334912115205897,
+  "offdiag_skill": -0.05097828946946252,
+  "spec_rmse": 0.07007478177547455,
+  "map_rmse": 0.10610895603895187,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.03, \"seed_amp\": 0.1, \"seed_phase\": 0.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.03,
+   "seed_amp": 0.1,
+   "seed_phase": 0.0
+  },
+  "size": 0.521566924827792,
+  "corr": 0.10461802850044885,
+  "offdiag_skill": -0.1629014502612688,
+  "spec_rmse": 0.07515358179807663,
+  "map_rmse": 0.11160403490066528,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.03, \"seed_amp\": 0.1, \"seed_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.03,
+   "seed_amp": 0.1,
+   "seed_phase": 0.3
+  },
+  "size": 0.4725583110012172,
+  "corr": 0.11320572871861823,
+  "offdiag_skill": -0.11631874137845868,
+  "spec_rmse": 0.07228408753871918,
+  "map_rmse": 0.10938023030757904,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.03, \"seed_amp\": 0.1, \"seed_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.03,
+   "seed_amp": 0.1,
+   "seed_phase": 1.0
+  },
+  "size": 0.3884784518727587,
+  "corr": 0.1342110686362478,
+  "offdiag_skill": -0.046639291233459085,
+  "spec_rmse": 0.0698552206158638,
+  "map_rmse": 0.10589323192834854,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.03, \"seed_amp\": 0.3, \"seed_phase\": 0.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.03,
+   "seed_amp": 0.3,
+   "seed_phase": 0.0
+  },
+  "size": 0.4539050804317398,
+  "corr": 0.10764356693001194,
+  "offdiag_skill": -0.10830989823109131,
+  "spec_rmse": 0.07242366671562195,
+  "map_rmse": 0.10906165838241577,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.03, \"seed_amp\": 0.3, \"seed_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.03,
+   "seed_amp": 0.3,
+   "seed_phase": 0.3
+  },
+  "size": 0.422835213279919,
+  "corr": 0.11725022213304144,
+  "offdiag_skill": -0.0796345722239897,
+  "spec_rmse": 0.07069537043571472,
+  "map_rmse": 0.107671357691288,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.03, \"seed_amp\": 0.3, \"seed_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.03,
+   "seed_amp": 0.3,
+   "seed_phase": 1.0
+  },
+  "size": 0.36145587891277947,
+  "corr": 0.12607309520260315,
+  "offdiag_skill": -0.039510629533187014,
+  "spec_rmse": 0.07012678682804108,
+  "map_rmse": 0.10557302087545395,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.1, \"seed_amp\": 0.0, \"seed_phase\": 0.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.1,
+   "seed_amp": 0.0,
+   "seed_phase": 0.0
+  },
+  "size": 0.5762211250867345,
+  "corr": 0.0736965140031319,
+  "offdiag_skill": -0.2470998085685122,
+  "spec_rmse": 0.07109874486923218,
+  "map_rmse": 0.11491811275482178,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.1, \"seed_amp\": 0.0, \"seed_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.1,
+   "seed_amp": 0.0,
+   "seed_phase": 0.3
+  },
+  "size": 0.5440472579013663,
+  "corr": 0.07702951771085607,
+  "offdiag_skill": -0.21217202305388383,
+  "spec_rmse": 0.06969127058982849,
+  "map_rmse": 0.113404281437397,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.1, \"seed_amp\": 0.0, \"seed_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.1,
+   "seed_amp": 0.0,
+   "seed_phase": 1.0
+  },
+  "size": 0.492714596473436,
+  "corr": 0.08629494822064991,
+  "offdiag_skill": -0.15773011239751372,
+  "spec_rmse": 0.0689755529165268,
+  "map_rmse": 0.11091272532939911,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.1, \"seed_amp\": 0.1, \"seed_phase\": 0.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.1,
+   "seed_amp": 0.1,
+   "seed_phase": 0.0
+  },
+  "size": 0.5658613088519445,
+  "corr": 0.07589644318681348,
+  "offdiag_skill": -0.23430529949784068,
+  "spec_rmse": 0.07077670097351074,
+  "map_rmse": 0.11435956507921219,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.1, \"seed_amp\": 0.1, \"seed_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.1,
+   "seed_amp": 0.1,
+   "seed_phase": 0.3
+  },
+  "size": 0.5371970949531427,
+  "corr": 0.07634253659927386,
+  "offdiag_skill": -0.20655874106112804,
+  "spec_rmse": 0.06941723078489304,
+  "map_rmse": 0.11315321922302246,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.1, \"seed_amp\": 0.1, \"seed_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.1,
+   "seed_amp": 0.1,
+   "seed_phase": 1.0
+  },
+  "size": 0.4922154244627104,
+  "corr": 0.08420182487617275,
+  "offdiag_skill": -0.15938515013508578,
+  "spec_rmse": 0.0690169706940651,
+  "map_rmse": 0.11098752170801163,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.1, \"seed_amp\": 0.3, \"seed_phase\": 0.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.1,
+   "seed_amp": 0.3,
+   "seed_phase": 0.0
+  },
+  "size": 0.5309302612582255,
+  "corr": 0.07300552949718639,
+  "offdiag_skill": -0.2043652526212551,
+  "spec_rmse": 0.07006940245628357,
+  "map_rmse": 0.11310112476348877,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.1, \"seed_amp\": 0.3, \"seed_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.1,
+   "seed_amp": 0.3,
+   "seed_phase": 0.3
+  },
+  "size": 0.5143745528850777,
+  "corr": 0.07345996452859853,
+  "offdiag_skill": -0.18900930783702052,
+  "spec_rmse": 0.06935586780309677,
+  "map_rmse": 0.11241837590932846,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_amp\": 0.1, \"seed_amp\": 0.3, \"seed_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_amp": 0.1,
+   "seed_amp": 0.3,
+   "seed_phase": 1.0
+  },
+  "size": 0.48059939244091077,
+  "corr": 0.07326758304501463,
+  "offdiag_skill": -0.16055106422047655,
+  "spec_rmse": 0.06971141695976257,
+  "map_rmse": 0.11111124604940414,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_phase": 0.3
+  },
+  "size": 0.5605408751381412,
+  "corr": 0.09781812650763276,
+  "offdiag_skill": -0.20454395622670946,
+  "spec_rmse": 0.07745078951120377,
+  "map_rmse": 0.11363570392131805,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -10.0, \"pump_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -10.0,
+   "pump_phase": 1.0
+  },
+  "size": 0.5001026299384436,
+  "corr": 0.10217641209198325,
+  "offdiag_skill": -0.14790525566159782,
+  "spec_rmse": 0.07408561557531357,
+  "map_rmse": 0.11079425364732742,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.0, \"seed_amp\": 0.0, \"seed_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.0,
+   "seed_amp": 0.0,
+   "seed_phase": 0.3
+  },
+  "size": 0.7619315258665853,
+  "corr": 0.06046325408476732,
+  "offdiag_skill": -0.4884019312220513,
+  "spec_rmse": 0.08587706834077835,
+  "map_rmse": 0.12617450952529907,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.0, \"seed_amp\": 0.0, \"seed_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.0,
+   "seed_amp": 0.0,
+   "seed_phase": 1.0
+  },
+  "size": 0.5336442354073248,
+  "corr": 0.08700515803659425,
+  "offdiag_skill": -0.19191656790960462,
+  "spec_rmse": 0.07877637445926666,
+  "map_rmse": 0.11297924071550369,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.0, \"seed_amp\": 0.1, \"seed_phase\": 0.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.0,
+   "seed_amp": 0.1,
+   "seed_phase": 0.0
+  },
+  "size": 0.8744506781479013,
+  "corr": 0.053079497107211895,
+  "offdiag_skill": -0.6718331840310225,
+  "spec_rmse": 0.08969923853874207,
+  "map_rmse": 0.13345496356487274,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.0, \"seed_amp\": 0.1, \"seed_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.0,
+   "seed_amp": 0.1,
+   "seed_phase": 0.3
+  },
+  "size": 0.7054954262936695,
+  "corr": 0.06280486210962817,
+  "offdiag_skill": -0.40910671058659187,
+  "spec_rmse": 0.08408895879983902,
+  "map_rmse": 0.12284927815198898,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.0, \"seed_amp\": 0.1, \"seed_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.0,
+   "seed_amp": 0.1,
+   "seed_phase": 1.0
+  },
+  "size": 0.5064208511853132,
+  "corr": 0.09030484168114396,
+  "offdiag_skill": -0.16499756893461742,
+  "spec_rmse": 0.07830723375082016,
+  "map_rmse": 0.1117367222905159,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.0, \"seed_amp\": 0.3, \"seed_phase\": 0.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.0,
+   "seed_amp": 0.3,
+   "seed_phase": 0.0
+  },
+  "size": 0.6518700736143596,
+  "corr": 0.06644208591706266,
+  "offdiag_skill": -0.3383113779982961,
+  "spec_rmse": 0.08272720128297806,
+  "map_rmse": 0.11976802349090576,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.0, \"seed_amp\": 0.3, \"seed_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.0,
+   "seed_amp": 0.3,
+   "seed_phase": 0.3
+  },
+  "size": 0.5614949775847448,
+  "corr": 0.0747998159780061,
+  "offdiag_skill": -0.2312771678610659,
+  "spec_rmse": 0.07976730912923813,
+  "map_rmse": 0.11500265449285507,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.0, \"seed_amp\": 0.3, \"seed_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.0,
+   "seed_amp": 0.3,
+   "seed_phase": 1.0
+  },
+  "size": 0.43404775926301503,
+  "corr": 0.0909429713215861,
+  "offdiag_skill": -0.10945027147553407,
+  "spec_rmse": 0.0770343467593193,
+  "map_rmse": 0.10913613438606262,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.03, \"seed_amp\": 0.0, \"seed_phase\": 0.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.03,
+   "seed_amp": 0.0,
+   "seed_phase": 0.0
+  },
+  "size": 0.8442678744435355,
+  "corr": 0.05510510569359828,
+  "offdiag_skill": -0.6197413029075642,
+  "spec_rmse": 0.08989649266004562,
+  "map_rmse": 0.13119231164455414,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.03, \"seed_amp\": 0.0, \"seed_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.03,
+   "seed_amp": 0.0,
+   "seed_phase": 0.3
+  },
+  "size": 0.6781017226438992,
+  "corr": 0.06504003351249182,
+  "offdiag_skill": -0.3716144287213483,
+  "spec_rmse": 0.08358656615018845,
+  "map_rmse": 0.1210242509841919,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.03, \"seed_amp\": 0.0, \"seed_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.03,
+   "seed_amp": 0.0,
+   "seed_phase": 1.0
+  },
+  "size": 0.49014630613940624,
+  "corr": 0.09229291592606456,
+  "offdiag_skill": -0.1497693377741139,
+  "spec_rmse": 0.07753558456897736,
+  "map_rmse": 0.11091926693916321,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.03, \"seed_amp\": 0.1, \"seed_phase\": 0.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.03,
+   "seed_amp": 0.1,
+   "seed_phase": 0.0
+  },
+  "size": 0.7745355036481237,
+  "corr": 0.059300831853056415,
+  "offdiag_skill": -0.5080440470793333,
+  "spec_rmse": 0.08717187494039536,
+  "map_rmse": 0.12674517929553986,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.03, \"seed_amp\": 0.1, \"seed_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.03,
+   "seed_amp": 0.1,
+   "seed_phase": 0.3
+  },
+  "size": 0.6387282002762135,
+  "corr": 0.06896951745705993,
+  "offdiag_skill": -0.3198681623095571,
+  "spec_rmse": 0.0821351408958435,
+  "map_rmse": 0.11882414668798447,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.03, \"seed_amp\": 0.1, \"seed_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.03,
+   "seed_amp": 0.1,
+   "seed_phase": 1.0
+  },
+  "size": 0.4713139205251762,
+  "corr": 0.09500923218071843,
+  "offdiag_skill": -0.13257846427044984,
+  "spec_rmse": 0.07714604586362839,
+  "map_rmse": 0.11010252684354782,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.03, \"seed_amp\": 0.3, \"seed_phase\": 0.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.03,
+   "seed_amp": 0.3,
+   "seed_phase": 0.0
+  },
+  "size": 0.6030436105964971,
+  "corr": 0.06794695402755668,
+  "offdiag_skill": -0.2817116433096357,
+  "spec_rmse": 0.08130011707544327,
+  "map_rmse": 0.11714259535074234,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.03, \"seed_amp\": 0.3, \"seed_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.03,
+   "seed_amp": 0.3,
+   "seed_phase": 0.3
+  },
+  "size": 0.528073871341696,
+  "corr": 0.07881542028129941,
+  "offdiag_skill": -0.19562128537506893,
+  "spec_rmse": 0.07865859568119049,
+  "map_rmse": 0.11324797570705414,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.03, \"seed_amp\": 0.3, \"seed_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.03,
+   "seed_amp": 0.3,
+   "seed_phase": 1.0
+  },
+  "size": 0.41735640433921506,
+  "corr": 0.09477658841972587,
+  "offdiag_skill": -0.09507513592616942,
+  "spec_rmse": 0.07633121311664581,
+  "map_rmse": 0.10833721607923508,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.1, \"seed_amp\": 0.0, \"seed_phase\": 0.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.1,
+   "seed_amp": 0.0,
+   "seed_phase": 0.0
+  },
+  "size": 0.7191577927816383,
+  "corr": 0.0501164448766946,
+  "offdiag_skill": -0.44510466715938507,
+  "spec_rmse": 0.07998914271593094,
+  "map_rmse": 0.12319980561733246,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.1, \"seed_amp\": 0.0, \"seed_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.1,
+   "seed_amp": 0.0,
+   "seed_phase": 0.3
+  },
+  "size": 0.6300068676470281,
+  "corr": 0.05549103556898594,
+  "offdiag_skill": -0.3269891862798066,
+  "spec_rmse": 0.07671356946229935,
+  "map_rmse": 0.11831090599298477,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.1, \"seed_amp\": 0.0, \"seed_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.1,
+   "seed_amp": 0.0,
+   "seed_phase": 1.0
+  },
+  "size": 0.5211932729339768,
+  "corr": 0.07361662084401911,
+  "offdiag_skill": -0.1949054526315629,
+  "spec_rmse": 0.07410435378551483,
+  "map_rmse": 0.11254633963108063,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.1, \"seed_amp\": 0.1, \"seed_phase\": 0.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.1,
+   "seed_amp": 0.1,
+   "seed_phase": 0.0
+  },
+  "size": 0.6873087956744116,
+  "corr": 0.05035812223349538,
+  "offdiag_skill": -0.403170219921953,
+  "spec_rmse": 0.07886596024036407,
+  "map_rmse": 0.12151437997817993,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.1, \"seed_amp\": 0.1, \"seed_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.1,
+   "seed_amp": 0.1,
+   "seed_phase": 0.3
+  },
+  "size": 0.6119842003336711,
+  "corr": 0.0562645895587272,
+  "offdiag_skill": -0.30565858176164307,
+  "spec_rmse": 0.0761459618806839,
+  "map_rmse": 0.11738638579845428,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.1, \"seed_amp\": 0.1, \"seed_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.1,
+   "seed_amp": 0.1,
+   "seed_phase": 1.0
+  },
+  "size": 0.5152029871974518,
+  "corr": 0.07307850496577609,
+  "offdiag_skill": -0.19013358990059437,
+  "spec_rmse": 0.07406584918498993,
+  "map_rmse": 0.11232304573059082,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.1, \"seed_amp\": 0.3, \"seed_phase\": 0.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.1,
+   "seed_amp": 0.3,
+   "seed_phase": 0.0
+  },
+  "size": 0.5945054310582335,
+  "corr": 0.05420423829034307,
+  "offdiag_skill": -0.2889872794577688,
+  "spec_rmse": 0.07653408497571945,
+  "map_rmse": 0.11681868135929108,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.1, \"seed_amp\": 0.3, \"seed_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.1,
+   "seed_amp": 0.3,
+   "seed_phase": 0.3
+  },
+  "size": 0.55469794591947,
+  "corr": 0.05916542482787459,
+  "offdiag_skill": -0.24205193196432956,
+  "spec_rmse": 0.07508628070354462,
+  "map_rmse": 0.11474256962537766,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_amp\": 0.1, \"seed_amp\": 0.3, \"seed_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_amp": 0.1,
+   "seed_amp": 0.3,
+   "seed_phase": 1.0
+  },
+  "size": 0.49398033299933947,
+  "corr": 0.06573097829036868,
+  "offdiag_skill": -0.17907694830164095,
+  "spec_rmse": 0.0743870958685875,
+  "map_rmse": 0.11185520142316818,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_phase\": 0.3}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_phase": 0.3
+  },
+  "size": 0.8844341254776934,
+  "corr": 0.056309162747604564,
+  "offdiag_skill": -0.6826202320873749,
+  "spec_rmse": 0.09111858904361725,
+  "map_rmse": 0.13396547734737396,
+  "finite": true
+ },
+ "noise-source mix|{\"noise\": -20.0, \"pump_phase\": 1.0}": {
+  "factor": "noise-source mix",
+  "setting": {
+   "noise": -20.0,
+   "pump_phase": 1.0
+  },
+  "size": 0.7210553868944267,
+  "corr": 0.06177737026057606,
+  "offdiag_skill": -0.4308310597403515,
+  "spec_rmse": 0.08443459123373032,
+  "map_rmse": 0.12342554330825806,
+  "finite": true
+ }
+}

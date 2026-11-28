@@ -1,0 +1,28 @@
+{
+ "args": {
+  "name": "C2_s0",
+  "arm": "C2",
+  "seed": 0,
+  "steps": 3000,
+  "eval_every": 100,
+  "smoke": false,
+  "loss_arm": "C2",
+  "init": null,
+  "cond": {
+   "phi_off": 0.0,
+   "phi_sign": 1.0,
+   "tau": 0.0,
+   "dur": 1.0,
+   "chirp": 0.0,
+   "dlam_pump": 0.0,
+   "dlam_seed": 0.0
+  }
+ },
+ "loss": {
+  "var": true,
+  "var_w": 30.0,
+  "B": 8,
+  "shots": 128
+ },
+ "kl_w": 0.01
+}

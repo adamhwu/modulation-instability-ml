@@ -1,0 +1,30 @@
+
+===== 2026-11-15 18:51:47 try 1: python src/v8_scan.py
+181 settings
+Traceback (most recent call last):
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v8_scan.py", line 116, in <module>
+    main()
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v8_scan.py", line 94, in main
+    b.log_det_noise.copy_(dn0 + (math.log(s["det_noise"]) if s.get("det_noise", 1.0) > 0 else -30.0))
+                                          ~^^^^^^^^^^^^^
+KeyError: 'det_noise'
+
+===== 2026-11-15 18:51:49 try 2: python src/v8_scan.py
+181 settings
+Traceback (most recent call last):
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v8_scan.py", line 116, in <module>
+    main()
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v8_scan.py", line 94, in main
+    b.log_det_noise.copy_(dn0 + (math.log(s["det_noise"]) if s.get("det_noise", 1.0) > 0 else -30.0))
+                                          ~^^^^^^^^^^^^^
+KeyError: 'det_noise'
+
+===== 2026-11-15 18:51:52 try 3: python src/v8_scan.py
+181 settings
+Traceback (most recent call last):
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v8_scan.py", line 116, in <module>
+    main()
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v8_scan.py", line 94, in main
+    b.log_det_noise.copy_(dn0 + (math.log(s["det_noise"]) if s.get("det_noise", 1.0) > 0 else -30.0))
+                                          ~^^^^^^^^^^^^^
+KeyError: 'det_noise'

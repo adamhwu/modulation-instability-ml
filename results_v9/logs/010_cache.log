@@ -1,0 +1,10 @@
+
+===== 2026-11-15 23:50:12 try 1: python src/v9_common.py W_s0 J_s0 JS_s0
+[cache W_s0] train: 2989 cases
+[cache W_s0] val_nb: 70 cases
+[cache W_s0] test: 200 cases
+[cache W_s0] band: 1000 cases
+[cache JS_s0] train: 2989 cases
+[cache JS_s0] val_nb: 70 cases
+[cache JS_s0] test: 200 cases
+[cache JS_s0] band: 1000 cases

@@ -1,0 +1,4 @@
+
+===== 2026-11-11 14:38:04 try 1: python src/v5_surprise.py a_s0
+surprise (MI band) min/median/max 0.0007215210935100913 0.009450558573007584 0.012409917078912258
+split boundaries [1, 73] at z = [5.0, 365.0] m

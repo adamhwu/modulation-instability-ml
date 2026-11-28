@@ -1,0 +1,4 @@
+
+===== 2026-11-10 19:46:50 try 1: python src/v4_p2.py cache val
+physics cache val: 100 cases in 0.1 min
+{'physics_1024': {'spec_rmse': 0.06945229431801601, 'map_rmse': 0.10199665854848726, 'spec_vrmse': 0.4697822739436364, 'map_vrmse': 0.9571931014631306, 'map_rmse_offdiag': 0.0978585943029997, 'spec_skill': 0.3258850961167592, 'map_skill': -0.06530532301152747, 'map_valid_frac': 1.0, 'map_min_eig_median': 0.005899847447797109}, 'physics_rank32': {'spec_rmse': 0.06945229431801601, 'map_rmse': 0.1091065441406438, 'spec_vrmse': 0.4697822739436364, 'map_vrmse': 1.0046092797540593, 'map_rmse_offdiag': 0.10166478762647393, 'spec_skill': 0.3258850961167592, 'map_skill': -0.21900028890962697, 'map_valid_frac': 1.0, 'map_min_eig_median': -6.122719044695359e-07}}

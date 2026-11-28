@@ -1,0 +1,29 @@
+
+===== 2026-11-10 19:18:38 try 1: python src/v4_p1.py --kind llt --n 2989
+[llt_n2989_s0] train cases 2989 steps 30000 bs 64
+  step 0 val spec 0.0847 map 0.1038 (0.0 min)
+  step 5000 val spec 0.0642 map 0.0993 (0.2 min)
+  step 10000 val spec 0.0645 map 0.1002 (0.4 min)
+  step 15000 val spec 0.0635 map 0.1005 (0.6 min)
+  step 20000 val spec 0.0635 map 0.1012 (0.8 min)
+  step 25000 val spec 0.0638 map 0.1016 (1.0 min)
+  step 30000 val spec 0.0638 map 0.1017 (1.2 min)
+[llt_n2989_s0] VAL spec 0.0608 map 0.0924 | map VRMSE 0.878 skill 0.125 valid 1.00 | 1.2 min
+[llt_n2989_s1] train cases 2989 steps 30000 bs 64
+  step 0 val spec 0.0847 map 0.1038 (0.0 min)
+  step 5000 val spec 0.0621 map 0.0989 (0.2 min)
+  step 10000 val spec 0.0621 map 0.0996 (0.4 min)
+  step 15000 val spec 0.0624 map 0.1004 (0.6 min)
+  step 20000 val spec 0.0618 map 0.1009 (0.8 min)
+  step 25000 val spec 0.0618 map 0.1012 (1.0 min)
+  step 30000 val spec 0.0617 map 0.1013 (1.2 min)
+[llt_n2989_s1] VAL spec 0.0609 map 0.0908 | map VRMSE 0.862 skill 0.155 valid 1.00 | 1.2 min
+[llt_n2989_s2] train cases 2989 steps 30000 bs 64
+  step 0 val spec 0.0847 map 0.1038 (0.0 min)
+  step 5000 val spec 0.0641 map 0.0995 (0.2 min)
+  step 10000 val spec 0.0633 map 0.0998 (0.4 min)
+  step 15000 val spec 0.0626 map 0.1002 (0.6 min)
+  step 20000 val spec 0.0626 map 0.1007 (0.8 min)
+  step 25000 val spec 0.0627 map 0.1009 (1.0 min)
+  step 30000 val spec 0.0627 map 0.1010 (1.3 min)
+[llt_n2989_s2] VAL spec 0.0581 map 0.0906 | map VRMSE 0.856 skill 0.159 valid 1.00 | 1.3 min

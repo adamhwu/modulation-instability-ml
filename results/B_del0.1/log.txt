@@ -1,0 +1,9 @@
+04:15:12 [B_del0.1] init from A_best (step 7327); new params: 412 tensors
+04:15:12 [B_del0.1] variant=B budget=20.0min B=8 shots=256 layers=154 dz=2.50m del_lambda=0.1 stages=[{'frac': 1.0, 'groups': ['calib', 'corr', 'branch'], 'w_map': 1.0, 'desc': 'A+cone branch'}] 
+04:15:12 [B_del0.1] -> stage 0: {'frac': 1.0, 'groups': ['calib', 'corr', 'branch'], 'w_map': 1.0, 'desc': 'A+cone branch'}
+04:15:21 [B_del0.1] step 1 t=0.0m stage 0 | train spec 0.0933 map 0.1064 del 1.64e-03 | VAL spec 0.0872 map 0.1072 | DELmon 1.06e-01 | gP0 46.84 noise -37.4dB seed -20.9dB det 0.383 dnoise 1.74e-02 pjit 4.80e-02 shift +0.517 |g| 7.32e-01
+04:21:21 [B_del0.1] step 234 t=6.0m stage 0 | train spec 0.0747 map 0.1024 del 1.91e-02 | VAL spec 0.0804 map 0.1043 | DELmon 3.14e-01 | gP0 47.68 noise -36.8dB seed -21.0dB det 0.370 dnoise 1.85e-02 pjit 4.84e-02 shift +0.492 |g| 1.14e+00
+04:27:23 [B_del0.1] step 508 t=12.1m stage 0 | train spec 0.0650 map 0.1008 del 2.84e-02 | VAL spec 0.0735 map 0.1042 | DELmon 4.01e-01 | gP0 47.07 noise -37.1dB seed -21.1dB det 0.360 dnoise 2.00e-02 pjit 4.85e-02 shift +0.487 |g| 5.49e-01
+04:33:24 [B_del0.1] step 787 t=18.1m stage 0 | train spec 0.0522 map 0.0984 del 3.96e-02 | VAL spec 0.0701 map 0.1030 | DELmon 2.39e-01 | gP0 45.52 noise -37.8dB seed -21.1dB det 0.347 dnoise 1.89e-02 pjit 4.78e-02 shift +0.485 |g| 5.07e-01
+04:35:19 [B_del0.1] step 873 t=20.0m stage 0 | train spec 0.0441 map 0.0983 del 4.60e-02 | VAL spec 0.0694 map 0.1029 | DELmon 2.59e-01 | gP0 45.52 noise -37.9dB seed -21.0dB det 0.345 dnoise 1.93e-02 pjit 4.77e-02 shift +0.484 |g| 2.54e-01
+04:36:07 [B_del0.1] FINAL (best step 873, 1024 shots): VAL spec 0.0696 map 0.1017 | TEST spec 0.0718 map 0.0975

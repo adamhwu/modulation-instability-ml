@@ -1,0 +1,33 @@
+12:06:44 runner start, deadline 2026-11-15 17:40:00
+12:10:34 START 010_s1.cmd (try 1): python src/v7_s1.py
+12:26:45 DONE  010_s1.cmd in 16.2 min
+12:26:45 START 020_A_s0.cmd (try 1): python src/train_v7.py --name A_s0 --arm A
+12:46:36 DONE  020_A_s0.cmd in 19.8 min
+12:46:36 START 0205_s1b.cmd (try 1): python src/v7_s1b.py
+12:55:37 DONE  0205_s1b.cmd in 9.0 min
+12:55:37 START 021_W_s0.cmd (try 1): python src/train_v7.py --name W_s0 --arm W
+13:13:55 DONE  021_W_s0.cmd in 18.3 min
+13:13:55 START 022_B_s0.cmd (try 1): python src/train_v7.py --name B_s0 --arm B
+13:32:21 DONE  022_B_s0.cmd in 18.4 min
+13:32:21 START 023_C_s0.cmd (try 1): python src/train_v7.py --name C_s0 --arm C
+13:52:20 DONE  023_C_s0.cmd in 20.0 min
+13:52:20 START 024_D_s0.cmd (try 1): python src/train_v7.py --name D_s0 --arm D
+14:12:38 DONE  024_D_s0.cmd in 20.3 min
+14:12:38 START 025_N_s0.cmd (try 1): python src/train_v7.py --name N_s0 --arm N
+14:30:55 DONE  025_N_s0.cmd in 18.3 min
+14:30:55 START 026_C2_s0.cmd (try 1): python src/train_v7.py --name C2_s0 --arm C2
+14:55:26 DONE  026_C2_s0.cmd in 24.5 min
+14:55:26 START 027_c2last.cmd (try 1): python src/v7_last.py --run C2_s0 --as C2last_s0
+14:56:00 DONE  027_c2last.cmd in 0.6 min
+14:56:00 START 030_decide.cmd (try 1): python src/v7_decide.py
+14:56:01 DONE  030_decide.cmd in 0.0 min
+14:56:01 START 031_E_s0.cmd (try 1): python src/train_v7.py --name E_s0 --arm E
+15:14:24 DONE  031_E_s0.cmd in 18.4 min
+15:14:24 START 032_F_s0.cmd (try 1): python src/train_v7.py --name F_s0 --arm F
+15:33:13 DONE  032_F_s0.cmd in 18.8 min
+15:33:13 START 033_W_s1.cmd (try 1): python src/train_v7.py --name W_s1 --arm W --seed 1
+15:54:30 DONE  033_W_s1.cmd in 21.3 min
+15:54:30 START 034_F2_s0.cmd (try 1): python src/train_v7.py --name F2_s0 --arm F2 --init E_s0 --loss-arm W
+16:18:35 DONE  034_F2_s0.cmd in 24.1 min
+17:29:36 STOP file found
+17:29:36 runner exit

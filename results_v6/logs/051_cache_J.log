@@ -1,0 +1,14 @@
+
+===== 2026-11-13 05:47:14 try 1: python src/v6_cache.py J_s0 J2_s0 J2_s1
+[J_s0] train: 2989 cases in 275 s
+[J_s0] val_nb: 70 cases in 6 s
+[J_s0] test: 200 cases in 17 s
+[J_s0] band: 1000 cases in 87 s
+[J2_s0] train: 2989 cases in 257 s
+[J2_s0] val_nb: 70 cases in 6 s
+[J2_s0] test: 200 cases in 17 s
+[J2_s0] band: 1000 cases in 86 s
+[J2_s1] train: 2989 cases in 259 s
+[J2_s1] val_nb: 70 cases in 6 s
+[J2_s1] test: 200 cases in 17 s
+[J2_s1] band: 1000 cases in 87 s

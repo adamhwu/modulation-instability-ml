@@ -1,0 +1,22 @@
+{
+ "args": {
+  "name": "J2_s1",
+  "arm": "b2",
+  "bridge": "sum_seeds",
+  "seed": 1,
+  "steps": 3000,
+  "B": 4,
+  "shots": 256,
+  "train": "train",
+  "kappa": 0.1,
+  "warm": 300,
+  "eval_every": 100,
+  "noise_init": "v2",
+  "smoke": false,
+  "phys_aux": 1.0,
+  "pr_mode": "band_norm"
+ },
+ "n_params": 23517209,
+ "w_prg": 0.01,
+ "n_trunk": 5
+}

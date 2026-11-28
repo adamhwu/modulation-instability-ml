@@ -1,0 +1,14 @@
+
+===== 2026-11-13 06:48:37 try 1: python src/v6_cache.py --routes b2_s0 b2_s1 b2_s2
+[b2_s0] train: 2989 cases in 262 s
+[b2_s0] val_nb: 70 cases in 6 s
+[b2_s0] test: 200 cases in 17 s
+[b2_s0] band: 1000 cases in 87 s
+[b2_s1] train: 2989 cases in 262 s
+[b2_s1] val_nb: 70 cases in 6 s
+[b2_s1] test: 200 cases in 17 s
+[b2_s1] band: 1000 cases in 88 s
+[b2_s2] train: 2989 cases in 261 s
+[b2_s2] val_nb: 70 cases in 6 s
+[b2_s2] test: 200 cases in 17 s
+[b2_s2] band: 1000 cases in 87 s

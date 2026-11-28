@@ -1,0 +1,57 @@
+10:57:42 runner start, deadline 2026-11-21 18:45:00
+11:01:42 START 010_r0_preds.cmd (try 1): python src/v12_r0.py
+11:08:54 FAIL  010_r0_preds.cmd rc=1 after 7.2 min (try 1)
+11:08:54 START 010_r0_preds.cmd (try 2): python src/v12_r0.py
+11:57:51 FAIL  010_r0_preds.cmd rc=1 after 48.9 min (try 2)
+11:57:51 START 010_r0_preds.cmd (try 3): python src/v12_r0.py
+11:57:53 DONE  010_r0_preds.cmd in 0.0 min
+11:57:53 START 020_r1_gpu.cmd (try 1): python src/v12_r1.py --models mlp,knn,knn+mlp --stage controls
+12:09:14 DONE  020_r1_gpu.cmd in 11.3 min
+12:09:14 START 025_r6_dry.cmd (try 1): python src/v12_r6.py --dry
+12:10:22 DONE  025_r6_dry.cmd in 1.1 min
+12:10:22 START 030_r2_L1_gpu.cmd (try 1): python src/v12_r2.py --base L1 --models knn,mlp,knn+mlp
+12:12:59 DONE  030_r2_L1_gpu.cmd in 2.6 min
+12:12:59 START 031_r2_S3_gpu.cmd (try 1): python src/v12_r2.py --base S3 --models knn,mlp,knn+mlp
+12:16:06 DONE  031_r2_S3_gpu.cmd in 3.1 min
+12:16:06 START 032_r2_LLT_gpu.cmd (try 1): python src/v12_r2.py --base LLT --models knn,mlp,knn+mlp
+12:18:54 DONE  032_r2_LLT_gpu.cmd in 2.8 min
+12:18:54 START 033_r2_G4w_L1.cmd (try 1): python src/v12_r2.py --base L1 --models mlp,knn+mlp --groups G4w
+12:19:28 DONE  033_r2_G4w_L1.cmd in 0.6 min
+12:19:28 START 034_r2_G4w_S3.cmd (try 1): python src/v12_r2.py --base S3 --models mlp,knn+mlp --groups G4w
+12:20:04 DONE  034_r2_G4w_S3.cmd in 0.6 min
+12:20:04 START 035_r2_G4w_LLT.cmd (try 1): python src/v12_r2.py --base LLT --models mlp,knn+mlp --groups G4w
+12:20:44 DONE  035_r2_G4w_LLT.cmd in 0.7 min
+12:20:44 START 040_r1_perm_gpu.cmd (try 1): python src/v12_r1.py --models mlp,knn --stage perm
+12:28:32 DONE  040_r1_perm_gpu.cmd in 7.8 min
+12:28:32 START 050_r4_gpu.cmd (try 1): python src/v12_r4.py --base L1 --models mlp,knn,knn+mlp
+12:29:13 FAIL  050_r4_gpu.cmd rc=1 after 0.7 min (try 1)
+12:29:13 START 050_r4_gpu.cmd (try 2): python src/v12_r4.py --base L1 --models mlp,knn,knn+mlp
+12:29:20 FAIL  050_r4_gpu.cmd rc=1 after 0.1 min (try 2)
+12:29:20 START 050_r4_gpu.cmd (try 3): python src/v12_r4.py --base L1 --models mlp,knn,knn+mlp
+12:29:26 FAIL  050_r4_gpu.cmd rc=1 after 0.1 min (try 3)
+12:29:26 START 051_r4_S3_gpu.cmd (try 1): python src/v12_r4.py --base S3 --models mlp,knn,knn+mlp
+12:30:13 FAIL  051_r4_S3_gpu.cmd rc=1 after 0.8 min (try 1)
+12:30:13 START 051_r4_S3_gpu.cmd (try 2): python src/v12_r4.py --base S3 --models mlp,knn,knn+mlp
+12:30:43 DONE  051_r4_S3_gpu.cmd in 0.5 min
+12:30:43 START 052_r4_LLT_gpu.cmd (try 1): python src/v12_r4.py --base LLT --models mlp,knn,knn+mlp
+12:31:44 DONE  052_r4_LLT_gpu.cmd in 1.0 min
+12:31:44 START 050_r4_gpu.cmd (try 1): python src/v12_r4.py --base L1 --models mlp,knn,knn+mlp
+12:32:08 DONE  050_r4_gpu.cmd in 0.4 min
+12:32:08 START 055_r2_stackrand_L1.cmd (try 1): python src/v12_r2.py --base L1 --models knn+mlp --groups G1,G2,G3,G4,G4w,G5 --schemes random --stack-random
+12:33:14 DONE  055_r2_stackrand_L1.cmd in 1.1 min
+12:33:14 START 055_r2_stackrand_LLT.cmd (try 1): python src/v12_r2.py --base LLT --models knn+mlp --groups G1,G2,G3,G4,G4w,G5 --schemes random --stack-random
+12:34:24 DONE  055_r2_stackrand_LLT.cmd in 1.2 min
+12:34:24 START 055_r2_stackrand_S3.cmd (try 1): python src/v12_r2.py --base S3 --models knn+mlp --groups G1,G2,G3,G4,G4w,G5 --schemes random --stack-random
+12:35:33 DONE  055_r2_stackrand_S3.cmd in 1.1 min
+12:35:33 START 060_bridge_r0.cmd (try 1): python src/v12_bridge_r0.py
+13:43:51 DONE  060_bridge_r0.cmd in 68.3 min
+13:43:51 START 061_r2_BR_gpu.cmd (try 1): python src/v12_r2.py --base BR --models knn,mlp,knn+mlp --groups G1,G2,G3
+13:46:06 DONE  061_r2_BR_gpu.cmd in 2.2 min
+13:46:06 START 065_r6_dry2.cmd (try 1): python src/v12_r6.py --dry
+13:47:16 DONE  065_r6_dry2.cmd in 1.2 min
+13:47:46 START 070_r6_final.cmd (try 1): python src/v12_r6.py
+13:49:55 DONE  070_r6_final.cmd in 2.1 min
+14:46:55 START 075_r6_dry3.cmd (try 1): python src/v12_r6.py --dry
+14:48:13 DONE  075_r6_dry3.cmd in 1.3 min
+15:23:34 STOP file found
+15:23:34 runner exit

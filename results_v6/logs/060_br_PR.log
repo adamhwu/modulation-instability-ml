@@ -1,0 +1,5 @@
+
+===== 2026-11-13 06:38:08 try 1: python src/v6_bridge.py --physics PR --variant sum_seeds
+[sum_seeds__PR_s0] VAL(non-band) spec 0.0576 map 0.0871 skill +0.260 valid 1.00 | physics alone 0.0736 / 0.1044 | best step 750, stopped 6750 | 0.8 min | a mean 0.477
+[sum_seeds__PR_s1] VAL(non-band) spec 0.0560 map 0.0869 skill +0.264 valid 1.00 | physics alone 0.0653 / 0.1033 | best step 750, stopped 6750 | 0.8 min | a mean 0.476
+[sum_seeds__PR_s2] VAL(non-band) spec 0.0600 map 0.0877 skill +0.250 valid 1.00 | physics alone 0.0678 / 0.1035 | best step 250, stopped 6250 | 0.7 min | a mean 0.519

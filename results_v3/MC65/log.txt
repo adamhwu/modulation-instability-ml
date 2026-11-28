@@ -1,0 +1,16 @@
+11:37:37 [MC65] mode=mc minutes=35.0 B=8 k*=11 bins=None shots=65 train_cases=300 del_lambda=0.1 gP0_ref=49.99 seed=0 init=ABC_s0_best
+11:37:42 [MC65] step 0 | VAL spec 0.0694 map 0.1030 | gP0 50.57
+11:41:01 [MC65] step 100 t=3.2m | train spec 0.0424 map 0.1078 del 7.83e-02 | VAL spec 0.0698 map 0.1041 | gP0 49.81 noise -40.3dB seed -23.7dB pjit 0.044 |g| 5.42e+00 skipped 0
+11:43:52 [MC65] step 200 t=6.1m | train spec 0.0366 map 0.1024 del 8.06e-02 | VAL spec 0.0694 map 0.1038 | gP0 50.04 noise -40.4dB seed -23.6dB pjit 0.043 |g| 5.90e+00 skipped 0
+11:46:40 [MC65] step 300 t=8.9m | train spec 0.0387 map 0.1065 del 8.35e-02 | VAL spec 0.0721 map 0.1039 | gP0 50.12 noise -40.6dB seed -23.7dB pjit 0.044 |g| 5.02e+00 skipped 0
+11:49:22 [MC65] step 400 t=11.6m | train spec 0.0351 map 0.0999 del 8.55e-02 | VAL spec 0.0708 map 0.1041 | gP0 50.11 noise -40.7dB seed -23.6dB pjit 0.044 |g| 4.76e+00 skipped 0
+11:52:02 [MC65] step 500 t=14.3m | train spec 0.0351 map 0.1038 del 8.94e-02 | VAL spec 0.0693 map 0.1042 | gP0 50.03 noise -40.9dB seed -23.6dB pjit 0.042 |g| 5.12e+00 skipped 0
+11:54:47 [MC65] step 600 t=17.0m | train spec 0.0321 map 0.0966 del 9.01e-02 | VAL spec 0.0700 map 0.1042 | gP0 50.04 noise -40.9dB seed -23.6dB pjit 0.040 |g| 4.08e+00 skipped 0
+11:57:31 [MC65] step 700 t=19.8m | train spec 0.0335 map 0.1021 del 9.73e-02 | VAL spec 0.0716 map 0.1042 | gP0 50.12 noise -41.4dB seed -23.5dB pjit 0.039 |g| 5.03e+00 skipped 0
+12:00:19 [MC65] step 800 t=22.5m | train spec 0.0306 map 0.0959 del 9.62e-02 | VAL spec 0.0705 map 0.1044 | gP0 50.09 noise -41.4dB seed -23.6dB pjit 0.038 |g| 4.23e+00 skipped 0
+12:03:03 [MC65] step 900 t=25.3m | train spec 0.0320 map 0.1000 del 9.61e-02 | VAL spec 0.0725 map 0.1047 | gP0 50.21 noise -41.5dB seed -23.7dB pjit 0.037 |g| 5.13e+00 skipped 0
+12:05:47 [MC65] step 1000 t=28.0m | train spec 0.0301 map 0.0941 del 9.57e-02 | VAL spec 0.0709 map 0.1043 | gP0 49.98 noise -41.6dB seed -23.8dB pjit 0.037 |g| 5.75e+00 skipped 0
+12:08:37 [MC65] step 1100 t=30.8m | train spec 0.0269 map 0.0964 del 9.72e-02 | VAL spec 0.0710 map 0.1045 | gP0 49.96 noise -41.9dB seed -23.8dB pjit 0.037 |g| 6.11e+00 skipped 0
+12:11:21 [MC65] step 1200 t=33.6m | train spec 0.0208 map 0.0875 del 9.55e-02 | VAL spec 0.0713 map 0.1049 | gP0 49.99 noise -41.9dB seed -23.8dB pjit 0.036 |g| 5.20e+00 skipped 0
+12:12:47 [MC65] step 1251 t=35.0m | train spec 0.0219 map 0.0976 del 9.89e-02 | VAL spec 0.0720 map 0.1054 | gP0 50.01 noise -42.1dB seed -23.8dB pjit 0.036 |g| 2.63e+00 skipped 0
+12:13:19 [MC65] FINAL best step 200/1251: VAL spec 0.0693 map 0.1021 | grad median 4.57 >1e3 0.0% | chaos 3.04

@@ -1,0 +1,77 @@
+23:37:19 runner start, deadline 2026-11-13 11:00:00
+23:37:19 START 010_cache_b2.cmd (try 1): python src/v6_cache.py b2_s0 b2_s1 b2_s2
+23:58:57 DONE  010_cache_b2.cmd in 21.6 min
+23:58:57 START 011_cache_a.cmd (try 1): python src/v6_cache.py a_s0 a_s1 a_s2
+00:05:28 DONE  011_cache_a.cmd in 6.5 min
+00:05:28 START 020_br_b2_llt_seeds.cmd (try 1): python src/v6_bridge.py --physics b2 --variant llt_seeds
+00:08:07 DONE  020_br_b2_llt_seeds.cmd in 2.6 min
+00:08:07 START 021_br_b2_sum_seeds.cmd (try 1): python src/v6_bridge.py --physics b2 --variant sum_seeds
+00:10:59 DONE  021_br_b2_sum_seeds.cmd in 2.9 min
+00:10:59 START 022_br_b2_llt_both.cmd (try 1): python src/v6_bridge.py --physics b2 --variant llt_both
+00:13:52 DONE  022_br_b2_llt_both.cmd in 2.9 min
+00:13:52 START 023_br_b2_sum_both.cmd (try 1): python src/v6_bridge.py --physics b2 --variant sum_both
+00:17:38 DONE  023_br_b2_sum_both.cmd in 3.8 min
+00:17:38 START 024_br_b2_llt_phys.cmd (try 1): python src/v6_bridge.py --physics b2 --variant llt_phys
+00:20:15 DONE  024_br_b2_llt_phys.cmd in 2.6 min
+00:20:15 START 025_br_b2_sum_phys.cmd (try 1): python src/v6_bridge.py --physics b2 --variant sum_phys
+00:23:54 DONE  025_br_b2_sum_phys.cmd in 3.7 min
+00:23:54 START 030_PR_s0.cmd (try 1): python src/train_v6.py --name PR_s0 --arm parareal --seed 0
+00:52:09 DONE  030_PR_s0.cmd in 28.2 min
+00:52:09 START 0301_br_b2_llt_both8.cmd (try 1): python src/v6_bridge.py --physics b2 --variant llt_both8
+00:54:51 DONE  0301_br_b2_llt_both8.cmd in 2.7 min
+00:54:51 START 0302_br_b2_sum_both8.cmd (try 1): python src/v6_bridge.py --physics b2 --variant sum_both8
+00:57:41 DONE  0302_br_b2_sum_both8.cmd in 2.8 min
+00:57:41 START 0303_br_b2_llt_phys8.cmd (try 1): python src/v6_bridge.py --physics b2 --variant llt_phys8
+01:00:24 DONE  0303_br_b2_llt_phys8.cmd in 2.7 min
+01:00:24 START 0304_br_a_sum_seeds.cmd (try 1): python src/v6_bridge.py --physics a --variant sum_seeds
+01:03:19 DONE  0304_br_a_sum_seeds.cmd in 2.9 min
+01:03:19 START 0305_br_a_sum_both8.cmd (try 1): python src/v6_bridge.py --physics a --variant sum_both8
+01:07:06 DONE  0305_br_a_sum_both8.cmd in 3.8 min
+01:07:06 START 031_J_s0.cmd (try 1): python src/train_v6.py --name J_s0 --arm b2 --bridge sum_seeds --seed 0
+01:32:53 DONE  031_J_s0.cmd in 25.8 min
+01:32:53 START 032_P_s0.cmd (try 1): python src/train_v6.py --name P_s0 --arm pool --seed 0
+01:58:11 DONE  032_P_s0.cmd in 25.3 min
+01:58:11 START 033_S_s0.cmd (try 1): python src/train_v6.py --name S_s0 --arm single --seed 0
+02:23:40 DONE  033_S_s0.cmd in 25.5 min
+02:23:40 START 034_PR_s1.cmd (try 1): python src/train_v6.py --name PR_s1 --arm parareal --seed 1
+02:49:52 DONE  034_PR_s1.cmd in 26.2 min
+02:49:52 START 035_J2_s0.cmd (try 1): python src/train_v6.py --name J2_s0 --arm b2 --bridge sum_seeds --phys-aux 1 --seed 0
+03:15:19 DONE  035_J2_s0.cmd in 25.5 min
+03:15:19 START 036_P_s1.cmd (try 1): python src/train_v6.py --name P_s1 --arm pool --seed 1
+03:40:14 DONE  036_P_s1.cmd in 24.9 min
+03:40:14 START 037_S_s1.cmd (try 1): python src/train_v6.py --name S_s1 --arm single --seed 1
+04:06:08 DONE  037_S_s1.cmd in 25.9 min
+04:06:08 START 038_PR_s2.cmd (try 1): python src/train_v6.py --name PR_s2 --arm parareal --seed 2
+04:32:08 DONE  038_PR_s2.cmd in 26.0 min
+04:32:08 START 039_J2_s1.cmd (try 1): python src/train_v6.py --name J2_s1 --arm b2 --bridge sum_seeds --phys-aux 1 --seed 1
+04:55:39 DONE  039_J2_s1.cmd in 23.5 min
+04:55:39 START 040_P_s2.cmd (try 1): python src/train_v6.py --name P_s2 --arm pool --seed 2
+05:14:42 DONE  040_P_s2.cmd in 19.0 min
+05:14:42 START 041_T_s0.cmd (try 1): python src/train_v6.py --name T_s0 --arm trunk --seed 0
+05:33:21 DONE  041_T_s0.cmd in 18.7 min
+05:33:21 START 050_cache_PR.cmd (try 1): python src/v6_cache.py PR_s0 PR_s1 PR_s2
+05:47:14 DONE  050_cache_PR.cmd in 13.9 min
+05:47:14 START 051_cache_J.cmd (try 1): python src/v6_cache.py J_s0 J2_s0 J2_s1
+06:05:59 DONE  051_cache_J.cmd in 18.8 min
+06:05:59 START 052_cache_P.cmd (try 1): python src/v6_cache.py P_s0 P_s1 P_s2
+06:24:38 DONE  052_cache_P.cmd in 18.6 min
+06:24:38 START 053_cache_S.cmd (try 1): python src/v6_cache.py S_s0 S_s1
+06:38:08 DONE  053_cache_S.cmd in 13.5 min
+06:38:08 START 060_br_PR.cmd (try 1): python src/v6_bridge.py --physics PR --variant sum_seeds
+06:40:29 DONE  060_br_PR.cmd in 2.4 min
+06:40:29 START 0611_br_J2.cmd (try 1): python src/v6_bridge.py --physics J2 --variant sum_seeds --seeds 0 1
+06:42:34 DONE  0611_br_J2.cmd in 2.1 min
+06:42:34 START 061_br_J.cmd (try 1): python src/v6_bridge.py --physics J --variant sum_seeds --seeds 0
+06:43:42 DONE  061_br_J.cmd in 1.1 min
+06:43:42 START 062_br_P.cmd (try 1): python src/v6_bridge.py --physics P --variant sum_seeds
+06:46:58 DONE  062_br_P.cmd in 3.3 min
+06:46:58 START 063_br_S.cmd (try 1): python src/v6_bridge.py --physics S --variant sum_seeds --seeds 0 1
+06:48:37 DONE  063_br_S.cmd in 1.7 min
+06:48:37 START 070_cache_b2_routes.cmd (try 1): python src/v6_cache.py --routes b2_s0 b2_s1 b2_s2
+07:07:17 DONE  070_cache_b2_routes.cmd in 18.7 min
+07:07:17 START 071_br_b2_sumR.cmd (try 1): python src/v6_bridge.py --physics b2 --variant sumR_seeds
+07:10:29 DONE  071_br_b2_sumR.cmd in 3.2 min
+07:10:29 START 080_final.cmd (try 1): python src/v6_final.py
+07:38:06 DONE  080_final.cmd in 27.6 min
+07:38:36 STOP file found
+07:38:36 runner exit

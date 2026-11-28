@@ -1,0 +1,14 @@
+{
+ "threshold_nm": 1555.55,
+ "rule": "held out if max(lambda1, lambda2) > threshold (either seed in the top 15% of 1551.3-1556.3 nm)",
+ "n_total": 60000,
+ "n_held_out": 16596,
+ "frac_held_out": 0.2766,
+ "n_in_range": 43404,
+ "overlap_with_standard_split": {
+  "train": 92,
+  "val": 30,
+  "test": 55
+ },
+ "note": "split file only; nothing in v4 trains or evaluates on it"
+}

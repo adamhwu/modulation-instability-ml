@@ -1,0 +1,34 @@
+{
+ "args": {
+  "name": "L1_s0",
+  "arm": "V9",
+  "opts": [
+   "branch",
+   "sinc",
+   "ase1",
+   "det",
+   "drift"
+  ],
+  "train_set": "train",
+  "seed": 0,
+  "steps": 4000,
+  "eval_every": 100,
+  "smoke": false,
+  "loss_arm": "WS",
+  "init": "S5_s0",
+  "cond": {
+   "phi_off": 0.0,
+   "phi_sign": 1.0,
+   "tau": 0.0,
+   "dur": 1.0,
+   "chirp": 0.0,
+   "dlam_pump": 0.0,
+   "dlam_seed": 0.0
+  }
+ },
+ "loss": {
+  "map_w": 4.0,
+  "slope_w": 3.0
+ },
+ "kl_w": 0.01
+}

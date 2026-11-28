@@ -1,0 +1,5 @@
+
+===== 2026-11-13 00:05:28 try 1: python src/v6_bridge.py --physics b2 --variant llt_seeds
+[llt_seeds__b2_s0] VAL(non-band) spec 0.0572 map 0.0874 skill +0.255 valid 1.00 | physics alone 0.0660 / 0.1040 | best step 750, stopped 6750 | 0.9 min
+[llt_seeds__b2_s1] VAL(non-band) spec 0.0542 map 0.0867 skill +0.267 valid 1.00 | physics alone 0.0613 / 0.1027 | best step 750, stopped 6750 | 0.9 min
+[llt_seeds__b2_s2] VAL(non-band) spec 0.0566 map 0.0876 skill +0.251 valid 1.00 | physics alone 0.0617 / 0.1026 | best step 250, stopped 6250 | 0.8 min

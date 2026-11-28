@@ -1,0 +1,21 @@
+﻿L1          val_nb spec 0.0495 [0.0454, 0.0538] | oracle offset 0.0449 gain 0.0465 both 0.0415 | learnable (model^2 - floor^2)^0.5 0.0223 | regions 0.003 0.005 0.008 0.016 0.028 0.052 0.084 0.096 0.093
+bridge      val_nb spec 0.0491 [0.0449, 0.0531] | oracle offset 0.0447 gain 0.0460 both 0.0412 | learnable (model^2 - floor^2)^0.5 0.0212 | regions 0.002 0.004 0.008 0.015 0.026 0.048 0.085 0.096 0.093
+LLT         val_nb spec 0.0541 [0.0495, 0.0586] | oracle offset 0.0488 gain 0.0502 both 0.0443 | learnable (model^2 - floor^2)^0.5 0.0311 | regions 0.002 0.004 0.008 0.016 0.028 0.050 0.092 0.108 0.103
+LLT_single  val_nb spec 0.0551 [0.0510, 0.0591] | oracle offset 0.0500 gain 0.0513 both 0.0456 | learnable (model^2 - floor^2)^0.5 0.0328 | regions 0.002 0.005 0.009 0.017 0.029 0.050 0.094 0.111 0.106
+L1          train  spec 0.0343 [0.0338, 0.0349] | oracle offset 0.0309 gain 0.0320 both 0.0282 | learnable (model^2 - floor^2)^0.5 0.0000 | regions 0.004 0.004 0.007 0.015 0.024 0.032 0.059 0.066 0.064
+bridge      train  spec 0.0352 [0.0347, 0.0357] | oracle offset 0.0315 gain 0.0331 both 0.0289 | learnable (model^2 - floor^2)^0.5 0.0000 | regions 0.002 0.003 0.007 0.013 0.022 0.031 0.062 0.068 0.067
+LLT         train  spec 0.0450 [0.0444, 0.0456] | oracle offset 0.0391 gain 0.0422 both 0.0357 | learnable (model^2 - floor^2)^0.5 0.0080 | regions 0.002 0.004 0.007 0.015 0.027 0.039 0.080 0.087 0.086
+LLT_single  train  spec 0.0485 [0.0478, 0.0492] | oracle offset 0.0425 gain 0.0454 both 0.0386 | learnable (model^2 - floor^2)^0.5 0.0199 | regions 0.002 0.004 0.008 0.016 0.029 0.042 0.088 0.093 0.093
+shared error L1~bridge val_nb: corr 0.930, shared RMS 0.0475 (seeds-only floor 0.0442)
+shared error L1~LLT val_nb: corr 0.773, shared RMS 0.0455 (seeds-only floor 0.0442)
+shared error bridge~LLT val_nb: corr 0.874, shared RMS 0.0482 (seeds-only floor 0.0442)
+shared error L1~bridge train: corr 0.873, shared RMS 0.0325 (seeds-only floor 0.0442)
+shared error L1~LLT train: corr 0.696, shared RMS 0.0328 (seeds-only floor 0.0442)
+shared error bridge~LLT train: corr 0.858, shared RMS 0.0369 (seeds-only floor 0.0442)
+[L1] fitted offset_px: train sd 0.404 (val 0.568); lag autocorr (1,2,5,10,25,50,150 training cases) [0.23, 0.2, 0.03, -0.02, 0.02, 0.05, 0.03]; leave-one-out kernel R2 0.082 at sd 30 cases; val R2 from training neighbours 0.220
+[L1] fitted gain: train sd 0.072 (val 0.094); lag autocorr (1,2,5,10,25,50,150 training cases) [0.12, 0.07, 0.02, -0.01, 0.01, 0.03, 0.01]; leave-one-out kernel R2 0.024 at sd 1000 cases; val R2 from training neighbours -0.027
+[bridge] fitted offset_px: train sd 0.427 (val 0.511); lag autocorr (1,2,5,10,25,50,150 training cases) [0.28, 0.24, 0.01, -0.04, 0.03, 0.09, 0.05]; leave-one-out kernel R2 0.139 at sd 30 cases; val R2 from training neighbours 0.262
+[bridge] fitted gain: train sd 0.070 (val 0.098); lag autocorr (1,2,5,10,25,50,150 training cases) [0.09, 0.07, 0.0, -0.04, -0.0, 0.06, 0.02]; leave-one-out kernel R2 0.012 at sd 3000 cases; val R2 from training neighbours -0.019
+[LLT] fitted offset_px: train sd 0.600 (val 0.613); lag autocorr (1,2,5,10,25,50,150 training cases) [0.46, 0.45, 0.29, 0.26, 0.32, 0.34, 0.27]; leave-one-out kernel R2 0.360 at sd 30 cases; val R2 from training neighbours 0.404
+[LLT] fitted gain: train sd 0.090 (val 0.119); lag autocorr (1,2,5,10,25,50,150 training cases) [0.12, 0.12, 0.07, 0.03, 0.05, 0.08, 0.04]; leave-one-out kernel R2 0.052 at sd 1000 cases; val R2 from training neighbours 0.069
+anatomy written

@@ -1,0 +1,83 @@
+16:03:30 runner start, deadline 2026-11-17 00:50:00
+16:03:30 START 010_s0.cmd (try 1): python src/v10_s0.py
+16:07:20 DONE  010_s0.cmd in 3.8 min
+16:10:40 START 020_K20.cmd (try 1): python src/train_v10.py --name K20 --mode single --zb uniform:20 --steps 2000
+16:16:25 DONE  020_K20.cmd in 5.8 min
+16:16:25 START 021_K02.cmd (try 1): python src/train_v10.py --name K02 --mode single --zb uniform:2 --steps 2000
+16:18:59 DONE  021_K02.cmd in 2.6 min
+16:18:59 START 022_K04.cmd (try 1): python src/train_v10.py --name K04 --mode single --zb uniform:4 --steps 2000
+16:22:12 DONE  022_K04.cmd in 3.2 min
+16:22:12 START 023_K08.cmd (try 1): python src/train_v10.py --name K08 --mode single --zb uniform:8 --steps 2000
+16:25:30 DONE  023_K08.cmd in 3.3 min
+16:25:30 START 024_K12.cmd (try 1): python src/train_v10.py --name K12 --mode single --zb uniform:12 --steps 2000
+16:29:20 DONE  024_K12.cmd in 3.8 min
+16:29:20 START 025_K06.cmd (try 1): python src/train_v10.py --name K06 --mode single --zb uniform:6 --steps 2000
+16:31:47 DONE  025_K06.cmd in 2.5 min
+16:31:47 START 026_K16.cmd (try 1): python src/train_v10.py --name K16 --mode single --zb uniform:16 --steps 2000
+16:35:18 DONE  026_K16.cmd in 3.5 min
+16:35:18 START 027_K39.cmd (try 1): python src/train_v10.py --name K39 --mode single --zb uniform:39 --steps 2000
+16:42:03 DONE  027_K39.cmd in 6.8 min
+16:42:03 START 030_RF.cmd (try 1): python src/train_v10.py --name RF --mode single --zb regional:134.75:27:50 --steps 2000
+16:54:34 DONE  030_RF.cmd in 12.5 min
+16:54:34 START 031_RL1.cmd (try 1): python src/train_v10.py --name RL1 --mode single --zb regional:134.75:1:50 --steps 2000
+17:04:09 DONE  031_RL1.cmd in 9.6 min
+17:04:09 START 032_RL3.cmd (try 1): python src/train_v10.py --name RL3 --mode single --zb regional:134.75:3:50 --steps 2000
+17:14:05 DONE  032_RL3.cmd in 9.9 min
+17:14:05 START 033_RL9.cmd (try 1): python src/train_v10.py --name RL9 --mode single --zb regional:134.75:9:50 --steps 2000
+17:24:03 DONE  033_RL9.cmd in 10.0 min
+17:24:03 START 034_RH3.cmd (try 1): python src/train_v10.py --name RH3 --mode single --zb regional:134.75:27:3 --steps 2000
+17:28:28 DONE  034_RH3.cmd in 4.4 min
+17:28:28 START 035_RH9.cmd (try 1): python src/train_v10.py --name RH9 --mode single --zb regional:134.75:27:9 --steps 2000
+17:33:40 DONE  035_RH9.cmd in 5.2 min
+17:33:40 START 036_RH27.cmd (try 1): python src/train_v10.py --name RH27 --mode single --zb regional:134.75:27:27 --steps 2000
+17:41:18 DONE  036_RH27.cmd in 7.6 min
+17:41:18 START 039_decide_knee.cmd (try 1): python src/v10_decide.py knee
+17:41:20 DONE  039_decide_knee.cmd in 0.0 min
+17:41:20 START 040_S1c.cmd (try 1): python src/train_v7.py --name V10_S1c --arm V9 --init J_s0 --loss-arm WS --opts branch,sinc,ase1,det,drift --steps 4000
+18:08:12 DONE  040_S1c.cmd in 26.9 min
+18:08:12 START 050_S1a.cmd (try 1): python src/train_v10.py --name S1a --mode cfr --coarse 4 --fine 6 --gates free --gate-init-high 0.5 --gate-split 134.75 --gate-high-side late --steps 4000
+18:20:28 DONE  050_S1a.cmd in 12.3 min
+18:20:28 START 051_S1b.cmd (try 1): python src/train_v10.py --name S1b --mode cfr --coarse 4 --fine 6 --gates surprise --steps 4000
+18:34:45 DONE  051_S1b.cmd in 14.3 min
+18:34:45 START 052_S1d.cmd (try 1): python src/train_v10.py --name S1d --mode adapt --coarse 4 --adopts 1,2,4 --steps 4000
+18:51:45 DONE  052_S1d.cmd in 17.0 min
+18:51:45 START 053_decide_s1.cmd (try 1): python src/v10_decide.py s1
+18:51:47 DONE  053_decide_s1.cmd in 0.0 min
+18:51:47 START 060_S2_D1.cmd (try 1): python src/train_v10.py --name S2_D1 --from-run S1a --detbranch --steps 3000
+19:00:33 DONE  060_S2_D1.cmd in 8.8 min
+19:00:33 START 061_S2_D2.cmd (try 1): python src/train_v10.py --name S2_D2 --from-run S1a --latent --steps 3000
+19:10:20 DONE  061_S2_D2.cmd in 9.8 min
+19:10:20 START 062_S2_ctl.cmd (try 1): python src/train_v10.py --name S2_ctl --from-run S1a --steps 3000
+19:21:27 DONE  062_S2_ctl.cmd in 11.1 min
+19:21:27 START 063_decide_s2.cmd (try 1): python src/v10_decide.py s2
+19:21:31 DONE  063_decide_s2.cmd in 0.1 min
+19:21:31 START 070_A1.cmd (try 1): python src/train_v10.py --name A1 --from-run S1a --pool2 --steps 3000
+19:34:02 DONE  070_A1.cmd in 12.5 min
+19:34:02 START 071_A2.cmd (try 1): python src/train_v10.py --name A2 --mode cfr --coarse 4 --fine 6 --gates free --gate-init 0.9 --mu 0.03 --mu-anneal 0.5 --steps 4000
+19:48:48 DONE  071_A2.cmd in 14.8 min
+19:48:48 START 072_A3_reg.cmd (try 1): python src/train_v10.py --name A3_reg --mode single --zb regional:134.75:2:22 --steps 4000
+19:59:22 DONE  072_A3_reg.cmd in 10.6 min
+19:59:22 START 073_A3_uni.cmd (try 1): python src/train_v10.py --name A3_uni --mode single --zb uniform:24 --steps 4000
+20:09:12 DONE  073_A3_uni.cmd in 9.8 min
+20:09:12 START 079_decide_s3.cmd (try 1): python src/v10_decide.py s3
+20:09:15 DONE  079_decide_s3.cmd in 0.1 min
+20:09:15 START 080_S3_s0.cmd (try 1): python src/train_v10.py --name S3_s0 --mode cfr --coarse 4 --fine 6 --gates free --gate-init-high 0.5 --gate-split 134.75 --gate-high-side late --steps 6000 --seed 0
+20:31:31 DONE  080_S3_s0.cmd in 22.3 min
+20:31:31 START 081_S3_s1.cmd (try 1): python src/train_v10.py --name S3_s1 --mode cfr --coarse 4 --fine 6 --gates free --gate-init-high 0.5 --gate-split 134.75 --gate-high-side late --steps 6000 --seed 1
+20:53:19 DONE  081_S3_s1.cmd in 21.8 min
+20:53:19 START 085_decide_b.cmd (try 1): python src/v10_decide.py b S3_s0
+20:53:23 DONE  085_decide_b.cmd in 0.1 min
+20:53:23 START 090_B.cmd (try 1): python src/train_v10.py --name B --mode single --zb uniform:24 --width 1.1893 --steps 4000
+21:03:11 DONE  090_B.cmd in 9.8 min
+21:03:11 START 095_D_ens.cmd (try 1): python src/train_v10.py --name D_ens --mode ens --zb uniform:24 --shots 256 --steps 4000
+21:25:17 DONE  095_D_ens.cmd in 22.1 min
+21:25:17 START 097_decide_final.cmd (try 1): python src/v10_decide.py final
+21:25:19 DONE  097_decide_final.cmd in 0.0 min
+21:25:19 START 098_final_dry.cmd (try 1): python src/v10_final.py --dry
+21:25:57 DONE  098_final_dry.cmd in 0.6 min
+21:26:27 START 099_final.cmd (try 1): python src/v10_final.py
+21:35:55 DONE  099_final.cmd in 9.5 min
+21:35:55 START 100_analyze.cmd (try 1): python src/v10_analyze.py
+21:36:06 DONE  100_analyze.cmd in 0.2 min
+21:38:06 STOP file found
+21:38:06 runner exit

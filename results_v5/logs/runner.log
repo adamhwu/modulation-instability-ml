@@ -1,0 +1,77 @@
+13:37:22 runner start, deadline 2026-11-12 00:20:00
+13:37:22 START 010_ref_llt.cmd (try 1): python src/v5_ref.py --seeds 0 1 2
+13:52:41 DONE  010_ref_llt.cmd in 15.3 min
+13:52:41 START 020_pilot_a.cmd (try 1): python src/train_v5.py --name pilot_a --arm a --seed 0 --steps 500 --eval-every 50
+13:57:14 DONE  020_pilot_a.cmd in 4.5 min
+13:57:14 START 021_profile.cmd (try 1): python src/v5_profile.py a b2
+13:57:40 DONE  021_profile.cmd in 0.4 min
+13:57:40 START 023_pilot_b2.cmd (try 1): python src/train_v5.py --name pilot_b2 --arm b2 --seed 0 --steps 400 --eval-every 50
+14:02:44 DONE  023_pilot_b2.cmd in 5.1 min
+14:02:44 START 030_a_s0.cmd (try 1): python src/train_v5.py --name a_s0 --arm a --seed 0
+14:11:16 FAIL  030_a_s0.cmd rc=4294967295 after 8.5 min (try 1)
+14:11:16 START 025_profile2.cmd (try 1): python src/v5_profile.py b2 d
+14:11:33 DONE  025_profile2.cmd in 0.3 min
+14:11:33 START 026_pilot_b2n.cmd (try 1): python src/train_v5.py --name pilot_b2n --arm b2 --seed 0 --steps 600 --eval-every 50
+14:17:02 DONE  026_pilot_b2n.cmd in 5.5 min
+14:17:02 START 030_a_s0.cmd (try 1): python src/train_v5.py --name a_s0 --arm a --seed 0
+14:31:43 DONE  030_a_s0.cmd in 14.7 min
+14:31:43 START 0305_pilot_b2f.cmd (try 1): python src/train_v5.py --name pilot_b2f --arm b2 --seed 0 --steps 700 --eval-every 50
+14:38:04 DONE  0305_pilot_b2f.cmd in 6.4 min
+14:38:04 START 031_surprise.cmd (try 1): python src/v5_surprise.py a_s0
+14:38:08 DONE  031_surprise.cmd in 0.1 min
+14:38:08 START 032_a_s1.cmd (try 1): python src/train_v5.py --name a_s1 --arm a --seed 1
+14:52:56 DONE  032_a_s1.cmd in 14.8 min
+14:52:56 START 033_a_s2.cmd (try 1): python src/train_v5.py --name a_s2 --arm a --seed 2
+15:08:13 DONE  033_a_s2.cmd in 15.3 min
+15:08:13 START 040_b1_s0.cmd (try 1): python src/train_v5.py --name b1_s0 --arm b1 --seed 0
+15:32:09 DONE  040_b1_s0.cmd in 23.9 min
+15:32:09 START 041_b2_s0.cmd (try 1): python src/train_v5.py --name b2_s0 --arm b2 --seed 0
+15:56:01 DONE  041_b2_s0.cmd in 23.9 min
+15:56:01 START 042_b1_s1.cmd (try 1): python src/train_v5.py --name b1_s1 --arm b1 --seed 1
+16:18:48 DONE  042_b1_s1.cmd in 22.8 min
+16:18:48 START 043_b2_s1.cmd (try 1): python src/train_v5.py --name b2_s1 --arm b2 --seed 1
+16:42:04 DONE  043_b2_s1.cmd in 23.3 min
+16:42:04 START 044_b1_s2.cmd (try 1): python src/train_v5.py --name b1_s2 --arm b1 --seed 2
+17:02:22 DONE  044_b1_s2.cmd in 20.3 min
+17:02:22 START 045_b2_s2.cmd (try 1): python src/train_v5.py --name b2_s2 --arm b2 --seed 2
+17:25:03 DONE  045_b2_s2.cmd in 22.7 min
+17:25:03 START 046_nominal.cmd (try 1): python src/v5_nominal.py
+17:25:10 DONE  046_nominal.cmd in 0.1 min
+17:25:10 START 047_c_s0.cmd (try 1): python src/train_v5.py --name c_s0 --arm c --seed 0
+17:41:56 DONE  047_c_s0.cmd in 16.8 min
+17:41:56 START 048_c_s1.cmd (try 1): python src/train_v5.py --name c_s1 --arm c --seed 1
+17:58:43 DONE  048_c_s1.cmd in 16.8 min
+17:58:43 START 049_c_s2.cmd (try 1): python src/train_v5.py --name c_s2 --arm c --seed 2
+18:15:06 DONE  049_c_s2.cmd in 16.4 min
+18:15:06 START 050_d_s0.cmd (try 1): python src/train_v5.py --name d_s0 --arm d --seed 0
+18:37:48 DONE  050_d_s0.cmd in 22.7 min
+18:37:48 START 051_e_s0.cmd (try 1): python src/train_v5.py --name e_s0 --arm e --seed 0
+18:59:26 DONE  051_e_s0.cmd in 21.6 min
+18:59:26 START 052_d_s1.cmd (try 1): python src/train_v5.py --name d_s1 --arm d --seed 1
+19:22:18 DONE  052_d_s1.cmd in 22.9 min
+19:22:18 START 053_e_s1.cmd (try 1): python src/train_v5.py --name e_s1 --arm e --seed 1
+19:44:01 DONE  053_e_s1.cmd in 21.7 min
+19:44:01 START 055_b1x_s2.cmd (try 1): python src/train_v5.py --name b1x_s2 --arm b1 --seed 2 --anchor 1.0
+20:04:51 DONE  055_b1x_s2.cmd in 20.8 min
+20:04:51 START 060_a300_s0.cmd (try 1): python src/train_v5.py --name a300_s0 --arm a --seed 0 --train train300
+20:21:17 DONE  060_a300_s0.cmd in 16.4 min
+20:21:17 START 061_b2300_s0.cmd (try 1): python src/train_v5.py --name b2300_s0 --arm b2 --seed 0 --train train300
+20:43:07 DONE  061_b2300_s0.cmd in 21.8 min
+20:43:07 START 062_a300_s1.cmd (try 1): python src/train_v5.py --name a300_s1 --arm a --seed 1 --train train300
+20:59:17 DONE  062_a300_s1.cmd in 16.2 min
+20:59:17 START 063_b2300_s1.cmd (try 1): python src/train_v5.py --name b2300_s1 --arm b2 --seed 1 --train train300
+21:21:08 DONE  063_b2300_s1.cmd in 21.8 min
+21:21:08 START 0645_ref_llt_drift.cmd (try 1): python src/v5_ref.py --seeds 0 1 2 --drift
+21:31:18 DONE  0645_ref_llt_drift.cmd in 10.2 min
+21:31:18 START 064_ref_llt300.cmd (try 1): python src/v5_ref.py --seeds 0 1 2 --train train300 --eval-every 50 --steps 20000
+21:37:59 DONE  064_ref_llt300.cmd in 6.7 min
+21:37:59 START 070_b2k001_s0.cmd (try 1): python src/train_v5.py --name b2k001_s0 --arm b2 --seed 0 --kappa 0.01
+22:00:05 DONE  070_b2k001_s0.cmd in 22.1 min
+22:00:05 START 071_b2k1_s0.cmd (try 1): python src/train_v5.py --name b2k1_s0 --arm b2 --seed 0 --kappa 1
+22:21:42 DONE  071_b2k1_s0.cmd in 21.6 min
+22:21:42 START 072_c2_s0.cmd (try 1): python src/train_v5.py --name c2_s0 --arm c --seed 0 --split-bounds 27,51
+22:38:05 DONE  072_c2_s0.cmd in 16.4 min
+22:38:05 START 080_final.cmd (try 1): python src/v5_final.py
+23:08:48 DONE  080_final.cmd in 30.7 min
+23:09:08 STOP file found
+23:09:08 runner exit

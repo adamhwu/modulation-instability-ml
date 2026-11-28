@@ -1,0 +1,20 @@
+
+===== 2026-11-21 12:30:43 try 1: python src/v12_r4.py --base LLT --models mlp,knn,knn+mlp
+12:30:52 r4_LLT_mlp_G1_2000.json: spectrum R2 -0.0348 map R2 -0.0023 | 3 s
+12:30:54 r4_LLT_mlp_G1_5000.json: spectrum R2 -0.0212 map R2 +0.0006 | 2 s
+12:31:03 r4_LLT_mlp_G1_10000.json: spectrum R2 -0.0179 map R2 +0.0055 | 9 s
+12:31:04 r4_LLT_mlp_G3_2000.json: spectrum R2 +0.0017 map R2 -0.0007 | 1 s
+12:31:05 r4_LLT_mlp_G3_5000.json: spectrum R2 +0.0196 map R2 +0.0014 | 2 s
+12:31:08 r4_LLT_mlp_G3_10000.json: spectrum R2 +0.0272 map R2 +0.0012 | 3 s
+12:31:09 r4_LLT_knn_G1_2000.json: spectrum R2 -0.0173 map R2 +0.0038 | 1 s
+12:31:11 r4_LLT_knn_G1_5000.json: spectrum R2 +0.0347 map R2 +0.0212 | 2 s
+12:31:14 r4_LLT_knn_G1_10000.json: spectrum R2 +0.0638 map R2 +0.0332 | 3 s
+12:31:15 r4_LLT_knn_G3_2000.json: spectrum R2 -0.0173 map R2 +0.0038 | 1 s
+12:31:17 r4_LLT_knn_G3_5000.json: spectrum R2 +0.0347 map R2 +0.0212 | 2 s
+12:31:21 r4_LLT_knn_G3_10000.json: spectrum R2 +0.0638 map R2 +0.0332 | 3 s
+12:31:22 r4_LLT_knn+mlp_G1_2000.json: spectrum R2 -0.0253 map R2 +0.0029 | 2 s
+12:31:25 r4_LLT_knn+mlp_G1_5000.json: spectrum R2 +0.0394 map R2 +0.0214 | 3 s
+12:31:32 r4_LLT_knn+mlp_G1_10000.json: spectrum R2 +0.0606 map R2 +0.0328 | 6 s
+12:31:33 r4_LLT_knn+mlp_G3_2000.json: spectrum R2 -0.0176 map R2 +0.0021 | 2 s
+12:31:36 r4_LLT_knn+mlp_G3_5000.json: spectrum R2 +0.0497 map R2 +0.0214 | 3 s
+12:31:43 r4_LLT_knn+mlp_G3_10000.json: spectrum R2 +0.0745 map R2 +0.0322 | 6 s

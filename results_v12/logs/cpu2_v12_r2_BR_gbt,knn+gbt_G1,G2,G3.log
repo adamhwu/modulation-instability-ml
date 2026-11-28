@@ -1,0 +1,10 @@
+[BR] spectrum basis cover (10 comp) 0.931 | map basis cover (20 comp, own residuals) 0.387
+14:07:26 r2_BR_gbt_G1_blocked: spectrum R2 +0.0225 [-0.006, +0.038] | map R2 +0.0171 [+0.007, +0.026] (subspace +0.044) | 148 s
+14:08:07 r2_BR_knn+gbt_G1_blocked: spectrum R2 +0.0663 [+0.039, +0.087] | map R2 +0.0353 [+0.021, +0.047] (subspace +0.091) | 41 s
+14:11:44 r2_BR_gbt_G2_blocked: spectrum R2 -0.0004 [-0.057, +0.059] | map R2 +0.0147 [-0.016, +0.034] (subspace +0.038) | 217 s
+14:12:55 r2_BR_knn+gbt_G2_blocked: spectrum R2 +0.0459 [-0.008, +0.117] | map R2 +0.0366 [+0.024, +0.054] (subspace +0.095) | 71 s
+14:14:44 r2_BR_gbt_G3_blocked: spectrum R2 -0.0088 [-0.033, +0.023] | map R2 +0.0041 [-0.010, +0.019] (subspace +0.010) | 109 s
+14:15:55 r2_BR_knn+gbt_G3_blocked: spectrum R2 +0.0583 [+0.015, +0.109] | map R2 +0.0369 [+0.023, +0.056] (subspace +0.095) | 71 s
+14:18:53 r2_BR_gbt_G1_random: spectrum R2 +0.0527 [+0.050, +0.056] | map R2 +0.0281 [+0.028, +0.029] (subspace +0.073) | 177 s
+14:22:51 r2_BR_gbt_G2_random: spectrum R2 +0.1101 [+0.105, +0.115] | map R2 +0.0416 [+0.039, +0.043] (subspace +0.107) | 239 s
+14:24:49 r2_BR_gbt_G3_random: spectrum R2 +0.0638 [+0.062, +0.067] | map R2 +0.0206 [+0.019, +0.022] (subspace +0.053) | 118 s

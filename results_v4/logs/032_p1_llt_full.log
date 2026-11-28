@@ -1,0 +1,31 @@
+
+===== 2026-11-10 19:22:21 try 1: python src/v4_p1.py --kind llt --n full
+C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v4_p1.py:99: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  mp = torch.from_numpy(np.asarray(pool["r"])).to(DEV)
+[llt_nfull_s0] train cases 59700 steps 30000 bs 256
+  step 0 val spec 0.0847 map 0.1038 (0.0 min)
+  step 5000 val spec 0.0458 map 0.0742 (0.3 min)
+  step 10000 val spec 0.0484 map 0.0754 (0.6 min)
+  step 15000 val spec 0.0476 map 0.0757 (0.9 min)
+  step 20000 val spec 0.0490 map 0.0779 (1.3 min)
+  step 25000 val spec 0.0502 map 0.0781 (1.5 min)
+  step 30000 val spec 0.0501 map 0.0783 (1.8 min)
+[llt_nfull_s0] VAL spec 0.0458 map 0.0742 | map VRMSE 0.707 skill 0.435 valid 1.00 | 1.8 min
+[llt_nfull_s1] train cases 59700 steps 30000 bs 256
+  step 0 val spec 0.0847 map 0.1038 (0.0 min)
+  step 5000 val spec 0.0474 map 0.0744 (0.3 min)
+  step 10000 val spec 0.0490 map 0.0762 (0.5 min)
+  step 15000 val spec 0.0488 map 0.0769 (0.8 min)
+  step 20000 val spec 0.0507 map 0.0785 (1.0 min)
+  step 25000 val spec 0.0517 map 0.0791 (1.3 min)
+  step 30000 val spec 0.0519 map 0.0792 (1.6 min)
+[llt_nfull_s1] VAL spec 0.0468 map 0.0743 | map VRMSE 0.704 skill 0.435 valid 1.00 | 1.6 min
+[llt_nfull_s2] train cases 59700 steps 30000 bs 256
+  step 0 val spec 0.0847 map 0.1038 (0.0 min)
+  step 5000 val spec 0.0483 map 0.0761 (0.3 min)
+  step 10000 val spec 0.0478 map 0.0752 (0.5 min)
+  step 15000 val spec 0.0492 map 0.0771 (0.8 min)
+  step 20000 val spec 0.0504 map 0.0782 (1.0 min)
+  step 25000 val spec 0.0510 map 0.0792 (1.3 min)
+  step 30000 val spec 0.0510 map 0.0792 (1.6 min)
+[llt_nfull_s2] VAL spec 0.0466 map 0.0747 | map VRMSE 0.707 skill 0.428 valid 1.00 | 1.6 min

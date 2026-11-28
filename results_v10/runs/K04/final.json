@@ -1,0 +1,126 @@
+{
+ "name": "K04",
+ "args": {
+  "name": "K04",
+  "mode": "single",
+  "zb": "uniform:4",
+  "coarse": 3,
+  "fine": "5",
+  "zc": "",
+  "gates": "free",
+  "gate_init": 0.1,
+  "gate_init_high": null,
+  "gate_split": 134.75,
+  "gate_high_side": "late",
+  "adopts": "1,2,4",
+  "width": 1.0,
+  "mu": 0.01,
+  "l2": 0.01,
+  "mu_anneal": 0.0,
+  "pool2": false,
+  "detbranch": false,
+  "latent": false,
+  "db_l2": 1.0,
+  "kl": 0.01,
+  "init": "J_s0",
+  "src": 1,
+  "from_run": "",
+  "steps": 2000,
+  "shots": 768,
+  "batch": 4,
+  "seed": 0,
+  "eval_every": 100,
+  "smoke": false,
+  "map_w": 4.0,
+  "slope_w": 3.0,
+  "spec": {
+   "mode": "single",
+   "width_mult": 1.0,
+   "zb": [
+    0.0,
+    0.09625,
+    0.1925,
+    0.28875,
+    0.385
+   ]
+  },
+  "init_resolved": "J_s0",
+  "src_resolved": 1
+ },
+ "spec": {
+  "mode": "single",
+  "width_mult": 1.0,
+  "zb": [
+   0.0,
+   0.09625,
+   0.1925,
+   0.28875,
+   0.385
+  ]
+ },
+ "init": "J_s0",
+ "src": 1,
+ "steps": 2000,
+ "best_step": 2000,
+ "minutes": 3.088659862677256,
+ "sec_per_step": 0.09169328212738037,
+ "skipped": 0,
+ "params": 221830,
+ "gflops_per_case": 1.11785984,
+ "n_layers": [
+  4
+ ],
+ "peak_mem_gb": 0.868593152,
+ "val_nb": {
+  "spec_rmse": 0.060127505389101575,
+  "map_rmse": 0.09782976815457087,
+  "spec_vrmse": 0.4119262198897137,
+  "map_vrmse": 0.9197657935999379,
+  "map_valid_frac": 1.0,
+  "spec_skill": 0.4675248196134162,
+  "map_skill": 0.06639334274927522,
+  "n": 70,
+  "al_spec_rmse": 0.054544131557749,
+  "al_map_rmse": 0.09839821092371874,
+  "al_map_skill": 0.05551232374447812,
+  "al_map_vrmse": 0.9196466267100755,
+  "shift_rms": 0.7003570517957253,
+  "pattern_corr": 0.29883499720133827
+ },
+ "usage": null,
+ "sizes": {
+  "del_res": 0.15608981251716614,
+  "routes": [
+   {
+    "K": 4,
+    "filter_dev_per_m": 0.00955668743699789,
+    "filter_dev_per_layer": [
+     0.8660891056060791,
+     0.5318070650100708,
+     1.3243881464004517,
+     0.9570401906967163
+    ],
+    "branch_rms_per_m": 0.008811791295805917,
+    "branch_rms_per_layer": [
+     1.1302879352341817,
+     0.7592555591855784,
+     1.502996154465518
+    ],
+    "branch_layers": [
+     1,
+     2,
+     3
+    ]
+   }
+  ]
+ },
+ "learned": {
+  "gP0": 49.992183685302734,
+  "noise_db": -36.30549621582031,
+  "seed_db": -32.87598419189453,
+  "jit": [
+   0.8938336372375488,
+   2.9676568508148193
+  ]
+ }
+}

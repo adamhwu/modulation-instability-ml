@@ -1,0 +1,26 @@
+{
+ "name": "llt_seeds__P_s0__h0",
+ "run": "P_s0",
+ "variant": "llt_seeds",
+ "drift": false,
+ "wd": 1e-05,
+ "seed": 0,
+ "best_step": 750,
+ "minutes": 0.7785861372947693,
+ "val_nb": {
+  "spec_rmse": 0.05567774302320443,
+  "map_rmse": 0.08644583149713093,
+  "spec_vrmse": 0.37758064204300174,
+  "map_vrmse": 0.8118760003208852,
+  "map_valid_frac": 1.0,
+  "spec_skill": 0.5434206747555007,
+  "map_skill": 0.27102941665742164,
+  "n": 70,
+  "al_spec_rmse": 0.05163782830138883,
+  "al_map_rmse": 0.08648408140640983,
+  "al_map_skill": 0.2703841749623356,
+  "al_map_vrmse": 0.8067389653134778,
+  "shift_rms": 0.5184454786047558,
+  "pattern_corr": 0.5249396942645123
+ }
+}

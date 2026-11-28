@@ -1,0 +1,56 @@
+
+===== 2026-11-21 11:01:42 try 1: python src/v12_r0.py
+residual pool 15000 of 40200 candidates; U = 50009 cases (1200 locked)
+targets: 50009 cases, 48809 unlocked spectra, 48809 maps
+[LLT] done
+[S3] part 0: cases 0-4000 of 50009 | 0.6 min
+[S3] part 1: cases 4000-8000 of 50009 | 1.2 min
+[S3] part 2: cases 8000-12000 of 50009 | 1.7 min
+[S3] part 3: cases 12000-16000 of 50009 | 2.2 min
+[S3] part 4: cases 16000-20000 of 50009 | 2.8 min
+[S3] part 5: cases 20000-24000 of 50009 | 3.3 min
+[S3] part 6: cases 24000-28000 of 50009 | 3.8 min
+[S3] part 7: cases 28000-32000 of 50009 | 4.3 min
+[S3] part 8: cases 32000-36000 of 50009 | 4.8 min
+[S3] part 9: cases 36000-40000 of 50009 | 5.4 min
+[S3] part 10: cases 40000-44000 of 50009 | 5.9 min
+[S3] part 11: cases 44000-48000 of 50009 | 6.4 min
+[S3] part 12: cases 48000-50009 of 50009 | 6.7 min
+Traceback (most recent call last):
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_r0.py", line 160, in <module>
+    main()
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_r0.py", line 155, in main
+    run_phys("S3", D, S)
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_r0.py", line 123, in run_phys
+    os.remove(os.path.join(CA, f"pred_{name}_part{k}.npz"))
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\areeb\\OneDrive\\Desktop\\ML4SCIENCE Project\\results_v12\\cache\\pred_S3_part0.npz'
+
+===== 2026-11-21 11:08:54 try 2: python src/v12_r0.py
+residual pool 15000 of 40200 candidates; U = 50009 cases (1200 locked)
+[L1] part 0: cases 0-4000 of 50009 | 3.7 min
+[L1] part 1: cases 4000-8000 of 50009 | 7.2 min
+[L1] part 2: cases 8000-12000 of 50009 | 11.0 min
+[L1] part 3: cases 12000-16000 of 50009 | 14.9 min
+[L1] part 4: cases 16000-20000 of 50009 | 18.8 min
+[L1] part 5: cases 20000-24000 of 50009 | 22.5 min
+[L1] part 6: cases 24000-28000 of 50009 | 26.2 min
+[L1] part 7: cases 28000-32000 of 50009 | 30.0 min
+[L1] part 8: cases 32000-36000 of 50009 | 33.7 min
+[L1] part 9: cases 36000-40000 of 50009 | 37.5 min
+[L1] part 10: cases 40000-44000 of 50009 | 41.3 min
+[L1] part 11: cases 44000-48000 of 50009 | 45.1 min
+[L1] part 12: cases 48000-50009 of 50009 | 47.0 min
+Traceback (most recent call last):
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_r0.py", line 160, in <module>
+    run_llt(D, S)
+    ^^^^^^
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_r0.py", line 156, in main
+    D = C.V5Data()
+    ^^^^^^^^^^^^^^^
+  File "C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v12_r0.py", line 123, in run_phys
+    s2, m2 = phys_predict(model, torch.tensor(D.ds.raw["seeds"][rr], dtype=torch.float32, device=DEV), torch.tensor(rr, dtype=torch.float32, device=DEV), 900000)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\areeb\\OneDrive\\Desktop\\ML4SCIENCE Project\\results_v12\\cache\\pred_L1_part0.npz'
+
+===== 2026-11-21 11:57:51 try 3: python src/v12_r0.py
+residual pool 15000 of 40200 candidates; U = 50009 cases (1200 locked)

@@ -1,0 +1,120 @@
+{
+ "base": "S5_s0",
+ "opts": [
+  "branch",
+  "sinc",
+  "ase1",
+  "det",
+  "drift"
+ ],
+ "loss": "WS",
+ "log": [
+  {
+   "stage": "S1",
+   "what": "branch unfrozen + spectrum-slope loss",
+   "run": "S1_s0",
+   "base": "J_s0",
+   "base_val": {
+    "map_skill": 0.014986763262334724,
+    "spec_rmse": 0.059076306646522414,
+    "map_rmse": 0.10048704788662388
+   },
+   "val": {
+    "map_skill": 0.12762248469073167,
+    "spec_rmse": 0.05436252455262093,
+    "map_rmse": 0.09456736456283711
+   },
+   "gain_map_skill": 0.11263572142839695,
+   "d_spec_rmse": -0.0047137820939014835,
+   "kept": true,
+   "time": "2026-11-16 00:56:25"
+  },
+  {
+   "stage": "S2",
+   "what": "paper inputs: sinc pulses, ASE on the seed side only",
+   "run": "S2_s0",
+   "base": "S1_s0",
+   "base_val": {
+    "map_skill": 0.12762248469073167,
+    "spec_rmse": 0.05436252455262093,
+    "map_rmse": 0.09456736456283711
+   },
+   "val": {
+    "map_skill": 0.21119876811017768,
+    "spec_rmse": 0.05083316571485932,
+    "map_rmse": 0.08992342593706887
+   },
+   "gain_map_skill": 0.083576283419446,
+   "d_spec_rmse": -0.0035293588377616134,
+   "kept": true,
+   "time": "2026-11-16 01:23:37"
+  },
+  {
+   "stage": "S3",
+   "what": "richer detector: learned response + uniform shift component",
+   "run": "S3_s0",
+   "base": "S2_s0",
+   "base_val": {
+    "map_skill": 0.21119876811017768,
+    "spec_rmse": 0.05083316571485932,
+    "map_rmse": 0.08992342593706887
+   },
+   "val": {
+    "map_skill": 0.23157287093663836,
+    "spec_rmse": 0.05002065495790625,
+    "map_rmse": 0.08875450350963898
+   },
+   "gain_map_skill": 0.020374102826460683,
+   "d_spec_rmse": -0.0008125107569530651,
+   "kept": true,
+   "time": "2026-11-16 01:44:16"
+  },
+  {
+   "stage": "S4",
+   "what": "targets registered (each acquisition's offset removed)",
+   "run": "S4_s0",
+   "base": "S3_s0",
+   "base_val": {
+    "map_skill": 0.23157287093663836,
+    "spec_rmse": 0.05002065495790625,
+    "map_rmse": 0.08875450350963898
+   },
+   "val": {
+    "map_skill": 0.23157287093663836,
+    "spec_rmse": 0.05002065495790625,
+    "map_rmse": 0.08875450350963898
+   },
+   "gain_map_skill": 0.0,
+   "d_spec_rmse": 0.0,
+   "kept": false,
+   "time": "2026-11-16 02:05:47"
+  },
+  {
+   "stage": "S5",
+   "what": "finer drift (96-knot pump-power and gain splines)",
+   "run": "S5_s0",
+   "base": "S3_s0",
+   "base_val": {
+    "map_skill": 0.23157287093663836,
+    "spec_rmse": 0.05002065495790625,
+    "map_rmse": 0.08875450350963898
+   },
+   "val": {
+    "map_skill": 0.245589403776594,
+    "spec_rmse": 0.04977464477029247,
+    "map_rmse": 0.0879413127387215
+   },
+   "gain_map_skill": 0.014016532839955631,
+   "d_spec_rmse": -0.0002460101876137835,
+   "kept": true,
+   "time": "2026-11-16 02:26:22"
+  }
+ ],
+ "done": [
+  "S1",
+  "S2",
+  "S3",
+  "S4",
+  "S5"
+ ]
+}

@@ -1,0 +1,12 @@
+
+===== 2026-11-21 12:09:14 try 1: python src/v12_r6.py --dry
+decisions: {"seeds_spec": {"apply": true, "model": "knn"}, "seeds_map": {"apply": true, "model": "knn"}, "campaign_spec": {"apply": true, "group": "G4", "model": "knn+gbt"}, "campaign_map": {"apply": false, "group": "G4", "model": "knn+gbt"}}
+L1                     test  spec 0.0534 [0.0501, 0.0567] aligned 0.0464 | map 0.0884 skill +0.192 valid 1.00
+L1+seeds_head          test  spec 0.0515 [0.0482, 0.0549] aligned 0.0444 | map 0.0863 skill +0.230 valid 1.00
+L1+campaign_G4         test  spec 0.0461 [0.0430, 0.0494] aligned 0.0420 | map 0.0884 skill +0.192 valid 1.00
+L1                     band  spec 0.0550 [0.0518, 0.0582] aligned 0.0488 | map 0.0889 skill +0.202 valid 1.00
+L1+seeds_head          band  spec 0.0520 [0.0488, 0.0554] aligned 0.0458 | map 0.0867 skill +0.241 valid 1.00
+L1+seeds_head_minus_L1_test: spectrum -0.0019 [-0.0033, -0.0005] | map -0.0021 [-0.0026, -0.0016]
+L1+campaign_G4_minus_L1_test: spectrum -0.0073 [-0.0093, -0.0054] | map +0.0000 [+0.0000, +0.0000]
+L1+seeds_head_minus_L1_band: spectrum -0.0030 [-0.0042, -0.0016] | map -0.0023 [-0.0027, -0.0018]
+R6 done in 1.1 min

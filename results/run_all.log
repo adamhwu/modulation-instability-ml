@@ -1,0 +1,25 @@
+2026-11-08 23:18:48 run_all start; deadline 2026-11-09T05:12:00; layers 154
+2026-11-08 23:18:48 RUN baselines mean
+2026-11-08 23:18:50 RUN baselines nominal
+2026-11-08 23:19:38 RUN baselines mlp
+2026-11-08 23:22:52 RUN C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train.py --name A --budget-min 115.0 --variant A --layers 154 --B 8
+2026-11-08 23:24:32 run_all start; deadline 2026-11-09T05:12:00; layers 154
+2026-11-08 23:24:32 A already running (pid 51744); waiting for it
+2026-11-08 23:56:05 run_all start; deadline 2026-11-09T05:22:00; layers 154
+2026-11-08 23:56:05 RUN C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train.py --name A --budget-min 105.0 --variant A --layers 154 --B 8
+2026-11-09 01:42:06 A exit code 0
+2026-11-09 01:42:06 RUN C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train.py --name B --budget-min 80.0 --variant B --init-from A --layers 154 --B 8
+2026-11-09 02:12:47 B exit code 4294967295
+2026-11-09 02:12:47 RUN C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train.py --name C_lam0 --budget-min 40.0 --variant C --init-from A --layers 154 --B 4 --del-lambda 0.0
+2026-11-09 02:53:39 C_lam0 exit code 0
+2026-11-09 02:53:39 RUN C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train.py --name C_lam0.1 --budget-min 40.0 --variant C --init-from A --layers 154 --B 4 --del-lambda 0.1
+2026-11-09 03:34:24 C_lam0.1 exit code 0
+2026-11-09 03:34:24 RUN C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train.py --name C_lam1 --budget-min 40.0 --variant C --init-from A --layers 154 --B 4 --del-lambda 1.0
+2026-11-09 04:15:10 C_lam1 exit code 0
+2026-11-09 04:15:10 RUN C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train.py --name B_del0.1 --budget-min 20.0 --variant B --init-from A --layers 154 --B 8 --del-lambda 0.1
+2026-11-09 04:36:09 B_del0.1 exit code 0
+2026-11-09 04:36:09 RUN C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train.py --name ABC --budget-min 18.0 --variant ABC --init-from B --layers 154 --B 4 --del-lambda 0.1
+2026-11-09 04:55:08 ABC exit code 0
+2026-11-09 04:55:08 RUN C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train.py --name B_half --budget-min 24.9 --variant B --init-from A --layers 154 --B 8 --b-switch 0.5
+2026-11-09 05:20:58 B_half exit code 0
+2026-11-09 05:20:58 run_all finished

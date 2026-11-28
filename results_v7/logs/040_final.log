@@ -1,0 +1,11 @@
+===== 2026-11-15 17:29:47 direct: python src/v7_final.py (MI_FINAL_ONLY=A_s0,W_s0,B_s0,C_s0,D_s0,E_s0,F2_s0, no diagnostic mode)
+BASE                   test spec 0.0596 map 0.0952 [0.0923, 0.0979] skill -0.027 | band spec 0.0598 map 0.0885 [0.0873, 0.0896] skill -0.011 valid 1.00
+A_s0                   test spec 0.0590 map 0.0950 [0.0921, 0.0977] skill -0.021 | band spec 0.0585 map 0.0880 [0.0869, 0.0891] skill -0.000 valid 1.00
+B_s0                   test spec 0.0608 map 0.0950 [0.0921, 0.0977] skill -0.022 | band spec 0.0601 map 0.0882 [0.0871, 0.0892] skill -0.005 valid 1.00
+C_s0                   test spec 0.0601 map 0.0954 [0.0926, 0.0982] skill -0.031 | band spec 0.0595 map 0.0885 [0.0874, 0.0896] skill -0.011 valid 1.00
+D_s0                   test spec 0.0611 map 0.0959 [0.0930, 0.0986] skill -0.041 | band spec 0.0611 map 0.0889 [0.0877, 0.0899] skill -0.020 valid 1.00
+E_s0                   test spec 0.0670 map 0.0957 [0.0927, 0.0983] skill -0.036 | band spec 0.0642 map 0.0886 [0.0875, 0.0897] skill -0.014 valid 1.00
+F2_s0                  test spec 0.0677 map 0.0951 [0.0921, 0.0976] skill -0.023 | band spec 0.0662 map 0.0884 [0.0873, 0.0894] skill -0.009 valid 1.00
+W_s0                   test spec 0.0593 map 0.0944 [0.0915, 0.0971] skill -0.008 | band spec 0.0584 map 0.0874 [0.0863, 0.0885] skill +0.012 valid 1.00
+FINAL scoring done: 11 entries in 15.2 min; failed: []
+exit 0

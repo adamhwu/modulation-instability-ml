@@ -1,0 +1,8 @@
+{
+ "rmse_between_draws": 0.021474944427609444,
+ "sigma_model_1024": 0.015185078830366898,
+ "sigma_data_1000": 0.015366219377012807,
+ "floor_physics": 0.021603409847219507,
+ "floor_deterministic": 0.015366219377012807,
+ "spec_rel_between_draws": 0.004203955177217722
+}

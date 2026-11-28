@@ -1,0 +1,12 @@
+15:00:32 r4_S3_gbt_G1_2000.json: spectrum R2 +0.0161 map R2 +0.0102 | 43 s
+15:02:01 r4_S3_gbt_G1_5000.json: spectrum R2 +0.0495 map R2 +0.0256 | 89 s
+15:04:44 r4_S3_gbt_G1_10000.json: spectrum R2 +0.0713 map R2 +0.0387 | 163 s
+15:05:21 r4_S3_gbt_G3_2000.json: spectrum R2 -0.0105 map R2 +0.0006 | 37 s
+15:06:29 r4_S3_gbt_G3_5000.json: spectrum R2 +0.0036 map R2 +0.0072 | 67 s
+15:08:08 r4_S3_gbt_G3_10000.json: spectrum R2 +0.0193 map R2 +0.0152 | 99 s
+15:08:35 r4_S3_knn+gbt_G1_2000.json: spectrum R2 +0.0185 map R2 +0.0186 | 27 s
+15:09:12 r4_S3_knn+gbt_G1_5000.json: spectrum R2 +0.0851 map R2 +0.0415 | 37 s
+15:09:50 r4_S3_knn+gbt_G1_10000.json: spectrum R2 +0.1173 map R2 +0.0555 | 39 s
+15:10:21 r4_S3_knn+gbt_G3_2000.json: spectrum R2 -0.0014 map R2 +0.0161 | 31 s
+15:11:08 r4_S3_knn+gbt_G3_5000.json: spectrum R2 +0.0683 map R2 +0.0394 | 47 s
+15:12:05 r4_S3_knn+gbt_G3_10000.json: spectrum R2 +0.0957 map R2 +0.0542 | 56 s

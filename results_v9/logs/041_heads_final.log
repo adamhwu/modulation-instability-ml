@@ -1,0 +1,26 @@
+
+===== 2026-11-16 03:21:01 try 1: python src/v9_post.py heads
+final physics model: {"base": "L1_s0", "candidates": {"S5_s0": {"map_skill": 0.245589403776594, "spec_rmse": 0.04977464477029247, "map_rmse": 0.0879413127387215}, "S1c_s0": {"map_skill": 0.20016694699608195, "spec_rmse": 0.05106786662130348, "map_rmse": 0.09055005700033501}, "L1_s0": {"map_skill": 0.2494585872892916, "spec_rmse": 0.04954501490022492, "map_rmse": 0.08771550832933284}}, "opts": ["branch", "sinc", "ase1", "det", "drift"], "loss": "WS", "steps": 17000}
+[cache L1_s0] train: 2989 cases
+[cache L1_s0] val_nb: 70 cases
+[cache L1_s0] test: 200 cases
+[cache L1_s0] band: 1000 cases
+RUN src/v9_bridge.py --run L1_s0 --variant sum_seeds --seeds 0 1 2 3 4 5 6 7
+[sum_seeds__L1_s0__h0] VAL spec 0.0499 map 0.0844 skill +0.305 | aligned 0.0450 / 0.0847 | pattern 0.551 | best step 750 | 0.8 min
+[sum_seeds__L1_s0__h1] VAL spec 0.0497 map 0.0838 skill +0.316 | aligned 0.0448 / 0.0842 | pattern 0.560 | best step 750 | 0.8 min
+[sum_seeds__L1_s0__h2] VAL spec 0.0499 map 0.0845 skill +0.304 | aligned 0.0448 / 0.0847 | pattern 0.549 | best step 750 | 0.8 min
+[sum_seeds__L1_s0__h3] VAL spec 0.0497 map 0.0842 skill +0.308 | aligned 0.0449 / 0.0845 | pattern 0.553 | best step 750 | 0.8 min
+[sum_seeds__L1_s0__h4] VAL spec 0.0498 map 0.0839 skill +0.313 | aligned 0.0449 / 0.0841 | pattern 0.557 | best step 750 | 0.8 min
+[sum_seeds__L1_s0__h5] VAL spec 0.0497 map 0.0840 skill +0.312 | aligned 0.0447 / 0.0844 | pattern 0.556 | best step 750 | 0.8 min
+[sum_seeds__L1_s0__h6] VAL spec 0.0499 map 0.0839 skill +0.313 | aligned 0.0449 / 0.0843 | pattern 0.557 | best step 750 | 0.8 min
+[sum_seeds__L1_s0__h7] VAL spec 0.0495 map 0.0840 skill +0.311 | aligned 0.0447 / 0.0840 | pattern 0.555 | best step 1000 | 0.9 min
+RUN src/v9_bridge.py --run L1_s0 --variant sum_seeds --seeds 0 1 2 3 4 5 6 7 --drift
+[sum_seeds_dr__L1_s0__h0] VAL spec 0.0491 map 0.0836 skill +0.319 | aligned 0.0451 / 0.0838 | pattern 0.561 | best step 750 | 0.8 min
+[sum_seeds_dr__L1_s0__h1] VAL spec 0.0490 map 0.0838 skill +0.315 | aligned 0.0446 / 0.0846 | pattern 0.558 | best step 750 | 0.8 min
+[sum_seeds_dr__L1_s0__h2] VAL spec 0.0490 map 0.0844 skill +0.304 | aligned 0.0447 / 0.0848 | pattern 0.549 | best step 750 | 0.8 min
+[sum_seeds_dr__L1_s0__h3] VAL spec 0.0493 map 0.0830 skill +0.327 | aligned 0.0452 / 0.0836 | pattern 0.567 | best step 1000 | 0.9 min
+[sum_seeds_dr__L1_s0__h4] VAL spec 0.0487 map 0.0833 skill +0.323 | aligned 0.0444 / 0.0839 | pattern 0.565 | best step 750 | 0.8 min
+[sum_seeds_dr__L1_s0__h5] VAL spec 0.0491 map 0.0838 skill +0.315 | aligned 0.0447 / 0.0844 | pattern 0.558 | best step 750 | 0.8 min
+[sum_seeds_dr__L1_s0__h6] VAL spec 0.0488 map 0.0831 skill +0.327 | aligned 0.0447 / 0.0837 | pattern 0.568 | best step 750 | 0.8 min
+[sum_seeds_dr__L1_s0__h7] VAL spec 0.0490 map 0.0847 skill +0.300 | aligned 0.0447 / 0.0851 | pattern 0.546 | best step 500 | 0.8 min
+post heads done

@@ -1,0 +1,123 @@
+{
+ "dz_transfer": {
+  "A": {
+   "154": {
+    "dz_m": 2.5,
+    "val_spec": 0.08733221888542175,
+    "val_map": 0.1062324121594429,
+    "spec_vs_616": 0.0025226473808288574,
+    "map_vs_616": 0.013038394972682
+   },
+   "308": {
+    "dz_m": 1.25,
+    "val_spec": 0.08729573339223862,
+    "val_map": 0.10621556639671326,
+    "spec_vs_616": 0.0014589540660381317,
+    "map_vs_616": 0.008306365460157394
+   },
+   "616": {
+    "dz_m": 0.625,
+    "val_spec": 0.08733972162008286,
+    "val_map": 0.1062019094824791
+   }
+  }
+ },
+ "seed_sensitivity": {
+  "A": {
+   "spec_change_shuffled": 0.03638581186532974,
+   "map_change_shuffled": 0.022365445271134377,
+   "spec_change_noise_only": 0.004203955177217722,
+   "map_change_noise_only": 0.021474944427609444,
+   "data_spec_case_sd": 0.08415516258466642,
+   "data_map_case_sd": 0.09830468642315351,
+   "pred_spec_case_sd": 0.02616788260638714,
+   "pred_map_case_sd": 0.015778478235006332,
+   "val_spec_shuffled": 0.08802712708711624,
+   "val_map_shuffled": 0.10623709112405777
+  },
+  "B": {
+   "spec_change_shuffled": 0.08529666066169739,
+   "map_change_shuffled": 0.03696787729859352,
+   "spec_change_noise_only": 0.005198673810809851,
+   "map_change_noise_only": 0.02140086516737938,
+   "data_spec_case_sd": 0.08415516258466642,
+   "data_map_case_sd": 0.09830468642315351,
+   "pred_spec_case_sd": 0.05837607383728027,
+   "pred_map_case_sd": 0.025355204939842224,
+   "val_spec_shuffled": 0.1058618426322937,
+   "val_map_shuffled": 0.1052122563123703
+  },
+  "C_lam0": {
+   "spec_change_shuffled": 0.015469809994101524,
+   "map_change_shuffled": 0.01963156647980213,
+   "spec_change_noise_only": 0.003966441377997398,
+   "map_change_noise_only": 0.02164236269891262,
+   "data_spec_case_sd": 0.08415516258466642,
+   "data_map_case_sd": 0.09830468642315351,
+   "pred_spec_case_sd": 0.011262585408985615,
+   "pred_map_case_sd": 0.013864693231880665,
+   "val_spec_shuffled": 0.08706854283809662,
+   "val_map_shuffled": 0.10626047849655151
+  },
+  "C_lam0.1": {
+   "spec_change_shuffled": 0.04787624627351761,
+   "map_change_shuffled": 0.02801342122256756,
+   "spec_change_noise_only": 0.0036058141849935055,
+   "map_change_noise_only": 0.021483471617102623,
+   "data_spec_case_sd": 0.08415516258466642,
+   "data_map_case_sd": 0.09830468642315351,
+   "pred_spec_case_sd": 0.03461318090558052,
+   "pred_map_case_sd": 0.020102379843592644,
+   "val_spec_shuffled": 0.09288948029279709,
+   "val_map_shuffled": 0.10601802170276642
+  },
+  "C_lam1": {
+   "spec_change_shuffled": 0.04354752600193024,
+   "map_change_shuffled": 0.025458233430981636,
+   "spec_change_noise_only": 0.00422065332531929,
+   "map_change_noise_only": 0.021386152133345604,
+   "data_spec_case_sd": 0.08415516258466642,
+   "data_map_case_sd": 0.09830468642315351,
+   "pred_spec_case_sd": 0.03138462454080582,
+   "pred_map_case_sd": 0.018529856577515602,
+   "val_spec_shuffled": 0.09118195623159409,
+   "val_map_shuffled": 0.10630277544260025
+  },
+  "B_del0.1": {
+   "spec_change_shuffled": 0.07430526614189148,
+   "map_change_shuffled": 0.028033491224050522,
+   "spec_change_noise_only": 0.006253211759030819,
+   "map_change_noise_only": 0.021498888731002808,
+   "data_spec_case_sd": 0.08415516258466642,
+   "data_map_case_sd": 0.09830468642315351,
+   "pred_spec_case_sd": 0.05034904181957245,
+   "pred_map_case_sd": 0.01979711838066578,
+   "val_spec_shuffled": 0.10197755694389343,
+   "val_map_shuffled": 0.1042221263051033
+  },
+  "ABC": {
+   "spec_change_shuffled": 0.09115385264158249,
+   "map_change_shuffled": 0.04962616786360741,
+   "spec_change_noise_only": 0.003476070472970605,
+   "map_change_noise_only": 0.021489044651389122,
+   "data_spec_case_sd": 0.08415516258466642,
+   "data_map_case_sd": 0.09830468642315351,
+   "pred_spec_case_sd": 0.0630151703953743,
+   "pred_map_case_sd": 0.03472825139760971,
+   "val_spec_shuffled": 0.10823149234056473,
+   "val_map_shuffled": 0.10775619745254517
+  },
+  "B_half": {
+   "spec_change_shuffled": 0.07750268280506134,
+   "map_change_shuffled": 0.03259826451539993,
+   "spec_change_noise_only": 0.00629542488604784,
+   "map_change_noise_only": 0.021359873935580254,
+   "data_spec_case_sd": 0.08415516258466642,
+   "data_map_case_sd": 0.09830468642315351,
+   "pred_spec_case_sd": 0.05264763906598091,
+   "pred_map_case_sd": 0.02270394191145897,
+   "val_spec_shuffled": 0.10555270314216614,
+   "val_map_shuffled": 0.10482385009527206
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "args": {
+  "name": "F2_s0",
+  "arm": "F2",
+  "seed": 0,
+  "steps": 3000,
+  "eval_every": 100,
+  "smoke": false,
+  "loss_arm": "W",
+  "init": "E_s0",
+  "cond": {
+   "phi_off": 0.0,
+   "phi_sign": 1.0,
+   "tau": 0.0,
+   "dur": 1.0,
+   "chirp": 0.0,
+   "dlam_pump": 0.0,
+   "dlam_seed": 0.0
+  }
+ },
+ "loss": {
+  "map_w": 4.0
+ },
+ "kl_w": 0.01
+}

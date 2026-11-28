@@ -1,0 +1,5 @@
+
+===== 2026-11-13 00:08:07 try 1: python src/v6_bridge.py --physics b2 --variant sum_seeds
+[sum_seeds__b2_s0] VAL(non-band) spec 0.0564 map 0.0868 skill +0.264 valid 1.00 | physics alone 0.0660 / 0.1040 | best step 750, stopped 6750 | 1.0 min | a mean 0.483
+[sum_seeds__b2_s1] VAL(non-band) spec 0.0547 map 0.0868 skill +0.266 valid 1.00 | physics alone 0.0613 / 0.1027 | best step 750, stopped 6750 | 0.9 min | a mean 0.476
+[sum_seeds__b2_s2] VAL(non-band) spec 0.0563 map 0.0874 skill +0.256 valid 1.00 | physics alone 0.0617 / 0.1026 | best step 250, stopped 6250 | 0.9 min | a mean 0.542

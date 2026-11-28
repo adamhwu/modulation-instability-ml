@@ -1,0 +1,9 @@
+
+===== 2026-11-21 12:32:08 try 1: python src/v12_r2.py --base L1 --models knn+mlp --groups G1,G2,G3,G4,G4w,G5 --schemes random --stack-random
+[L1] spectrum basis cover (10 comp) 0.932 | map basis cover (20 comp, own residuals) 0.363
+12:32:31 r2_L1_knn+mlp_G1_random: spectrum R2 +0.1169 [+0.113, +0.122] | map R2 +0.0532 [+0.051, +0.054] (subspace +0.147) | 10 s
+12:32:40 r2_L1_knn+mlp_G2_random: spectrum R2 +0.1259 [+0.122, +0.130] | map R2 +0.0539 [+0.052, +0.056] (subspace +0.148) | 9 s
+12:32:47 r2_L1_knn+mlp_G3_random: spectrum R2 +0.1207 [+0.115, +0.127] | map R2 +0.0533 [+0.051, +0.055] (subspace +0.147) | 7 s
+12:32:55 r2_L1_knn+mlp_G4_random: spectrum R2 +0.1773 [+0.170, +0.183] | map R2 +0.0636 [+0.062, +0.065] (subspace +0.175) | 8 s
+12:33:04 r2_L1_knn+mlp_G4w_random: spectrum R2 +0.1890 [+0.181, +0.197] | map R2 +0.0651 [+0.064, +0.067] (subspace +0.179) | 9 s
+12:33:13 r2_L1_knn+mlp_G5_random: spectrum R2 +0.3785 [+0.355, +0.394] | map R2 +0.0795 [+0.079, +0.081] (subspace +0.219) | 9 s

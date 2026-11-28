@@ -1,0 +1,7 @@
+{
+ "deadline": "2026-11-10T05:10:00",
+ "max_heavy": 2,
+ "max_light": 1,
+ "slowdown": 1.0,
+ "disabled": []
+}

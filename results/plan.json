@@ -1,0 +1,19 @@
+{
+ "deadline": "2026-11-09T05:22:00",
+ "layers": 154,
+ "B": 8,
+ "B_C": 4,
+ "budget_A": 105,
+ "budget_B": 80,
+ "budget_C": 40,
+ "c_lambdas": [
+  0.0,
+  0.1,
+  1.0
+ ],
+ "budget_Bdel": 20,
+ "abc": true,
+ "budget_ABC": 18,
+ "b_half": true,
+ "budget_B_half": 25
+}

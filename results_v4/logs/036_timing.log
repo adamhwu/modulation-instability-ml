@@ -1,0 +1,9 @@
+
+===== 2026-11-10 19:39:47 try 1: python src/train_v4.py --name timing_B4 --steps 12 --eval-every 1000 --smoke --shots 512 --B 4
+19:39:49 [timing_B4] {'name': 'timing_B4', 'cond': 'control', 'layers': 154, 'spacing': 'uniform', 'del_scales': '1', 'steps': 12, 'B': 4, 'shots': 512, 'seed': 0, 'eval_every': 1000, 'init': None, 'seed_corr': False, 'jit_cap': False, 'max_minutes': 600, 'smoke': True} | init v2 ABC_s0_best | new params [] | gP0_ref 49.99 | layers 154
+C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train_v4.py:345: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  state["hist"].append(dict(step=0, val_spec=ev["spec_rmse"], val_map=ev["map_rmse"], gP0=float(m.gP0())))
+19:39:50 [timing_B4] step 0 | VAL spec 0.0681 map 0.2019
+19:39:58 [timing_B4] step 12 t=0.1m (0.69s/step) | train spec 0.0467 map 0.0953 del 8.05e-03 | VAL spec 0.0740 map 0.2047 | gP0 50.15 noise ASE 42.5 white 36.2 dB(photons/bin) seed -23.6dB pjit 0.0449 |g| 5.12e+00
+19:39:59 [timing_B4] FINAL best step 12/12: VAL spec 0.0732 map 0.2031 skill -3.223 valid 1.00 | grad median 4.67 >1e3 0.0% | chaos 2.88 | 0.62 s/step

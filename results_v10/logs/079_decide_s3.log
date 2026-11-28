@@ -1,0 +1,59 @@
+
+===== 2026-11-16 20:09:12 try 1: python src/v10_decide.py s3
+{
+ "attempts": {
+  "A1": {
+   "val": {
+    "map_skill": 0.2516547598695541,
+    "spec_rmse": 0.04919866956350931,
+    "map_rmse": 0.08758708135768074
+   },
+   "control": "S2_ctl",
+   "control_val": {
+    "map_skill": 0.25006647429096696,
+    "spec_rmse": 0.04892866617312232,
+    "map_rmse": 0.08767997936488076
+   },
+   "passed": false
+  },
+  "A2": {
+   "val": {
+    "map_skill": 0.19159804585193507,
+    "spec_rmse": 0.05140520957235305,
+    "map_rmse": 0.09103381256593626
+   },
+   "control": "S1a",
+   "control_val": {
+    "map_skill": 0.1956186086286772,
+    "spec_rmse": 0.05237397871216767,
+    "map_rmse": 0.09080715343124526
+   },
+   "passed": false
+  },
+  "A3": {
+   "val": {
+    "map_skill": 0.16806693510645287,
+    "spec_rmse": 0.05284691745436666,
+    "map_rmse": 0.09234922329076141
+   },
+   "control": "A3_uni",
+   "control_val": {
+    "map_skill": 0.18431893874123106,
+    "spec_rmse": 0.051774086223600996,
+    "map_rmse": 0.09144274272814018
+   },
+   "passed": false
+  }
+ },
+ "candidates": {
+  "S1a": {
+   "map_skill": 0.1956186086286772,
+   "spec_rmse": 0.05237397871216767,
+   "map_rmse": 0.09080715343124526
+  }
+ },
+ "chosen": "S1a",
+ "config": "--mode cfr --coarse 4 --fine 6 --gates free --gate-init-high 0.5 --gate-split 134.75 --gate-high-side late",
+ "d_passed": [],
+ "time": "20:09:15"
+}

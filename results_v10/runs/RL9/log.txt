@@ -1,0 +1,23 @@
+17:14:10 [RL9] spec {"mode": "single", "width_mult": 1.0, "zb": "59 layers"} | init J_s0 route 1 | params 3,691,201 | GFLOPs/case@1024 14.8 | missing at load []
+17:14:12 [RL9] step 0 | VAL spec 0.0835 map 0.1095
+17:14:43 [RL9] step 100 t=0.5m (0.29s/step) | train spec 0.0668 map 0.1001 | VAL spec 0.0639 map 0.1027 | gP0 49.89 noise -34.1dB seed -30.5dB jit 1.06 |g| 3.00e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:15:13 [RL9] step 200 t=1.0m (0.29s/step) | train spec 0.0601 map 0.0968 | VAL spec 0.0688 map 0.1022 | gP0 49.96 noise -34.0dB seed -30.5dB jit 1.06 |g| 1.06e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:15:43 [RL9] step 300 t=1.5m (0.29s/step) | train spec 0.0612 map 0.0964 | VAL spec 0.0622 map 0.1015 | gP0 50.19 noise -33.8dB seed -30.7dB jit 1.05 |g| 1.50e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:16:13 [RL9] step 400 t=2.0m (0.29s/step) | train spec 0.0596 map 0.0964 | VAL spec 0.0631 map 0.1016 | gP0 50.26 noise -33.7dB seed -30.7dB jit 1.06 |g| 2.24e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:16:42 [RL9] step 500 t=2.5m (0.29s/step) | train spec 0.0591 map 0.0975 | VAL spec 0.0607 map 0.1006 | gP0 49.84 noise -33.8dB seed -30.7dB jit 1.03 |g| 1.92e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:17:12 [RL9] step 600 t=3.0m (0.29s/step) | train spec 0.0562 map 0.0950 | VAL spec 0.0610 map 0.0998 | gP0 49.76 noise -34.0dB seed -30.5dB jit 0.97 |g| 2.38e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:17:42 [RL9] step 700 t=3.5m (0.29s/step) | train spec 0.0583 map 0.0955 | VAL spec 0.0609 map 0.1005 | gP0 50.06 noise -34.0dB seed -30.5dB jit 1.01 |g| 3.01e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:18:12 [RL9] step 800 t=4.0m (0.29s/step) | train spec 0.0565 map 0.0947 | VAL spec 0.0678 map 0.1001 | gP0 50.01 noise -34.3dB seed -30.4dB jit 1.00 |g| 1.81e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:18:42 [RL9] step 900 t=4.5m (0.29s/step) | train spec 0.0576 map 0.0943 | VAL spec 0.0617 map 0.0992 | gP0 50.06 noise -34.1dB seed -30.6dB jit 0.98 |g| 2.13e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:19:11 [RL9] step 1000 t=5.0m (0.29s/step) | train spec 0.0553 map 0.0943 | VAL spec 0.0601 map 0.0990 | gP0 50.22 noise -34.3dB seed -30.6dB jit 0.96 |g| 1.98e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:19:40 [RL9] step 1100 t=5.5m (0.28s/step) | train spec 0.0550 map 0.0940 | VAL spec 0.0622 map 0.0993 | gP0 49.95 noise -34.4dB seed -30.6dB jit 0.86 |g| 3.57e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:20:10 [RL9] step 1200 t=6.0m (0.29s/step) | train spec 0.0567 map 0.0930 | VAL spec 0.0652 map 0.0990 | gP0 49.98 noise -34.6dB seed -30.6dB jit 0.89 |g| 1.50e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:20:39 [RL9] step 1300 t=6.4m (0.28s/step) | train spec 0.0580 map 0.0905 | VAL spec 0.0624 map 0.0983 | gP0 49.94 noise -34.7dB seed -30.8dB jit 0.87 |g| 2.92e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:21:09 [RL9] step 1400 t=6.9m (0.28s/step) | train spec 0.0564 map 0.0930 | VAL spec 0.0619 map 0.0983 | gP0 50.17 noise -34.9dB seed -30.7dB jit 0.86 |g| 2.05e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:21:37 [RL9] step 1500 t=7.4m (0.27s/step) | train spec 0.0551 map 0.0923 | VAL spec 0.0599 map 0.0978 | gP0 49.92 noise -34.8dB seed -30.8dB jit 0.89 |g| 5.24e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:22:04 [RL9] step 1600 t=7.9m (0.26s/step) | train spec 0.0544 map 0.0905 | VAL spec 0.0594 map 0.0976 | gP0 50.14 noise -35.0dB seed -30.8dB jit 0.85 |g| 4.26e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:22:33 [RL9] step 1700 t=8.3m (0.28s/step) | train spec 0.0546 map 0.0925 | VAL spec 0.0577 map 0.0972 | gP0 50.04 noise -35.1dB seed -30.8dB jit 0.85 |g| 3.86e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:23:03 [RL9] step 1800 t=8.8m (0.29s/step) | train spec 0.0519 map 0.0914 | VAL spec 0.0570 map 0.0969 | gP0 50.10 noise -35.1dB seed -30.9dB jit 0.82 |g| 1.13e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:23:32 [RL9] step 1900 t=9.3m (0.28s/step) | train spec 0.0492 map 0.0901 | VAL spec 0.0562 map 0.0966 | gP0 50.04 noise -35.3dB seed -30.8dB jit 0.88 |g| 4.49e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:24:00 [RL9] step 2000 t=9.8m (0.26s/step) | train spec 0.0505 map 0.0914 | VAL spec 0.0548 map 0.0963 | gP0 50.04 noise -35.3dB seed -30.8dB jit 0.88 |g| 2.78e+01 skip 0 | budget 0.000 fine-l2 0.00e+00
+17:24:02 [RL9] FINAL best step 2000/2000: VAL spec 0.0547 map 0.0951 skill +0.1180 pattern 0.374 | params 3,691,201 GFLOPs/case 14.8 | 0.29 s/step | DEL 0.10336326062679291 | peak 9.80152832 GB

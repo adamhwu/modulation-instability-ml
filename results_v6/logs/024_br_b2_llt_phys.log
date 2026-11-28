@@ -1,0 +1,5 @@
+
+===== 2026-11-13 00:17:38 try 1: python src/v6_bridge.py --physics b2 --variant llt_phys
+[llt_phys__b2_s0] VAL(non-band) spec 0.0618 map 0.0923 skill +0.169 valid 1.00 | physics alone 0.0660 / 0.1040 | best step 250, stopped 6250 | 0.8 min
+[llt_phys__b2_s1] VAL(non-band) spec 0.0577 map 0.0931 skill +0.154 valid 1.00 | physics alone 0.0613 / 0.1027 | best step 500, stopped 6500 | 0.8 min
+[llt_phys__b2_s2] VAL(non-band) spec 0.0553 map 0.0898 skill +0.214 valid 1.00 | physics alone 0.0617 / 0.1026 | best step 250, stopped 6250 | 0.9 min

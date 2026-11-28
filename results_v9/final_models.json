@@ -1,0 +1,119 @@
+{
+ "physics": [
+  "P_s0",
+  "W_s0",
+  "J_s0",
+  "S1_s0",
+  "S2_s0",
+  "S3_s0",
+  "S5_s0",
+  "S1c_s0",
+  "L1_s0",
+  "V9F_s1",
+  "V9F_s2",
+  "T6K_s0",
+  "JS_s0",
+  "JE_s0",
+  "W_s1"
+ ],
+ "bridges": {
+  "llt_seeds__P_s0": [
+   "llt_seeds__P_s0__h0",
+   "llt_seeds__P_s0__h1",
+   "llt_seeds__P_s0__h2"
+  ],
+  "llt_seeds_dr__P_s0": [
+   "llt_seeds_dr__P_s0__h0",
+   "llt_seeds_dr__P_s0__h1",
+   "llt_seeds_dr__P_s0__h2"
+  ],
+  "sum_seeds__L1_s0": [
+   "sum_seeds__L1_s0__h0",
+   "sum_seeds__L1_s0__h1",
+   "sum_seeds__L1_s0__h2",
+   "sum_seeds__L1_s0__h3",
+   "sum_seeds__L1_s0__h4",
+   "sum_seeds__L1_s0__h5",
+   "sum_seeds__L1_s0__h6",
+   "sum_seeds__L1_s0__h7"
+  ],
+  "sum_seeds__P_s0": [
+   "sum_seeds__P_s0__h0",
+   "sum_seeds__P_s0__h1",
+   "sum_seeds__P_s0__h2"
+  ],
+  "sum_seeds__W_s0": [
+   "sum_seeds__W_s0__h0",
+   "sum_seeds__W_s0__h1",
+   "sum_seeds__W_s0__h2",
+   "sum_seeds__W_s0__h3",
+   "sum_seeds__W_s0__h4",
+   "sum_seeds__W_s0__h5",
+   "sum_seeds__W_s0__h6",
+   "sum_seeds__W_s0__h7"
+  ],
+  "sum_seeds_dr__L1_s0": [
+   "sum_seeds_dr__L1_s0__h0",
+   "sum_seeds_dr__L1_s0__h1",
+   "sum_seeds_dr__L1_s0__h2",
+   "sum_seeds_dr__L1_s0__h3",
+   "sum_seeds_dr__L1_s0__h4",
+   "sum_seeds_dr__L1_s0__h5",
+   "sum_seeds_dr__L1_s0__h6",
+   "sum_seeds_dr__L1_s0__h7"
+  ],
+  "sum_seeds_dr__P_s0": [
+   "sum_seeds_dr__P_s0__h0",
+   "sum_seeds_dr__P_s0__h1",
+   "sum_seeds_dr__P_s0__h2"
+  ],
+  "sum_seeds_dr__W_s0": [
+   "sum_seeds_dr__W_s0__h0",
+   "sum_seeds_dr__W_s0__h1",
+   "sum_seeds_dr__W_s0__h2",
+   "sum_seeds_dr__W_s0__h3",
+   "sum_seeds_dr__W_s0__h4",
+   "sum_seeds_dr__W_s0__h5",
+   "sum_seeds_dr__W_s0__h6",
+   "sum_seeds_dr__W_s0__h7"
+  ]
+ },
+ "ensembles": {
+  "mix_W_L1_s0": [
+   "sum_seeds__W_s0__h0",
+   "sum_seeds__W_s0__h1",
+   "sum_seeds__W_s0__h2",
+   "sum_seeds__W_s0__h3",
+   "sum_seeds__W_s0__h4",
+   "sum_seeds__W_s0__h5",
+   "sum_seeds__W_s0__h6",
+   "sum_seeds__W_s0__h7",
+   "sum_seeds__L1_s0__h0",
+   "sum_seeds__L1_s0__h1",
+   "sum_seeds__L1_s0__h2",
+   "sum_seeds__L1_s0__h3",
+   "sum_seeds__L1_s0__h4",
+   "sum_seeds__L1_s0__h5",
+   "sum_seeds__L1_s0__h6",
+   "sum_seeds__L1_s0__h7"
+  ],
+  "mix_dr_W_L1_s0": [
+   "sum_seeds_dr__W_s0__h0",
+   "sum_seeds_dr__W_s0__h1",
+   "sum_seeds_dr__W_s0__h2",
+   "sum_seeds_dr__W_s0__h3",
+   "sum_seeds_dr__W_s0__h4",
+   "sum_seeds_dr__W_s0__h5",
+   "sum_seeds_dr__W_s0__h6",
+   "sum_seeds_dr__W_s0__h7",
+   "sum_seeds_dr__L1_s0__h0",
+   "sum_seeds_dr__L1_s0__h1",
+   "sum_seeds_dr__L1_s0__h2",
+   "sum_seeds_dr__L1_s0__h3",
+   "sum_seeds_dr__L1_s0__h4",
+   "sum_seeds_dr__L1_s0__h5",
+   "sum_seeds_dr__L1_s0__h6",
+   "sum_seeds_dr__L1_s0__h7"
+  ]
+ }
+}

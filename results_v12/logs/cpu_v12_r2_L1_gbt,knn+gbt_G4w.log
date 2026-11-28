@@ -1,0 +1,2 @@
+[L1] spectrum basis cover (10 comp) 0.932 | map basis cover (20 comp, own residuals) 0.363
+12:51:53 r2_L1_gbt_G4w_blocked: spectrum R2 +0.1560 [+0.072, +0.220] | map R2 +0.0312 [+0.019, +0.046] (subspace +0.086) | 534 s

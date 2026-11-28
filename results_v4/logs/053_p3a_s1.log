@@ -1,0 +1,32 @@
+
+===== 2026-11-10 21:29:12 try 1: python src/train_v4.py --name P3a_s1 --steps 2400 --seed 1
+21:29:15 [P3a_s1] {'name': 'P3a_s1', 'cond': 'control', 'layers': 154, 'spacing': 'uniform', 'del_scales': '1', 'steps': 2400, 'B': 4, 'shots': 512, 'seed': 1, 'eval_every': 100, 'init': None, 'seed_corr': False, 'jit_cap': False, 'max_minutes': 600, 'smoke': False, 'train_n': 0, 'freeze_branch': False} | init v2 ABC_s0_best | new params [] | gP0_ref 49.99 | layers 154
+C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train_v4.py:350: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  state["hist"].append(dict(step=0, val_spec=ev["spec_rmse"], val_map=ev["map_rmse"], gP0=float(m.gP0())))
+21:29:18 [P3a_s1] step 0 | VAL spec 0.0694 map 0.1030
+21:30:23 [P3a_s1] step 100 t=1.0m (0.63s/step) | train spec 0.0482 map 0.0959 del 7.83e-03 | VAL spec 0.0712 map 0.1038 | gP0 49.86 noise ASE 42.1 white 36.0 dB(photons/bin) seed -23.5dB pjit 0.0457 |g| 2.64e+00
+21:31:28 [P3a_s1] step 200 t=2.1m (0.62s/step) | train spec 0.0452 map 0.0936 del 7.79e-03 | VAL spec 0.0707 map 0.1037 | gP0 49.98 noise ASE 42.2 white 36.2 dB(photons/bin) seed -23.6dB pjit 0.0466 |g| 8.78e+00
+21:32:33 [P3a_s1] step 300 t=3.2m (0.63s/step) | train spec 0.0438 map 0.0962 del 7.29e-03 | VAL spec 0.0684 map 0.1029 | gP0 50.08 noise ASE 41.8 white 35.7 dB(photons/bin) seed -23.6dB pjit 0.0469 |g| 4.31e+00
+21:33:38 [P3a_s1] step 400 t=4.3m (0.63s/step) | train spec 0.0428 map 0.0916 del 7.79e-03 | VAL spec 0.0717 map 0.1033 | gP0 50.11 noise ASE 41.5 white 35.6 dB(photons/bin) seed -23.7dB pjit 0.0468 |g| 1.13e+01
+21:34:43 [P3a_s1] step 500 t=5.4m (0.63s/step) | train spec 0.0414 map 0.0942 del 8.22e-03 | VAL spec 0.0685 map 0.1034 | gP0 50.00 noise ASE 41.3 white 35.5 dB(photons/bin) seed -23.7dB pjit 0.0468 |g| 1.83e+00
+21:35:48 [P3a_s1] step 600 t=6.5m (0.63s/step) | train spec 0.0395 map 0.0913 del 8.21e-03 | VAL spec 0.0703 map 0.1035 | gP0 49.92 noise ASE 41.1 white 35.3 dB(photons/bin) seed -23.6dB pjit 0.0465 |g| 1.44e+01
+21:36:53 [P3a_s1] step 700 t=7.6m (0.63s/step) | train spec 0.0391 map 0.0896 del 8.35e-03 | VAL spec 0.0705 map 0.1038 | gP0 49.89 noise ASE 41.4 white 35.8 dB(photons/bin) seed -23.6dB pjit 0.0462 |g| 1.87e+00
+21:37:57 [P3a_s1] step 800 t=8.6m (0.62s/step) | train spec 0.0386 map 0.0893 del 8.66e-03 | VAL spec 0.0713 map 0.1039 | gP0 50.04 noise ASE 40.8 white 35.3 dB(photons/bin) seed -23.7dB pjit 0.0459 |g| 6.50e+00
+21:39:02 [P3a_s1] step 900 t=9.7m (0.63s/step) | train spec 0.0372 map 0.0880 del 8.93e-03 | VAL spec 0.0716 map 0.1040 | gP0 49.99 noise ASE 40.7 white 35.2 dB(photons/bin) seed -23.6dB pjit 0.0454 |g| 5.68e+00
+21:40:08 [P3a_s1] step 1000 t=10.8m (0.63s/step) | train spec 0.0365 map 0.0871 del 8.91e-03 | VAL spec 0.0713 map 0.1042 | gP0 50.17 noise ASE 40.1 white 34.8 dB(photons/bin) seed -23.6dB pjit 0.0448 |g| 4.65e+00
+21:41:12 [P3a_s1] step 1100 t=11.9m (0.62s/step) | train spec 0.0350 map 0.0841 del 9.33e-03 | VAL spec 0.0733 map 0.1044 | gP0 49.99 noise ASE 40.0 white 34.8 dB(photons/bin) seed -23.7dB pjit 0.0444 |g| 5.69e+00
+21:42:17 [P3a_s1] step 1200 t=13.0m (0.63s/step) | train spec 0.0353 map 0.0832 del 9.32e-03 | VAL spec 0.0702 map 0.1034 | gP0 50.05 noise ASE 39.8 white 34.7 dB(photons/bin) seed -23.8dB pjit 0.0442 |g| 6.79e+00
+21:43:22 [P3a_s1] step 1300 t=14.0m (0.63s/step) | train spec 0.0362 map 0.0841 del 9.76e-03 | VAL spec 0.0711 map 0.1037 | gP0 50.17 noise ASE 40.1 white 34.9 dB(photons/bin) seed -23.8dB pjit 0.0440 |g| 5.77e+00
+21:44:27 [P3a_s1] step 1400 t=15.1m (0.62s/step) | train spec 0.0336 map 0.0830 del 9.68e-03 | VAL spec 0.0719 map 0.1047 | gP0 50.02 noise ASE 39.5 white 34.4 dB(photons/bin) seed -23.9dB pjit 0.0439 |g| 6.02e+00
+21:45:32 [P3a_s1] step 1500 t=16.2m (0.62s/step) | train spec 0.0344 map 0.0805 del 1.01e-02 | VAL spec 0.0727 map 0.1051 | gP0 49.88 noise ASE 39.0 white 34.1 dB(photons/bin) seed -23.8dB pjit 0.0434 |g| 8.01e+00
+21:46:37 [P3a_s1] step 1600 t=17.3m (0.63s/step) | train spec 0.0330 map 0.0786 del 1.03e-02 | VAL spec 0.0727 map 0.1048 | gP0 49.96 noise ASE 39.2 white 34.2 dB(photons/bin) seed -23.9dB pjit 0.0433 |g| 5.14e+00
+21:47:42 [P3a_s1] step 1700 t=18.4m (0.63s/step) | train spec 0.0322 map 0.0769 del 1.04e-02 | VAL spec 0.0740 map 0.1046 | gP0 49.80 noise ASE 38.8 white 33.8 dB(photons/bin) seed -23.9dB pjit 0.0437 |g| 2.39e+00
+21:48:46 [P3a_s1] step 1800 t=19.4m (0.63s/step) | train spec 0.0327 map 0.0765 del 1.01e-02 | VAL spec 0.0726 map 0.1040 | gP0 50.08 noise ASE 38.7 white 33.9 dB(photons/bin) seed -24.0dB pjit 0.0436 |g| 8.21e+00
+21:49:51 [P3a_s1] step 1900 t=20.5m (0.63s/step) | train spec 0.0308 map 0.0745 del 9.93e-03 | VAL spec 0.0740 map 0.1048 | gP0 49.83 noise ASE 38.1 white 33.5 dB(photons/bin) seed -24.0dB pjit 0.0425 |g| 7.87e+00
+21:50:56 [P3a_s1] step 2000 t=21.6m (0.62s/step) | train spec 0.0296 map 0.0718 del 9.97e-03 | VAL spec 0.0698 map 0.1044 | gP0 49.97 noise ASE 38.0 white 33.4 dB(photons/bin) seed -24.0dB pjit 0.0419 |g| 8.59e+00
+21:52:01 [P3a_s1] step 2100 t=22.7m (0.63s/step) | train spec 0.0258 map 0.0699 del 9.94e-03 | VAL spec 0.0700 map 0.1039 | gP0 50.01 noise ASE 37.9 white 33.3 dB(photons/bin) seed -24.0dB pjit 0.0415 |g| 6.35e+00
+21:53:06 [P3a_s1] step 2200 t=23.8m (0.63s/step) | train spec 0.0209 map 0.0654 del 9.69e-03 | VAL spec 0.0696 map 0.1044 | gP0 49.99 noise ASE 37.5 white 33.0 dB(photons/bin) seed -24.0dB pjit 0.0407 |g| 1.31e+01
+21:54:11 [P3a_s1] step 2300 t=24.9m (0.63s/step) | train spec 0.0185 map 0.0642 del 1.00e-02 | VAL spec 0.0700 map 0.1047 | gP0 50.00 noise ASE 37.2 white 32.8 dB(photons/bin) seed -24.0dB pjit 0.0403 |g| 2.84e+00
+21:55:16 [P3a_s1] step 2400 t=25.9m (0.62s/step) | train spec 0.0165 map 0.0629 del 1.00e-02 | VAL spec 0.0702 map 0.1050 | gP0 50.01 noise ASE 36.9 white 32.6 dB(photons/bin) seed -24.0dB pjit 0.0401 |g| 2.85e+00
+21:55:26 [P3a_s1] FINAL best step 300/2400: VAL spec 0.0681 map 0.1019 skill -0.063 valid 1.00 | grad median 4.76 >1e3 0.0% | chaos 3.27 | 0.61 s/step

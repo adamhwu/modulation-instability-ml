@@ -1,0 +1,22 @@
+
+===== 2026-11-21 12:12:59 try 1: python src/v12_r2.py --base S3 --models knn,mlp,knn+mlp
+[S3] spectrum basis cover (10 comp) 0.930 | map basis cover (20 comp, own residuals) 0.358
+12:13:17 r2_S3_knn_G1_blocked: spectrum R2 +0.1434 [+0.091, +0.169] | map R2 +0.0650 [+0.049, +0.078] (subspace +0.182) | 4 s
+12:13:38 r2_S3_mlp_G1_blocked: spectrum R2 +0.0777 [+0.061, +0.090] | map R2 +0.0399 [+0.029, +0.053] (subspace +0.111) | 22 s
+12:13:47 r2_S3_knn+mlp_G1_blocked: spectrum R2 +0.1385 [+0.094, +0.160] | map R2 +0.0646 [+0.048, +0.078] (subspace +0.180) | 9 s
+12:13:51 r2_S3_knn_G2_blocked: spectrum R2 -0.0105 [-0.048, +0.030] | map R2 -0.0028 [-0.010, -0.000] (subspace -0.008) | 4 s
+12:14:08 r2_S3_mlp_G2_blocked: spectrum R2 -0.1345 [-0.504, +0.091] | map R2 +0.0021 [-0.076, +0.043] (subspace +0.006) | 17 s
+12:14:18 r2_S3_knn+mlp_G2_blocked: spectrum R2 +0.0961 [+0.046, +0.181] | map R2 +0.0614 [+0.043, +0.078] (subspace +0.172) | 10 s
+12:14:22 r2_S3_mlp_G3_blocked: spectrum R2 -0.0024 [-0.013, +0.006] | map R2 +0.0022 [+0.000, +0.005] (subspace +0.006) | 4 s
+12:14:30 r2_S3_knn+mlp_G3_blocked: spectrum R2 +0.1324 [+0.096, +0.172] | map R2 +0.0639 [+0.048, +0.077] (subspace +0.178) | 8 s
+12:14:35 r2_S3_mlp_G4_blocked: spectrum R2 +0.0686 [+0.033, +0.115] | map R2 +0.0104 [+0.004, +0.015] (subspace +0.029) | 4 s
+12:14:42 r2_S3_knn+mlp_G4_blocked: spectrum R2 +0.2079 [+0.181, +0.234] | map R2 +0.0731 [+0.057, +0.086] (subspace +0.204) | 8 s
+12:14:47 r2_S3_mlp_G5_blocked: spectrum R2 +0.3191 [+0.240, +0.359] | map R2 +0.0287 [+0.014, +0.040] (subspace +0.080) | 5 s
+12:14:57 r2_S3_knn+mlp_G5_blocked: spectrum R2 +0.3798 [+0.310, +0.426] | map R2 +0.0859 [+0.063, +0.104] (subspace +0.240) | 9 s
+12:15:01 r2_S3_knn_G1_random: spectrum R2 +0.1758 [+0.172, +0.182] | map R2 +0.0736 [+0.072, +0.075] (subspace +0.205) | 4 s
+12:15:24 r2_S3_mlp_G1_random: spectrum R2 +0.1179 [+0.109, +0.127] | map R2 +0.0505 [+0.049, +0.052] (subspace +0.141) | 23 s
+12:15:30 r2_S3_knn_G2_random: spectrum R2 +0.0728 [+0.070, +0.076] | map R2 +0.0080 [+0.007, +0.009] (subspace +0.022) | 5 s
+12:15:47 r2_S3_mlp_G2_random: spectrum R2 +0.1051 [+0.092, +0.116] | map R2 +0.0404 [+0.038, +0.043] (subspace +0.113) | 18 s
+12:15:53 r2_S3_mlp_G3_random: spectrum R2 +0.0161 [+0.013, +0.018] | map R2 +0.0043 [+0.004, +0.005] (subspace +0.012) | 6 s
+12:15:59 r2_S3_mlp_G4_random: spectrum R2 +0.0733 [+0.066, +0.080] | map R2 +0.0117 [+0.011, +0.013] (subspace +0.033) | 6 s
+12:16:05 r2_S3_mlp_G5_random: spectrum R2 +0.3340 [+0.322, +0.341] | map R2 +0.0315 [+0.028, +0.034] (subspace +0.088) | 6 s

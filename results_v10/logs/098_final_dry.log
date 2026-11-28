@@ -1,0 +1,27 @@
+
+===== 2026-11-16 21:25:19 try 1: python src/v10_final.py --dry
+K12                                test 0.0562 / 0.1119 skill -0.222 | band 0.0532 / 0.1195 skill -0.224
+K39                                test 0.0551 / 0.1121 skill -0.225 | band 0.0515 / 0.1174 skill -0.181
+RF                                 test 0.0557 / 0.1119 skill -0.221 | band 0.0528 / 0.1192 skill -0.217
+S1a                                test 0.0526 / 0.1085 skill -0.148 | band 0.0494 / 0.1115 skill -0.066
+S1b                                test 0.0530 / 0.1088 skill -0.154 | band 0.0464 / 0.1134 skill -0.101
+S1d                                test 0.0550 / 0.1091 skill -0.162 | band 0.0476 / 0.1115 skill -0.065
+S2_D1                              test 0.0489 / 0.1068 skill -0.113 | band 0.0443 / 0.1064 skill +0.029
+S2_D2                              test 0.0517 / 0.1088 skill -0.154 | band 0.0454 / 0.1105 skill -0.047
+S2_D2__diag                        test 0.0462 / 0.1059 skill -0.094 | band 0.0432 / 0.1065 skill +0.029
+S2_ctl                             test 0.0493 / 0.1070 skill -0.117 | band 0.0446 / 0.1078 skill +0.004
+A1                                 test 0.0497 / 0.1063 skill -0.103 | band 0.0440 / 0.1075 skill +0.010
+A2                                 test 0.0510 / 0.1086 skill -0.150 | band 0.0471 / 0.1127 skill -0.089
+A3_reg                             test 0.0537 / 0.1093 skill -0.164 | band 0.0489 / 0.1111 skill -0.057
+A3_uni                             test 0.0518 / 0.1083 skill -0.144 | band 0.0483 / 0.1122 skill -0.078
+S3_s0                              test 0.0502 / 0.1068 skill -0.112 | band 0.0425 / 0.1079 skill +0.002
+S3_s1                              test 0.0504 / 0.1058 skill -0.091 | band 0.0437 / 0.1068 skill +0.023
+B                                  test 0.0514 / 0.1088 skill -0.155 | band 0.0465 / 0.1128 skill -0.090
+D_ens                              test 0.0522 / 0.1019 skill -0.013 | band 0.0459 / 0.1062 skill +0.034
+FAILED V10_S1c FileNotFoundError(2, 'No such file or directory')
+L1_s0                              test 0.0495 / 0.0877 skill +0.249 | band 0.0349 / 0.0745 skill +0.524
+v9_bridge_16heads                  test 0.0491 / 0.0808 skill +0.363 | band 0.0360 / 0.0716 skill +0.560
+v5_llt_s0                          test 0.0551 / 0.0863 skill +0.273 | band 0.0446 / 0.0808 skill +0.441
+v5_llt_s1                          test 0.0558 / 0.0857 skill +0.284 | band 0.0450 / 0.0794 skill +0.459
+v5_llt_s2                          test 0.0576 / 0.0862 skill +0.275 | band 0.0387 / 0.0735 skill +0.537
+FINAL scoring done: 23 entries in 0.6 min; failed: ['V10_S1c']

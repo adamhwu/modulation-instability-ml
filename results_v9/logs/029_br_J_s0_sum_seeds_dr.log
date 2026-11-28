@@ -1,0 +1,5 @@
+
+===== 2026-11-16 00:22:29 try 1: python src/v9_bridge.py --run J_s0 --variant sum_seeds --seeds 0 1 2 --drift
+[sum_seeds_dr__J_s0__h0] VAL spec 0.0538 map 0.0847 skill +0.301 | aligned 0.0501 / 0.0856 | pattern 0.547 | best step 750 | 0.8 min
+[sum_seeds_dr__J_s0__h1] VAL spec 0.0547 map 0.0847 skill +0.300 | aligned 0.0510 / 0.0859 | pattern 0.547 | best step 750 | 0.8 min
+[sum_seeds_dr__J_s0__h2] VAL spec 0.0542 map 0.0865 skill +0.271 | aligned 0.0507 / 0.0874 | pattern 0.547 | best step 5500 | 1.4 min

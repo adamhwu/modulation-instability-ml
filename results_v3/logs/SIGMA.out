@@ -1,0 +1,43 @@
+10:34:53 [SIGMA] mode=sigma minutes=60.0 B=8 k*=11 bins=297 shots=None del_lambda=0.1 gP0_ref=49.99 seed=0 init=ABC_s0_best
+C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train_v3.py:127: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  state["hist"].append(dict(step=0, t_min=0.0, val_spec=ev["spec_rmse"], val_map=ev["map_rmse"], gP0=float(m.gP0())))
+10:34:59 [SIGMA] step 0 | VAL spec 0.0728 map 0.1081 | gP0 50.57
+10:36:42 [SIGMA] step 50 t=1.6m | train spec 0.0481 map 0.0980 del 8.91e-02 | VAL spec 0.0710 map 0.1060 | gP0 50.23 noise -39.7dB seed -23.7dB pjit 0.045 |g| 7.38e+00 skipped 0
+10:38:21 [SIGMA] step 100 t=3.3m | train spec 0.0452 map 0.0968 del 8.76e-02 | VAL spec 0.0722 map 0.1058 | gP0 49.98 noise -39.5dB seed -23.7dB pjit 0.045 |g| 6.06e+00 skipped 0
+10:40:01 [SIGMA] step 150 t=4.9m | train spec 0.0408 map 0.0928 del 8.73e-02 | VAL spec 0.0717 map 0.1055 | gP0 49.84 noise -39.6dB seed -23.7dB pjit 0.045 |g| 3.09e+00 skipped 0
+10:41:39 [SIGMA] step 200 t=6.6m | train spec 0.0397 map 0.0925 del 8.84e-02 | VAL spec 0.0718 map 0.1060 | gP0 50.11 noise -39.5dB seed -23.6dB pjit 0.044 |g| 3.62e+00 skipped 0
+10:43:18 [SIGMA] step 250 t=8.2m | train spec 0.0373 map 0.0909 del 9.25e-02 | VAL spec 0.0726 map 0.1066 | gP0 50.09 noise -39.5dB seed -23.6dB pjit 0.045 |g| 1.13e+01 skipped 0
+10:44:56 [SIGMA] step 300 t=9.9m | train spec 0.0358 map 0.0889 del 9.22e-02 | VAL spec 0.0719 map 0.1060 | gP0 49.96 noise -39.7dB seed -23.7dB pjit 0.044 |g| 3.96e+00 skipped 0
+10:46:36 [SIGMA] step 350 t=11.5m | train spec 0.0356 map 0.0886 del 9.28e-02 | VAL spec 0.0729 map 0.1060 | gP0 49.94 noise -39.6dB seed -23.7dB pjit 0.044 |g| 5.77e+00 skipped 0
+10:48:13 [SIGMA] step 400 t=13.2m | train spec 0.0338 map 0.0864 del 9.24e-02 | VAL spec 0.0727 map 0.1057 | gP0 49.89 noise -39.6dB seed -23.7dB pjit 0.044 |g| 3.58e+00 skipped 0
+10:49:54 [SIGMA] step 450 t=14.8m | train spec 0.0355 map 0.0870 del 9.51e-02 | VAL spec 0.0730 map 0.1059 | gP0 50.12 noise -39.7dB seed -23.7dB pjit 0.044 |g| 1.05e+01 skipped 0
+10:51:31 [SIGMA] step 500 t=16.5m | train spec 0.0346 map 0.0863 del 9.67e-02 | VAL spec 0.0718 map 0.1053 | gP0 50.09 noise -39.8dB seed -23.8dB pjit 0.044 |g| 6.32e+00 skipped 0
+10:53:11 [SIGMA] step 550 t=18.1m | train spec 0.0326 map 0.0845 del 9.75e-02 | VAL spec 0.0727 map 0.1058 | gP0 50.08 noise -39.7dB seed -23.8dB pjit 0.044 |g| 3.72e+00 skipped 0
+10:54:49 [SIGMA] step 600 t=19.8m | train spec 0.0303 map 0.0802 del 1.01e-01 | VAL spec 0.0724 map 0.1057 | gP0 50.10 noise -39.7dB seed -23.8dB pjit 0.044 |g| 4.22e+00 skipped 0
+10:56:30 [SIGMA] step 650 t=21.4m | train spec 0.0303 map 0.0785 del 1.02e-01 | VAL spec 0.0713 map 0.1054 | gP0 50.04 noise -39.6dB seed -23.8dB pjit 0.044 |g| 4.28e+00 skipped 0
+10:58:09 [SIGMA] step 700 t=23.1m | train spec 0.0301 map 0.0789 del 1.03e-01 | VAL spec 0.0713 map 0.1061 | gP0 50.07 noise -39.6dB seed -23.8dB pjit 0.043 |g| 2.39e+00 skipped 0
+10:59:50 [SIGMA] step 750 t=24.8m | train spec 0.0312 map 0.0792 del 1.03e-01 | VAL spec 0.0720 map 0.1062 | gP0 50.11 noise -39.8dB seed -23.8dB pjit 0.044 |g| 3.24e+00 skipped 0
+11:01:28 [SIGMA] step 800 t=26.4m | train spec 0.0296 map 0.0785 del 1.05e-01 | VAL spec 0.0719 map 0.1060 | gP0 49.99 noise -39.9dB seed -23.8dB pjit 0.044 |g| 4.73e+00 skipped 0
+11:03:07 [SIGMA] step 850 t=28.1m | train spec 0.0308 map 0.0800 del 1.06e-01 | VAL spec 0.0725 map 0.1056 | gP0 49.84 noise -40.0dB seed -23.8dB pjit 0.043 |g| 4.24e+00 skipped 0
+11:04:44 [SIGMA] step 900 t=29.7m | train spec 0.0307 map 0.0793 del 1.07e-01 | VAL spec 0.0729 map 0.1057 | gP0 49.94 noise -40.2dB seed -23.9dB pjit 0.043 |g| 5.64e+00 skipped 0
+11:06:25 [SIGMA] step 950 t=31.4m | train spec 0.0288 map 0.0756 del 1.07e-01 | VAL spec 0.0715 map 0.1056 | gP0 49.90 noise -39.9dB seed -23.9dB pjit 0.043 |g| 5.85e+00 skipped 0
+11:08:02 [SIGMA] step 1000 t=33.0m | train spec 0.0286 map 0.0724 del 1.07e-01 | VAL spec 0.0732 map 0.1059 | gP0 50.01 noise -39.9dB seed -23.9dB pjit 0.043 |g| 6.17e+00 skipped 0
+11:09:41 [SIGMA] step 1050 t=34.6m | train spec 0.0270 map 0.0706 del 1.11e-01 | VAL spec 0.0722 map 0.1056 | gP0 49.95 noise -39.8dB seed -23.9dB pjit 0.043 |g| 5.75e+00 skipped 0
+11:11:19 [SIGMA] step 1100 t=36.2m | train spec 0.0275 map 0.0700 del 1.10e-01 | VAL spec 0.0706 map 0.1051 | gP0 50.05 noise -39.7dB seed -23.9dB pjit 0.043 |g| 4.91e+00 skipped 0
+11:12:58 [SIGMA] step 1150 t=37.9m | train spec 0.0271 map 0.0707 del 1.09e-01 | VAL spec 0.0722 map 0.1059 | gP0 50.11 noise -39.8dB seed -23.9dB pjit 0.043 |g| 4.95e+00 skipped 0
+11:14:36 [SIGMA] step 1200 t=39.5m | train spec 0.0254 map 0.0673 del 1.10e-01 | VAL spec 0.0721 map 0.1055 | gP0 49.96 noise -39.7dB seed -23.9dB pjit 0.043 |g| 5.90e+00 skipped 0
+11:16:16 [SIGMA] step 1250 t=41.2m | train spec 0.0250 map 0.0657 del 1.12e-01 | VAL spec 0.0723 map 0.1052 | gP0 50.07 noise -39.7dB seed -24.0dB pjit 0.043 |g| 5.93e+00 skipped 0
+11:17:54 [SIGMA] step 1300 t=42.8m | train spec 0.0270 map 0.0646 del 1.11e-01 | VAL spec 0.0727 map 0.1053 | gP0 50.05 noise -39.8dB seed -24.0dB pjit 0.043 |g| 2.77e+00 skipped 0
+11:19:32 [SIGMA] step 1350 t=44.5m | train spec 0.0247 map 0.0651 del 1.13e-01 | VAL spec 0.0712 map 0.1051 | gP0 50.04 noise -39.8dB seed -24.0dB pjit 0.043 |g| 3.52e+00 skipped 0
+11:21:07 [SIGMA] step 1400 t=46.1m | train spec 0.0252 map 0.0645 del 1.12e-01 | VAL spec 0.0734 map 0.1053 | gP0 49.96 noise -39.8dB seed -24.0dB pjit 0.043 |g| 6.02e+00 skipped 0
+11:22:46 [SIGMA] step 1450 t=47.7m | train spec 0.0238 map 0.0615 del 1.13e-01 | VAL spec 0.0726 map 0.1050 | gP0 49.92 noise -39.8dB seed -24.1dB pjit 0.043 |g| 1.19e+01 skipped 0
+11:24:23 [SIGMA] step 1500 t=49.3m | train spec 0.0217 map 0.0580 del 1.12e-01 | VAL spec 0.0726 map 0.1050 | gP0 50.07 noise -39.8dB seed -24.1dB pjit 0.043 |g| 3.71e+00 skipped 0
+11:26:02 [SIGMA] step 1550 t=51.0m | train spec 0.0207 map 0.0577 del 1.13e-01 | VAL spec 0.0715 map 0.1054 | gP0 50.01 noise -39.8dB seed -24.1dB pjit 0.043 |g| 4.78e+00 skipped 0
+11:27:39 [SIGMA] step 1600 t=52.6m | train spec 0.0190 map 0.0557 del 1.13e-01 | VAL spec 0.0722 map 0.1054 | gP0 50.03 noise -39.8dB seed -24.1dB pjit 0.043 |g| 4.48e+00 skipped 0
+11:29:19 [SIGMA] step 1650 t=54.3m | train spec 0.0172 map 0.0548 del 1.12e-01 | VAL spec 0.0715 map 0.1056 | gP0 50.01 noise -39.9dB seed -24.1dB pjit 0.043 |g| 5.37e+00 skipped 0
+11:30:57 [SIGMA] step 1700 t=55.9m | train spec 0.0159 map 0.0551 del 1.13e-01 | VAL spec 0.0717 map 0.1055 | gP0 50.01 noise -39.9dB seed -24.1dB pjit 0.043 |g| 3.93e+00 skipped 0
+11:32:37 [SIGMA] step 1750 t=57.6m | train spec 0.0157 map 0.0556 del 1.12e-01 | VAL spec 0.0713 map 0.1054 | gP0 49.98 noise -40.0dB seed -24.1dB pjit 0.043 |g| 2.52e+00 skipped 0
+11:34:15 [SIGMA] step 1800 t=59.2m | train spec 0.0152 map 0.0548 del 1.11e-01 | VAL spec 0.0716 map 0.1055 | gP0 50.01 noise -40.0dB seed -24.1dB pjit 0.043 |g| 1.49e+00 skipped 0
+11:35:05 [SIGMA] step 1824 t=60.0m | train spec 0.0152 map 0.0558 del 1.14e-01 | VAL spec 0.0715 map 0.1056 | gP0 50.02 noise -40.0dB seed -24.1dB pjit 0.043 |g| 6.35e+00 skipped 0
+11:35:40 [SIGMA] FINAL best step 1100/1824: VAL spec 0.0706 map 0.1051 | grad median 4.95 >1e3 0.0% | chaos 2.81

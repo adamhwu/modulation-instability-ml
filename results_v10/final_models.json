@@ -1,0 +1,53 @@
+{
+ "v10": [
+  "K12",
+  "K39",
+  "RF",
+  "S1a",
+  "S1b",
+  "S1d",
+  "S2_D1",
+  "S2_D2",
+  "S2_ctl",
+  "A1",
+  "A2",
+  "A3_reg",
+  "A3_uni",
+  "S3_s0",
+  "S3_s1",
+  "B",
+  "D_ens"
+ ],
+ "v7": [
+  "V10_S1c",
+  "L1_s0"
+ ],
+ "bridges": {
+  "v9_bridge_16heads": [
+   "sum_seeds__W_s0__h0",
+   "sum_seeds__W_s0__h1",
+   "sum_seeds__W_s0__h2",
+   "sum_seeds__W_s0__h3",
+   "sum_seeds__W_s0__h4",
+   "sum_seeds__W_s0__h5",
+   "sum_seeds__W_s0__h6",
+   "sum_seeds__W_s0__h7",
+   "sum_seeds__L1_s0__h0",
+   "sum_seeds__L1_s0__h1",
+   "sum_seeds__L1_s0__h2",
+   "sum_seeds__L1_s0__h3",
+   "sum_seeds__L1_s0__h4",
+   "sum_seeds__L1_s0__h5",
+   "sum_seeds__L1_s0__h6",
+   "sum_seeds__L1_s0__h7"
+  ]
+ },
+ "S1c": "V10_S1c",
+ "B": "B",
+ "v7_extra": {
+  "V10_S1c": {
+   "params": 6646049,
+   "sec_per_step": 0.36
+  }
+ }
+}

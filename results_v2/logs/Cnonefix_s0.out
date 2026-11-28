@@ -1,0 +1,17 @@
+04:30:13 [Cnonefix_s0] init from C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\results\checkpoints\A_best.pt (step 7327); new params: 5 tensors ['edge_lam', 'log_edge_w', 'c_wr', 'c_wi', 'c_rho']
+04:30:13 [Cnonefix_s0] variant=C budget=240.0min steps=2500 B=4 shots=256 layers=154 dz=2.50m del_lambda=0.0 seed=0 train=train (300 cases) det_shift=+0.800 (trainable=False) edge=True stages=[{'frac': 1.0, 'groups': ['calib', 'corr', 'free'], 'w_map': 1.0, 'desc': 'free layers'}] 
+04:30:13 [Cnonefix_s0] -> stage 0: {'frac': 1.0, 'groups': ['calib', 'corr', 'free'], 'w_map': 1.0, 'desc': 'free layers'}
+C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\train.py:303: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  gP0=float(model.gP0()), noise_db=float(model.noise_db),
+04:31:59 [Cnonefix_s0] step 250 t=1.7m stage 0 | train spec 0.0845 map 0.1056 | VAL spec 0.0856 map 0.1080 | DELmon 5.91e-02 | gP0 46.70 noise -36.8dB seed -19.9dB det 0.374 dnoise 2.15e-02 pjit 4.82e-02 shift +0.800 |g| 7.65e+01
+04:33:45 [Cnonefix_s0] step 500 t=3.5m stage 0 | train spec 0.0844 map 0.1066 | VAL spec 0.0850 map 0.1078 | DELmon 1.03e-01 | gP0 46.70 noise -35.9dB seed -19.7dB det 0.372 dnoise 2.31e-02 pjit 4.80e-02 shift +0.800 |g| 1.91e+02
+04:35:30 [Cnonefix_s0] step 750 t=5.2m stage 0 | train spec 0.0840 map 0.1052 | VAL spec 0.0869 map 0.1081 | DELmon 9.01e-02 | gP0 46.70 noise -37.5dB seed -18.9dB det 0.378 dnoise 2.40e-02 pjit 4.76e-02 shift +0.800 |g| 3.99e+02
+04:37:15 [Cnonefix_s0] step 1000 t=7.0m stage 0 | train spec 0.0845 map 0.1059 | VAL spec 0.0852 map 0.1078 | DELmon 8.37e-02 | gP0 46.70 noise -38.1dB seed -18.6dB det 0.367 dnoise 2.09e-02 pjit 4.74e-02 shift +0.800 |g| 6.60e+02
+04:39:01 [Cnonefix_s0] step 1250 t=8.7m stage 0 | train spec 0.0852 map 0.1059 | VAL spec 0.0852 map 0.1079 | DELmon 7.75e-02 | gP0 46.70 noise -37.7dB seed -19.0dB det 0.375 dnoise 1.63e-02 pjit 4.69e-02 shift +0.800 |g| 3.46e+02
+04:40:46 [Cnonefix_s0] step 1500 t=10.5m stage 0 | train spec 0.0843 map 0.1064 | VAL spec 0.0872 map 0.1076 | DELmon 7.90e-01 | gP0 46.70 noise -37.9dB seed -19.1dB det 0.376 dnoise 1.78e-02 pjit 4.71e-02 shift +0.800 |g| 4.94e+01
+04:42:31 [Cnonefix_s0] step 1750 t=12.2m stage 0 | train spec 0.0835 map 0.1057 | VAL spec 0.0854 map 0.1079 | DELmon 4.93e-01 | gP0 46.70 noise -39.3dB seed -18.9dB det 0.377 dnoise 1.82e-02 pjit 4.64e-02 shift +0.800 |g| 1.26e+03
+04:44:17 [Cnonefix_s0] step 2000 t=14.0m stage 0 | train spec 0.0855 map 0.1066 | VAL spec 0.0862 map 0.1079 | DELmon 3.48e-01 | gP0 46.70 noise -38.4dB seed -19.0dB det 0.369 dnoise 1.93e-02 pjit 4.66e-02 shift +0.800 |g| 2.87e+03
+04:46:02 [Cnonefix_s0] step 2250 t=15.7m stage 0 | train spec 0.0838 map 0.1061 | VAL spec 0.0856 map 0.1082 | DELmon 1.34e-01 | gP0 46.70 noise -38.6dB seed -18.7dB det 0.370 dnoise 2.06e-02 pjit 4.65e-02 shift +0.800 |g| 2.51e+04
+04:47:47 [Cnonefix_s0] step 2500 t=17.5m stage 0 | train spec 0.0834 map 0.1062 | VAL spec 0.0856 map 0.1079 | DELmon 2.32e-01 | gP0 46.70 noise -38.6dB seed -18.6dB det 0.369 dnoise 2.05e-02 pjit 4.65e-02 shift +0.800 |g| 4.85e+05
+04:47:57 [Cnonefix_s0] FINAL (best step 500, 1024 shots): VAL spec 0.0846 map 0.1065 | test locked
