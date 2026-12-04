@@ -1,0 +1,55 @@
+GPU: NVIDIA A30, PyTorch: 2.7.1+cu118, CUDA: 11.8
+Prepared train=6, validation=3, test IDs=3 at /data/class/mae93/adamhw/mi-four-seed/gpu-smoke/prepared.npz
+Prepared train=4, validation=3, test IDs=3 at /data/class/mae93/adamhw/mi-four-seed/gpu-smoke/smaller_budget/prepared.npz
+physics step 0/2 val {'spec_rmse': 0.3834972832579106, 'map_rmse': 0.3202205036313315}
+Resuming physics at step 1/2
+physics step 2/2 val {'spec_rmse': 0.3973084757226549, 'map_rmse': 0.31890928005185193}
+baseline step 0/2 val {'spec_rmse': 0.48338761426110727, 'map_rmse': 0.197693703981048}
+baseline step 2/2 val {'spec_rmse': 0.48139473799525817, 'map_rmse': 0.19769363215317795}
+Caching train physics predictions with 4 shots per route
+Caching val physics predictions with 4 shots per route
+bridge step 0/2 val {'spec_rmse': 0.3834972832579106, 'map_rmse': 0.20568255340114008}
+bridge step 2/2 val {'spec_rmse': 0.3414949817078221, 'map_rmse': 0.20712049105424893}
+{
+  "dataset": "1fed3e0f744935c992b776603fb47f74e9f787214eeb580337e7fd577305a7fc",
+  "train_cases": 6,
+  "validation_cases": 3,
+  "test_cases": 3,
+  "split_seed": 1234,
+  "spectrum_scale": 0.6909875273704529,
+  "physics_shots_per_route": 4,
+  "rmse": "sqrt(mean(squared error)) over all held-out cases and output elements",
+  "map_units": "(Pearson r + 1) / 2",
+  "device": "cuda",
+  "inference_timing": "batched held-out inference; bridge includes its physics pass",
+  "models": {
+    "physics": {
+      "best_step": 0,
+      "parameters": 6645857,
+      "spec_rmse": 0.31030219143277404,
+      "map_rmse": 0.31549484114775167,
+      "spec_rmse_raw_units": 0.21441494399576547,
+      "measured_inference_seconds": 0.13767664600163698,
+      "measured_ms_per_case": 45.892215333878994
+    },
+    "baseline": {
+      "best_step": 2,
+      "parameters": 8296598,
+      "spec_rmse": 0.4108783134762243,
+      "map_rmse": 0.19492440699584793,
+      "spec_rmse_raw_units": 0.28391178987907806,
+      "measured_inference_seconds": 0.002032388001680374,
+      "measured_ms_per_case": 0.6774626672267914
+    },
+    "bridge": {
+      "best_step": 2,
+      "parameters": 23518793,
+      "spec_rmse": 0.2696197940757678,
+      "map_rmse": 0.20334070855749967,
+      "spec_rmse_raw_units": 0.18630391483854547,
+      "measured_inference_seconds": 0.14017128758132458,
+      "measured_ms_per_case": 46.72376252710819
+    }
+  }
+}
+Synthetic smoke passed on cuda

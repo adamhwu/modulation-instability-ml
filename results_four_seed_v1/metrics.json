@@ -1,0 +1,42 @@
+{
+  "dataset": "9a2b1b5b6cbff51feaabad079c6f34809195495fb8743aa4d1ec2319ea2c6744",
+  "train_cases": 2989,
+  "validation_cases": 500,
+  "test_cases": 3000,
+  "split_seed": 1234,
+  "spectrum_scale": 0.054741378873586655,
+  "physics_shots_per_route": 1024,
+  "rmse": "sqrt(mean(squared error)) over all held-out cases and output elements",
+  "map_units": "(Pearson r + 1) / 2",
+  "device": "cuda",
+  "inference_timing": "batched held-out inference; bridge includes its physics pass",
+  "models": {
+    "physics": {
+      "best_step": 4000,
+      "parameters": 6645857,
+      "spec_rmse": 0.055091176289390115,
+      "map_rmse": 0.10769646876888606,
+      "spec_rmse_raw_units": 0.003015766953849058,
+      "measured_inference_seconds": 354.7008015261963,
+      "measured_ms_per_case": 118.2336005087321
+    },
+    "baseline": {
+      "best_step": 7500,
+      "parameters": 8296598,
+      "spec_rmse": 0.05356147534496874,
+      "map_rmse": 0.10094424869137023,
+      "spec_rmse_raw_units": 0.0029320290148872044,
+      "measured_inference_seconds": 0.15486043971031904,
+      "measured_ms_per_case": 0.05162014657010635
+    },
+    "bridge": {
+      "best_step": 300,
+      "parameters": 23518793,
+      "spec_rmse": 0.0514810521514802,
+      "map_rmse": 0.09516397141285483,
+      "spec_rmse_raw_units": 0.0028181437806350513,
+      "measured_inference_seconds": 354.8546798489988,
+      "measured_ms_per_case": 118.28489328299959
+    }
+  }
+}

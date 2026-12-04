@@ -1,0 +1,2 @@
+GPU: Tesla V100-FHHL-16GB, PyTorch: 2.7.1+cu118, CUDA: 11.8
+physics step 0/4000 val {'spec_rmse': 0.13686520578412129, 'map_rmse': 0.1564015092449763}

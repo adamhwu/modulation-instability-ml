@@ -1,0 +1,34 @@
+GPU: Tesla V100-FHHL-16GB, PyTorch: 2.7.1+cu118, CUDA: 11.8
+Caching train physics predictions with 1024 shots per route
+Caching val physics predictions with 1024 shots per route
+bridge step 0/3000 val {'spec_rmse': 0.05558552095009839, 'map_rmse': 0.09909910993431569}
+bridge step 100/3000 val {'spec_rmse': 0.0524844006232526, 'map_rmse': 0.09520904034337721}
+bridge step 200/3000 val {'spec_rmse': 0.052355466297820355, 'map_rmse': 0.09445984978437892}
+bridge step 300/3000 val {'spec_rmse': 0.051816476390169695, 'map_rmse': 0.09375356492689142}
+bridge step 400/3000 val {'spec_rmse': 0.05265748595928122, 'map_rmse': 0.09428784162804177}
+bridge step 500/3000 val {'spec_rmse': 0.05295686557668729, 'map_rmse': 0.09653128754257663}
+bridge step 600/3000 val {'spec_rmse': 0.053178456836819, 'map_rmse': 0.09707184468594286}
+bridge step 700/3000 val {'spec_rmse': 0.054241609330447846, 'map_rmse': 0.09992274164722506}
+bridge step 800/3000 val {'spec_rmse': 0.054090111978854424, 'map_rmse': 0.10025102483121386}
+bridge step 900/3000 val {'spec_rmse': 0.05435741985706052, 'map_rmse': 0.1013780112112465}
+bridge step 1000/3000 val {'spec_rmse': 0.05448070609882789, 'map_rmse': 0.10124679158030207}
+bridge step 1100/3000 val {'spec_rmse': 0.05431346602410126, 'map_rmse': 0.10142951891094838}
+bridge step 1200/3000 val {'spec_rmse': 0.05394070901169677, 'map_rmse': 0.1017400284014714}
+bridge step 1300/3000 val {'spec_rmse': 0.05423974691428233, 'map_rmse': 0.10242850211846528}
+bridge step 1400/3000 val {'spec_rmse': 0.05400666857807461, 'map_rmse': 0.10223005207484122}
+bridge step 1500/3000 val {'spec_rmse': 0.05387901966802563, 'map_rmse': 0.10184514464679612}
+bridge step 1600/3000 val {'spec_rmse': 0.05402782505537336, 'map_rmse': 0.10224225336341693}
+bridge step 1700/3000 val {'spec_rmse': 0.05388403040600218, 'map_rmse': 0.10229649508158288}
+bridge step 1800/3000 val {'spec_rmse': 0.054043515151341384, 'map_rmse': 0.10231760207207491}
+bridge step 1900/3000 val {'spec_rmse': 0.05384251882929907, 'map_rmse': 0.10229060667786763}
+bridge step 2000/3000 val {'spec_rmse': 0.05399609893064164, 'map_rmse': 0.1025453176871972}
+bridge step 2100/3000 val {'spec_rmse': 0.053970399508567926, 'map_rmse': 0.10255068913835745}
+bridge step 2200/3000 val {'spec_rmse': 0.05396588241354738, 'map_rmse': 0.10261265735300812}
+bridge step 2300/3000 val {'spec_rmse': 0.05392863613674192, 'map_rmse': 0.10263731276061816}
+bridge step 2400/3000 val {'spec_rmse': 0.05396622691956248, 'map_rmse': 0.10272213735086888}
+bridge step 2500/3000 val {'spec_rmse': 0.05395734043952516, 'map_rmse': 0.10280200530163919}
+bridge step 2600/3000 val {'spec_rmse': 0.053953883832731586, 'map_rmse': 0.10282345562837539}
+bridge step 2700/3000 val {'spec_rmse': 0.05398029090549545, 'map_rmse': 0.10284540686823986}
+bridge step 2800/3000 val {'spec_rmse': 0.05397189077273279, 'map_rmse': 0.10285587878647638}
+bridge step 2900/3000 val {'spec_rmse': 0.05397819223854792, 'map_rmse': 0.10289189922243006}
+bridge step 3000/3000 val {'spec_rmse': 0.054015240086066334, 'map_rmse': 0.10294956748182006}
