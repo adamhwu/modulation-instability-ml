@@ -1,0 +1,137 @@
+15:47:05 runner start, deadline 2026-12-06 01:25:00
+15:47:05 START 001_phys_R6kx_val.cmd (try 1): python src/v15_phys.py real R6kx val
+15:59:37 DONE  001_phys_R6kx_val.cmd in 12.5 min
+15:59:37 START 002_smoke.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T3 --arch mlp --tag smk --heads 9 --steps 300" "src/v15_tasks.py --exp 2 --task T3 --arch tok --tag smkt --heads 9 --steps 300 --loss c1 --lr 3e-4 --warm 100" "src/v15_tasks.py --exp 2 --task T4 --arch row --tag smkr --heads 9 --steps 300 --loss c1 --lr 3e-4" "src/v15_tasks.py --exp 2 --task T4 --arch cnn --tag smkc --heads 9 --steps 300 --loss c1 --lr 3e-4" "src/v15_tasks.py --exp 4 --task T56 --arch cnn --tag smkc --heads 9 --steps 300 --loss c1 --lr 3e-4" "src/v15_tasks.py --exp 4 --task T56 --arch row --tag smkr --heads 9 --steps 300 --loss c1 --lr 3e-4" "src/v15_tasks.py --exp 2 --task T56 --arch mlp --tag smk --heads 9 --steps 300" "src/v15_bridge.py --exp 2 --tag SMK --runs L1_s0 --heads 9 --steps 300" "src/v15_bridge.py --exp 4 --tag SMK --runs none --heads 9 --steps 300" "src/v15_bridge.py --exp 2 --tag SMKcv --runs L1_s0 --heads 9 --steps 300 --fold 0"
+16:03:31 DONE  002_smoke.cmd in 3.9 min
+16:03:31 START 002b_smoke_phys4.cmd (try 1): python src/v15_phys4.py train --name SMK4 --steps 4 --eval-every 2 --smoke
+16:03:40 DONE  002b_smoke_phys4.cmd in 0.1 min
+16:03:40 START 002c_smoke_cnn.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T4 --arch cnn --tag smkc2 --heads 9 --steps 300 --loss c1 --lr 3e-4" "src/v15_tasks.py --exp 2 --task T56 --arch cnn --tag smkc2 --heads 9 --steps 300 --loss c1 --lr 3e-4"
+16:03:58 DONE  002c_smoke_cnn.cmd in 0.3 min
+16:03:58 START 003_sanity.cmd (try 1): python src/v15_sanity.py
+16:04:05 DONE  003_sanity.cmd in 0.1 min
+16:04:05 START 004_BR2_R6k.cmd (try 1): python src/v15_bridge.py --exp 2 --budget R6k --tag BR --runs W_s0 L1_s0 --heads 0 1 2 3 4 5 6 7
+16:06:18 FAIL  004_BR2_R6k.cmd rc=4294967295 after 2.2 min (try 1)
+16:06:18 START 003b_smoke_amp.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T4 --arch row --tag smkr2 --heads 9 --steps 300 --loss c1 --lr 3e-4" "src/v15_tasks.py --exp 2 --task T3 --arch tok --tag smkt2 --heads 9 --steps 300 --loss c1 --lr 3e-4" "src/v15_tasks.py --exp 2 --task T56 --arch row --tag smkr2 --heads 9 --steps 300 --loss c1 --lr 3e-4" "src/v15_tasks.py --exp 2 --task T56 --arch cnn --tag smkc3 --heads 9 --steps 300 --loss c1 --lr 3e-4"
+16:06:52 DONE  003b_smoke_amp.cmd in 0.6 min
+16:06:52 START 004_BR2_R6k.cmd (try 2): python src/v15_bridge.py --exp 2 --budget R6k --tag BR --runs W_s0 L1_s0 --heads 0 1 2 3 4 5 6 7
+16:18:04 DONE  004_BR2_R6k.cmd in 11.2 min
+16:18:04 START 004b_smoke_synstate.cmd (try 1): python src/v15_synstate.py --exp 2 --name smk --n 16 --pilot 16
+16:18:18 DONE  004b_smoke_synstate.cmd in 0.2 min
+16:18:18 START 005a_heads2_base.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T3 --tag base" "src/v15_tasks.py --exp 2 --task T4 --tag base" "src/v15_tasks.py --exp 2 --task T56 --tag base"
+16:33:35 DONE  005a_heads2_base.cmd in 15.3 min
+16:33:35 START 005d_T4_arch.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T4 --tag c1 --loss c1 --heads 0 1" "src/v15_tasks.py --exp 2 --task T4 --tag pc256 --loss c1 --npc 256 --heads 0 1" "src/v15_tasks.py --exp 2 --task T4 --arch row --tag row --loss c1 --lr 3e-4 --warm 500 --heads 0 1" "src/v15_tasks.py --exp 2 --task T4 --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --heads 0 1"
+16:47:22 FAIL  005d_T4_arch.cmd rc=4294967295 after 13.8 min (try 1)
+16:47:22 START 005d_T4_arch.cmd (try 2): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T4 --tag c1 --loss c1 --heads 0 1" "src/v15_tasks.py --exp 2 --task T4 --tag pc256 --loss c1 --npc 256 --heads 0 1" "src/v15_tasks.py --exp 2 --task T4 --arch row --tag row --loss c1 --lr 3e-4 --warm 500 --heads 0"
+16:47:37 DONE  005d_T4_arch.cmd in 0.2 min
+16:47:37 START 005da_smoke_vmap.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T4 --arch cnn --tag smkv1 --heads 7 8 9 --steps 500 --loss c1 --lr 3e-4 --vmap 1" "src/v15_tasks.py --exp 2 --task T3 --arch mlp --tag smkv2 --heads 7 8 9 --steps 500 --vmap 1" "src/v15_tasks.py --exp 2 --task T3 --arch tok2 --tag smkv3 --heads 7 8 9 --steps 500 --loss c1 --lr 3e-4 --vmap 1" "src/v15_tasks.py --exp 2 --task T56 --arch row2 --tag smkv4 --heads 7 8 9 --steps 500 --loss c1 --lr 3e-4 --vmap 1" "src/v15_tasks.py --exp 2 --task T4 --arch mlp --npc 256 --tag smkv5 --heads 7 8 9 --steps 500 --vmap 1"
+16:49:10 DONE  005da_smoke_vmap.cmd in 1.6 min
+16:49:10 START 005db_T4_arch2.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T4 --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --vmap 1 --heads 0 1" "src/v15_tasks.py --exp 2 --task T4 --arch row2 --tag row2 --loss c1 --lr 3e-4 --warm 500 --vmap 1 --heads 0 1" "src/v15_tasks.py --exp 2 --task T4 --tag pc1024 --npc 1024 --vmap 1 --heads 0 1"
+17:02:23 FAIL  005db_T4_arch2.cmd rc=4294967295 after 13.2 min (try 1)
+17:02:23 START 005db_T4_arch2.cmd (try 2): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T4 --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --vmap 1 --heads 0 1"
+17:02:26 DONE  005db_T4_arch2.cmd in 0.0 min
+17:02:26 START 005dc_smoke_unet.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T3 --arch unet --tag smku --heads 8 9 --steps 300 --loss c1 --lr 3e-4 --vmap 1"
+17:03:10 DONE  005dc_smoke_unet.cmd in 0.7 min
+17:03:10 START 005dd_T4_cnn_n3k.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T4 --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --steps 15000 --n-train 2989 --vmap 1 --heads 0 1"
+17:09:45 DONE  005dd_T4_cnn_n3k.cmd in 6.6 min
+17:09:45 START 005e_T3_arch.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T3 --tag c1 --loss c1 --vmap 1 --heads 0 1" "src/v15_tasks.py --exp 2 --task T3 --arch tok2 --tag tok2 --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1"
+17:17:29 DONE  005e_T3_arch.cmd in 7.7 min
+17:17:29 START 005ea_T3_unet.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T3 --arch unet --tag unet --loss c1 --lr 3e-4 --warm 500 --steps 10000 --cw 32 --vmap 1 --heads 0 1"
+17:22:08 FAIL  005ea_T3_unet.cmd rc=4294967295 after 4.7 min (try 1)
+17:22:08 START 005ea_T3_unet.cmd (try 2): python -c "print(1)"
+17:22:09 DONE  005ea_T3_unet.cmd in 0.0 min
+17:22:09 START 005eb_dry_final.cmd (try 1): python src/v15_final.py --dry --frozen results_v15/frozen_drytest.json
+17:22:16 DONE  005eb_dry_final.cmd in 0.1 min
+17:22:16 START 005f_T56_arch.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T56 --tag c1 --loss c1 --vmap 1 --heads 0 1" "src/v15_tasks.py --exp 2 --task T56 --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1" "src/v15_tasks.py --exp 2 --task T56 --arch row2 --tag row2 --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1"
+17:37:00 DONE  005f_T56_arch.cmd in 14.7 min
+17:37:00 START 005g_T4_cnn_R12k.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T4 --budget R12k --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --steps 20000 --vmap 1 --heads 0 1"
+17:45:45 DONE  005g_T4_cnn_R12k.cmd in 8.7 min
+17:45:45 START 005ga_T3_tok2_R12k.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T3 --budget R12k --arch tok2 --tag tok2 --loss c1 --lr 3e-4 --warm 500 --steps 20000 --vmap 1 --heads 0 1 2 3" "src/v15_tasks.py --exp 2 --task T3 --budget R12k --tag base --vmap 1 --heads 0 1 2 3"
+18:05:04 DONE  005ga_T3_tok2_R12k.cmd in 19.3 min
+18:05:04 START 005gb_T56_cnn_R12k.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T56 --budget R12k --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --steps 20000 --vmap 1 --heads 0 1"
+18:14:17 DONE  005gb_T56_cnn_R12k.cmd in 9.2 min
+18:14:17 START 005gc_P2_T4_R12k.cmd (try 1): python src/v15_paper.py --exp 2 --task T4 --budget R12k --seeds 0 1 2
+18:20:06 DONE  005gc_P2_T4_R12k.cmd in 5.8 min
+18:20:06 START 005gca_P2_T3_R12k.cmd (try 1): python src/v15_paper.py --exp 2 --task T3 --budget R12k --seeds 0 1 2
+18:39:27 DONE  005gca_P2_T3_R12k.cmd in 19.3 min
+18:39:27 START 005gcb_P2_T56_R12k.cmd (try 1): python src/v15_paper.py --exp 2 --task T56 --budget R12k --seeds 0 1 2
+18:59:34 DONE  005gcb_P2_T56_R12k.cmd in 20.1 min
+18:59:34 START 005gd_heads4_base.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 4 --task T3 --tag base --vmap 1 --heads 0 1" "src/v15_tasks.py --exp 4 --task T4 --tag base --vmap 1 --heads 0 1" "src/v15_tasks.py --exp 4 --task T56 --tag base --vmap 1 --heads 0 1"
+19:03:02 DONE  005gd_heads4_base.cmd in 3.5 min
+19:03:02 START 005ge_E4_T56_arch.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 4 --task T56 --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1"
+19:09:59 DONE  005ge_E4_T56_arch.cmd in 7.0 min
+19:09:59 START 005gf_E4_T34_arch.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 4 --task T4 --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1" "src/v15_tasks.py --exp 4 --task T3 --arch tok2 --tag tok2 --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1"
+19:21:14 DONE  005gf_E4_T34_arch.cmd in 11.3 min
+19:21:14 START 005gg_E4_T4_cnn_R12k.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 4 --task T4 --budget R12k --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --steps 20000 --vmap 1 --heads 0 1"
+19:29:55 DONE  005gg_E4_T4_cnn_R12k.cmd in 8.7 min
+19:29:55 START 005gh_E4_T3_R12k.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 4 --task T3 --budget R12k --arch tok2 --tag tok2 --loss c1 --lr 3e-4 --warm 500 --steps 20000 --vmap 1 --heads 0 1 2 3" "src/v15_tasks.py --exp 4 --task T3 --budget R12k --tag base --vmap 1 --heads 0 1 2 3"
+19:43:44 FAIL  005gh_E4_T3_R12k.cmd rc=4294967295 after 13.8 min (try 1)
+19:43:44 START 005gh_E4_T3_R12k.cmd (try 2): python -c "print(1)"
+19:43:44 DONE  005gh_E4_T3_R12k.cmd in 0.0 min
+19:43:44 START 006ca_E4_T4_cnn_R28k.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 4 --task T4 --budget R28k --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --steps 30000 --vmap 1 --heads 0 1"
+19:56:50 DONE  006ca_E4_T4_cnn_R28k.cmd in 13.1 min
+19:56:50 START 006cc_phys4_train.cmd (try 1): python src/v15_phys4.py train --name P4a --init L1_s0 --budget R6k --steps 4000
+20:22:24 DONE  006cc_phys4_train.cmd in 25.6 min
+20:22:24 START 006cd_phys4_cache.cmd (try 1): python src/v15_phys4.py cache --name P4a --splits R6k val
+20:33:11 DONE  006cd_phys4_cache.cmd in 10.8 min
+20:33:11 START 006ce_B4.cmd (try 1): python src/v15_multi.py "src/v15_bridge.py --exp 4 --budget R6k --tag B4 --runs P4a --heads 0 1 2 3 4 5 6 7" "src/v15_bridge.py --exp 4 --budget R6k --tag B4n --runs none --heads 0 1 2 3"
+20:54:09 DONE  006ce_B4.cmd in 21.0 min
+20:54:09 START 006cec_B4n_R12k.cmd (try 1): python src/v15_multi.py "src/v15_bridge.py --exp 4 --budget R12k --tag B4n --runs none --heads 0 1 2 3"
+21:02:07 DONE  006cec_B4n_R12k.cmd in 8.0 min
+21:02:07 START 006ced_B4n_R28k.cmd (try 1): python src/v15_multi.py "src/v15_bridge.py --exp 4 --budget R28k --tag B4n --runs none --heads 0 1 2 3"
+21:13:02 DONE  006ced_B4n_R28k.cmd in 10.9 min
+21:13:02 START 006cee_B4_more.cmd (try 1): python src/v15_multi.py "src/v15_bridge.py --exp 4 --budget R28k --tag B4c --runs none --heads 0 1 --loss c1" "src/v15_bridge.py --exp 4 --budget R28k --tag B4n --runs none --heads 0 1 2 3 4 5 6 7"
+21:20:16 FAIL  006cee_B4_more.cmd rc=4294967295 after 7.2 min (try 1)
+21:20:16 START 006cee_B4_more.cmd (try 2): python src/v15_multi.py "src/v15_bridge.py --exp 4 --budget R28k --tag B4c --runs none --heads 0 1 2 3 4 5 6 7 --loss c1"
+21:36:32 DONE  006cee_B4_more.cmd in 16.3 min
+21:36:32 START 006cf_P2_T12_R6k.cmd (try 1): python src/v15_multi.py "src/v15_paper.py --exp 2 --task T1 --budget R6k --seeds 0 1 2" "src/v15_paper.py --exp 2 --task T2 --budget R6k --seeds 0 1 2"
+21:51:49 DONE  006cf_P2_T12_R6k.cmd in 15.3 min
+21:51:49 START 006cfa_BRc_R6k.cmd (try 1): python src/v15_multi.py "src/v15_bridge.py --exp 2 --budget R6k --tag BRc --loss c1 --heads 0 1 2 3 4 5 6 7"
+22:02:31 DONE  006cfa_BRc_R6k.cmd in 10.7 min
+22:02:31 START 006cfb_ambig_test.cmd (try 1): python src/v15_ambig.py --exp 2 --part val --names E2_T56_R12k_cnn_h0 E2_T56_R12k_cnn_h1 --fwd P2_T2_R6k_s0 P2_T2_R6k_s1 P2_T2_R6k_s2 --tag _test
+22:02:43 DONE  006cfb_ambig_test.cmd in 0.2 min
+22:02:43 START 006cg_P4_T56_R6k.cmd (try 1): python src/v15_paper.py --exp 4 --task T56 --budget R6k --seeds 0 1 2
+22:09:14 DONE  006cg_P4_T56_R6k.cmd in 6.5 min
+22:09:14 START 006ch_P4_T4_R28k.cmd (try 1): python src/v15_paper.py --exp 4 --task T4 --budget R28k --seeds 0 1 2
+23:01:05 DONE  006ch_P4_T4_R28k.cmd in 51.9 min
+23:01:05 START 007a_P4_T1_R28k.cmd (try 1): python src/v15_paper.py --exp 4 --task T1 --budget R28k --seeds 0 1 2
+23:02:18 DONE  007a_P4_T1_R28k.cmd in 1.2 min
+23:02:18 START 007ab_phys4_cache_P3k4.cmd (try 1): python src/v15_phys4.py cache --name P4a --splits P3k4
+23:07:07 DONE  007ab_phys4_cache_P3k4.cmd in 4.8 min
+23:07:07 START 007ac_E4_T56_cnn_more.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 4 --task T56 --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1 2 3"
+23:14:10 DONE  007ac_E4_T56_cnn_more.cmd in 7.1 min
+23:14:10 START 007b_P4_T2_R28k.cmd (try 1): python src/v15_paper.py --exp 4 --task T2 --budget R28k --seeds 0
+23:22:40 DONE  007b_P4_T2_R28k.cmd in 8.5 min
+23:22:40 START 007c_P4_T3_R12k.cmd (try 1): python src/v15_paper.py --exp 4 --task T3 --budget R12k --seeds 0
+23:27:10 DONE  007c_P4_T3_R12k.cmd in 4.5 min
+23:27:10 START 007ca_P4_T2_R28k_more.cmd (try 1): python src/v15_paper.py --exp 4 --task T2 --budget R28k --seeds 0 1 2
+23:42:28 DONE  007ca_P4_T2_R28k_more.cmd in 15.3 min
+23:42:28 START 008_BRcv_knn.cmd (try 1): python src/v15_multi.py "src/v15_bridge.py --exp 2 --budget R6k --tag BRcv --heads 0 --fold 0" "src/v15_bridge.py --exp 2 --budget R6k --tag BRcv --heads 0 --fold 1" "src/v15_bridge.py --exp 2 --budget R6k --tag BRcv --heads 0 --fold 2" "src/v15_bridge.py --exp 2 --budget R6k --tag BRcv --heads 0 --fold 3" "src/v15_knn.py --exp 2 --budget R6k --base BR --cv BRcv --cv-heads 0"
+23:48:55 DONE  008_BRcv_knn.cmd in 6.4 min
+23:48:55 START 012_P2_T3_R6k.cmd (try 1): python src/v15_paper.py --exp 2 --task T3 --budget R6k --seeds 0
+23:53:10 DONE  012_P2_T3_R6k.cmd in 4.3 min
+23:53:10 START 013_P2_T4_R6k.cmd (try 1): python src/v15_paper.py --exp 2 --task T4 --budget R6k --seeds 0
+23:54:23 DONE  013_P2_T4_R6k.cmd in 1.2 min
+23:54:23 START 014_P2_T56_R6k.cmd (try 1): python src/v15_paper.py --exp 2 --task T56 --budget R6k --seeds 0
+23:57:43 DONE  014_P2_T56_R6k.cmd in 3.3 min
+23:57:43 START 015_P4_T1_R6k.cmd (try 1): python src/v15_paper.py --exp 4 --task T1 --budget R6k --seeds 0
+23:57:53 DONE  015_P4_T1_R6k.cmd in 0.2 min
+23:57:53 START 018_P4_T4_R6k.cmd (try 1): python src/v15_paper.py --exp 4 --task T4 --budget R6k --seeds 0
+00:02:33 DONE  018_P4_T4_R6k.cmd in 4.7 min
+00:02:33 START 019_P4_T3_R12k_more.cmd (try 1): python src/v15_paper.py --exp 4 --task T3 --budget R12k --seeds 0 1 2
+00:10:12 DONE  019_P4_T3_R12k_more.cmd in 7.7 min
+00:10:32 START 090_final_dry.cmd (try 1): python src/v15_final.py --dry
+00:11:34 DONE  090_final_dry.cmd in 1.0 min
+00:11:44 START 091_final.cmd (try 1): python src/v15_final.py
+00:13:08 DONE  091_final.cmd in 1.4 min
+00:15:08 START 092_synstate_s2a.cmd (try 1): python src/v15_synstate.py --exp 2 --name s2a --n 6000
+00:26:23 DONE  092_synstate_s2a.cmd in 11.3 min
+00:26:23 START 093_synbr_s2b.cmd (try 1): python src/v15_synbr.py --exp 2 --src s2a --out s2b --budget R6k --tag BR --run L1_s0
+00:26:31 DONE  093_synbr_s2b.cmd in 0.1 min
+00:26:31 START 094_syn_T3.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T3 --arch tok2 --tag tok2syn --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1 --syn C:/Users/areeb/ml4sci_data/v15_cache/synbank_s2b.npz --wsyn 1.0"
+00:38:40 DONE  094_syn_T3.cmd in 12.1 min
+00:38:40 START 094a_syn_T4.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T4 --arch cnn --tag cnnsyn --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1 --syn C:/Users/areeb/ml4sci_data/v15_cache/synbank_s2b.npz --wsyn 1.0"
+00:50:10 DONE  094a_syn_T4.cmd in 11.5 min
+00:50:10 START 095_syn_T56.cmd (try 1): python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T56 --arch cnn --tag cnnsyn --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1 --syn C:/Users/areeb/ml4sci_data/v15_cache/synbank_s2b.npz --wsyn 1.0"
+01:03:00 DONE  095_syn_T56.cmd in 12.8 min
+01:03:40 STOP file found
+01:03:40 runner exit

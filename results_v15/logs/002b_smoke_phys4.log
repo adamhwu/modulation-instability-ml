@@ -1,0 +1,10 @@
+
+===== 2026-12-05 16:03:31 try 1: python src/v15_phys4.py train --name SMK4 --steps 4 --eval-every 2 --smoke
+[SMK4] gain calibration: target/pred mean spectrum ratio 0.953
+C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v15_phys4.py:123: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  f"| gP0 {float(b_.gP0()):.2f} seed {float(b_.seed_db):.1f}dB noise {float(b_.noise_db):.1f}dB skip {skipped}", flush=True)
+[SMK4] step 0 t=0.0m | train {} | VAL spec 0.1157 map 0.1927 | gP0 49.98 seed -30.8dB noise -39.1dB skip 0
+[SMK4] step 2 t=0.0m | train {'train_s': 0.1147, 'train_m': 0.1816, 'train_slope': 0.0513} | VAL spec 0.1100 map 0.1912 | gP0 49.70 seed -30.9dB noise -39.0dB skip 0
+[SMK4] step 4 t=0.0m | train {'train_s': 0.0976, 'train_m': 0.1801, 'train_slope': 0.0429} | VAL spec 0.1084 map 0.1905 | gP0 49.61 seed -30.9dB noise -39.0dB skip 0
+[SMK4] done: best val spec+map 0.2989 at step 4, 0.0 min

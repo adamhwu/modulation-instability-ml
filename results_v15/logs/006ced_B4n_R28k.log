@@ -1,0 +1,10 @@
+
+===== 2026-12-05 21:02:07 try 1: python src/v15_multi.py "src/v15_bridge.py --exp 4 --budget R28k --tag B4n --runs none --heads 0 1 2 3"
+
+##### src/v15_bridge.py --exp 4 --budget R28k --tag B4n --runs none --heads 0 1 2 3
+[B4n4_R28k__none__h0] VAL1k spec 2.712 map 8.034 at step 6500 | 2.8 min
+[B4n4_R28k__none__h1] VAL1k spec 2.719 map 8.002 at step 5250 | 2.5 min
+[B4n4_R28k__none__h2] VAL1k spec 2.719 map 8.014 at step 5500 | 2.6 min
+[B4n4_R28k__none__h3] VAL1k spec 2.733 map 8.021 at step 6750 | 2.9 min
+[B4n4_R28k ens4] VAL1k {'n': 4, 'T1': 2.5818511949546026, 'T2': 7.869154272540226}
+##### rc=0 in 10.9 min

@@ -1,0 +1,39 @@
+
+===== 2026-12-05 22:02:31 try 1: python src/v15_ambig.py --exp 2 --part val --names E2_T56_R12k_cnn_h0 E2_T56_R12k_cnn_h1 --fwd P2_T2_R6k_s0 P2_T2_R6k_s1 P2_T2_R6k_s2 --tag _test
+{
+ "exp": 2,
+ "part": "val",
+ "n": 1000,
+ "names": [
+  "E2_T56_R12k_cnn_h0",
+  "E2_T56_R12k_cnn_h1"
+ ],
+ "fwd": [
+  "P2_T2_R6k_s0",
+  "P2_T2_R6k_s1",
+  "P2_T2_R6k_s2"
+ ],
+ "floor_rms": 0.07717584818601608,
+ "share_phase": {
+  "d<1": 0.0,
+  "d<2": 0.075
+ },
+ "share_lam": {
+  "d<1": 0.078,
+  "d<2": 0.527
+ },
+ "dprime_median": {
+  "phase": 4.229404449462891,
+  "lam": 1.94828200340271
+ },
+ "C1_phase": {
+  "all": 5.58440342846964,
+  "ambiguous": null,
+  "clear": 5.58440342846964
+ },
+ "C1_lam": {
+  "all": 2.458113614679543,
+  "ambiguous": 2.8554622396464984,
+  "clear": 2.4244984381639
+ }
+}

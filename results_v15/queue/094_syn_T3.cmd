@@ -1,0 +1,1 @@
+python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T3 --arch tok2 --tag tok2syn --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1 --syn C:/Users/areeb/ml4sci_data/v15_cache/synbank_s2b.npz --wsyn 1.0"

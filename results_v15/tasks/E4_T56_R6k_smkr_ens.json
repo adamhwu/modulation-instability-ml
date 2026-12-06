@@ -1,0 +1,52 @@
+{
+ "a": {
+  "exp": 4,
+  "task": "T56",
+  "budget": "R6k",
+  "n_train": null,
+  "arch": "row",
+  "tag": "smkr",
+  "heads": [
+   9
+  ],
+  "steps": 300,
+  "patience": 6000,
+  "bs": 64,
+  "lr": 0.0003,
+  "wd": 1e-05,
+  "warm": 0,
+  "loss": "c1",
+  "npc": 64,
+  "widths": [
+   256,
+   512,
+   1024,
+   2048
+  ],
+  "d": 192,
+  "layers": 4,
+  "nhead": 4,
+  "drop": 0.0,
+  "drop_in": 0.0,
+  "vec_out": 0,
+  "rowpool": 1,
+  "aux": 0.3,
+  "w_lam": 1.0,
+  "w_phi": 1.0,
+  "noise": 0.0,
+  "syn": null,
+  "wsyn": 1.0,
+  "pre": null,
+  "ema": 0.0,
+  "cw": 48
+ },
+ "n_heads": 1,
+ "val": {
+  "T5": 13.195041473203087,
+  "T6_diff": 24.120613604923953,
+  "T6_abs": 24.525141208448254,
+  "readout": "diff",
+  "T6": 24.120613604923953
+ },
+ "crit": 1.8535404453347204
+}

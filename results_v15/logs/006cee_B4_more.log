@@ -1,0 +1,22 @@
+
+===== 2026-12-05 21:13:02 try 1: python src/v15_multi.py "src/v15_bridge.py --exp 4 --budget R28k --tag B4c --runs none --heads 0 1 --loss c1" "src/v15_bridge.py --exp 4 --budget R28k --tag B4n --runs none --heads 0 1 2 3 4 5 6 7"
+
+##### src/v15_bridge.py --exp 4 --budget R28k --tag B4c --runs none --heads 0 1 --loss c1
+[B4c4_R28k__none__h0] VAL1k spec 2.599 map 7.861 at step 6500 | 2.8 min
+[B4c4_R28k__none__h1] VAL1k spec 2.606 map 7.870 at step 5250 | 2.5 min
+[B4c4_R28k ens2] VAL1k {'n': 2, 'T1': 2.529325523438029, 'T2': 7.761499393470865}
+##### rc=0 in 5.4 min
+
+##### src/v15_bridge.py --exp 4 --budget R28k --tag B4n --runs none --heads 0 1 2 3 4 5 6 7
+
+===== 2026-12-05 21:20:16 try 2: python src/v15_multi.py "src/v15_bridge.py --exp 4 --budget R28k --tag B4c --runs none --heads 0 1 2 3 4 5 6 7 --loss c1"
+
+##### src/v15_bridge.py --exp 4 --budget R28k --tag B4c --runs none --heads 0 1 2 3 4 5 6 7 --loss c1
+[B4c4_R28k__none__h2] VAL1k spec 2.627 map 7.852 at step 5500 | 2.7 min
+[B4c4_R28k__none__h3] VAL1k spec 2.644 map 7.828 at step 6750 | 2.9 min
+[B4c4_R28k__none__h4] VAL1k spec 2.615 map 7.847 at step 4750 | 2.4 min
+[B4c4_R28k__none__h5] VAL1k spec 2.630 map 7.829 at step 6000 | 2.7 min
+[B4c4_R28k__none__h6] VAL1k spec 2.616 map 7.838 at step 6500 | 2.8 min
+[B4c4_R28k__none__h7] VAL1k spec 2.657 map 7.835 at step 6000 | 2.7 min
+[B4c4_R28k ens8] VAL1k {'n': 8, 'T1': 2.474094806348164, 'T2': 7.6508369222544514}
+##### rc=0 in 16.3 min

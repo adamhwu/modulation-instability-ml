@@ -1,0 +1,10 @@
+
+===== 2026-12-05 17:22:09 try 1: python src/v15_final.py --dry --frozen results_v15/frozen_drytest.json
+BR_R6k|T1|val: C1 3.440 [3.356, 3.524]
+BR_R6k|T2|val: C1 7.156 [7.038, 7.263]
+T4cnn_R6k|T4|val: C1 0.977 [0.943, 1.011]
+T4base_R6k|T4|val: C1 1.443 [1.398, 1.491]
+T56base_R6k|T5|val: C1 6.011 [5.685, 6.356]
+T56base_R6k|T6|val: C1 8.307 [7.758, 8.806]
+T3pool_R6k|T3|val: C1 4.720 [4.609, 4.829]
+final (dry) done in 0.1 min; failed: []

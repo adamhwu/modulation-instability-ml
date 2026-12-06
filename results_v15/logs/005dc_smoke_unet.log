@@ -1,0 +1,10 @@
+
+===== 2026-12-05 17:02:26 try 1: python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T3 --arch unet --tag smku --heads 8 9 --steps 300 --loss c1 --lr 3e-4 --vmap 1"
+
+##### src/v15_tasks.py --exp 2 --task T3 --arch unet --tag smku --heads 8 9 --steps 300 --loss c1 --lr 3e-4 --vmap 1
+[T3 exp2 R6k] train 5978, val 1000, arch unet, loss c1
+  [E2_T3_R6k_smku x2] step 0 val [9.4247, 9.4247] | 0.0 min
+[E2_T3_R6k_smku_h8] VAL1k {'C1': 6.557916849851608} at step 250 | vmap x2, 0.7 min total
+[E2_T3_R6k_smku_h9] VAL1k {'C1': 6.525500863790512} at step 250 | vmap x2, 0.7 min total
+[E2_T3_R6k_smku ens2] VAL1k {'C1': 6.410585343837738}
+##### rc=0 in 0.7 min

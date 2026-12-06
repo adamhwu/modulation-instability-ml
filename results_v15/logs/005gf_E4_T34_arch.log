@@ -1,0 +1,23 @@
+
+===== 2026-12-05 19:09:59 try 1: python src/v15_multi.py "src/v15_tasks.py --exp 4 --task T4 --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1" "src/v15_tasks.py --exp 4 --task T3 --arch tok2 --tag tok2 --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1"
+
+##### src/v15_tasks.py --exp 4 --task T4 --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1
+[T4 exp4 R6k] train 5978, val 1000, arch cnn, loss c1
+  [E4_T4_R6k_cnn x2] step 0 val [4.6777, 4.6777] | 0.0 min
+  [E4_T4_R6k_cnn x2] step 5000 val [0.9979, 0.9776] | 2.2 min
+  [E4_T4_R6k_cnn x2] step 10000 val [0.956, 0.9513] | 4.3 min
+  [E4_T4_R6k_cnn x2] step 15000 val [0.9523, 0.9469] | 6.5 min
+[E4_T4_R6k_cnn_h0] VAL1k {'C1': 0.9508461338251957} at step 11750 | vmap x2, 6.5 min total
+[E4_T4_R6k_cnn_h1] VAL1k {'C1': 0.9465698238943154} at step 13500 | vmap x2, 6.5 min total
+[E4_T4_R6k_cnn ens2] VAL1k {'C1': 0.9243139812191914}
+##### rc=0 in 6.5 min
+
+##### src/v15_tasks.py --exp 4 --task T3 --arch tok2 --tag tok2 --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1
+[T3 exp4 R6k] train 5978, val 1000, arch tok2, loss c1
+  [E4_T3_R6k_tok2 x2] step 0 val [9.8719, 9.8719] | 0.0 min
+  [E4_T3_R6k_tok2 x2] step 5000 val [5.2289, 5.2296] | 1.8 min
+  [E4_T3_R6k_tok2 x2] step 10000 val [5.2154, 5.2238] | 3.5 min
+[E4_T3_R6k_tok2_h0] VAL1k {'C1': 5.169570446014404} at step 7250 | vmap x2, 4.6 min total
+[E4_T3_R6k_tok2_h1] VAL1k {'C1': 5.1753126084804535} at step 5250 | vmap x2, 4.6 min total
+[E4_T3_R6k_tok2 ens2] VAL1k {'C1': 4.863954707980156}
+##### rc=0 in 4.7 min

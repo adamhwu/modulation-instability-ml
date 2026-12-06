@@ -5,3 +5,6 @@
 # Python bytecode
 __pycache__/
 *.pyc
+
+# v15 per-model VAL prediction arrays (~845 MB; regenerable, kept locally)
+results_v15/**/*.npy

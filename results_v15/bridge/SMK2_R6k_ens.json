@@ -1,0 +1,25 @@
+{
+ "a": {
+  "exp": 2,
+  "budget": "R6k",
+  "tag": "SMK",
+  "runs": [
+   "L1_s0"
+  ],
+  "heads": [
+   9
+  ],
+  "steps": 300,
+  "patience": 6000,
+  "loss": "rmse",
+  "fold": null,
+  "nfold": 4,
+  "widths": null,
+  "bs": 64
+ },
+ "val": {
+  "n": 1,
+  "T1": 3.614369474646436,
+  "T2": 7.913243197651138
+ }
+}

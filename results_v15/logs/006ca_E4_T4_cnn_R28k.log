@@ -1,0 +1,16 @@
+
+===== 2026-12-05 19:43:44 try 1: python src/v15_multi.py "src/v15_tasks.py --exp 4 --task T4 --budget R28k --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --steps 30000 --vmap 1 --heads 0 1"
+
+##### src/v15_tasks.py --exp 4 --task T4 --budget R28k --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --steps 30000 --vmap 1 --heads 0 1
+[T4 exp4 R28k] train 28500, val 1000, arch cnn, loss c1
+  [E4_T4_R28k_cnn x2] step 0 val [4.6771, 4.6771] | 0.0 min
+  [E4_T4_R28k_cnn x2] step 5000 val [0.8043, 0.7796] | 2.2 min
+  [E4_T4_R28k_cnn x2] step 10000 val [0.7233, 0.7323] | 4.3 min
+  [E4_T4_R28k_cnn x2] step 15000 val [0.6901, 0.6935] | 6.5 min
+  [E4_T4_R28k_cnn x2] step 20000 val [0.6794, 0.685] | 8.6 min
+  [E4_T4_R28k_cnn x2] step 25000 val [0.6771, 0.6815] | 10.8 min
+  [E4_T4_R28k_cnn x2] step 30000 val [0.677, 0.6814] | 13.0 min
+[E4_T4_R28k_cnn_h0] VAL1k {'C1': 0.6766448540093419} at step 26000 | vmap x2, 13.0 min total
+[E4_T4_R28k_cnn_h1] VAL1k {'C1': 0.6807192377752322} at step 22750 | vmap x2, 13.0 min total
+[E4_T4_R28k_cnn ens2] VAL1k {'C1': 0.6416834658571079}
+##### rc=0 in 13.1 min

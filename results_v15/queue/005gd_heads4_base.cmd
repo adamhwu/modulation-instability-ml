@@ -1,0 +1,1 @@
+python src/v15_multi.py "src/v15_tasks.py --exp 4 --task T3 --tag base --vmap 1 --heads 0 1" "src/v15_tasks.py --exp 4 --task T4 --tag base --vmap 1 --heads 0 1" "src/v15_tasks.py --exp 4 --task T56 --tag base --vmap 1 --heads 0 1"

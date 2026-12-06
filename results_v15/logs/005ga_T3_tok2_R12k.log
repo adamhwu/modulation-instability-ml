@@ -1,0 +1,29 @@
+
+===== 2026-12-05 17:45:45 try 1: python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T3 --budget R12k --arch tok2 --tag tok2 --loss c1 --lr 3e-4 --warm 500 --steps 20000 --vmap 1 --heads 0 1 2 3" "src/v15_tasks.py --exp 2 --task T3 --budget R12k --tag base --vmap 1 --heads 0 1 2 3"
+
+##### src/v15_tasks.py --exp 2 --task T3 --budget R12k --arch tok2 --tag tok2 --loss c1 --lr 3e-4 --warm 500 --steps 20000 --vmap 1 --heads 0 1 2 3
+[T3 exp2 R12k] train 11956, val 1000, arch tok2, loss c1
+  [E2_T3_R12k_tok2 x4] step 0 val [9.4241, 9.4241, 9.4241, 9.4241] | 0.0 min
+  [E2_T3_R12k_tok2 x4] step 5000 val [4.4797, 4.5072, 4.4968, 4.4833] | 3.2 min
+  [E2_T3_R12k_tok2 x4] step 10000 val [4.1826, 4.1681, 4.2035, 4.1865] | 6.4 min
+  [E2_T3_R12k_tok2 x4] step 15000 val [4.1566, 4.137, 4.1554, 4.1415] | 9.6 min
+  [E2_T3_R12k_tok2 x4] step 20000 val [4.1644, 4.1396, 4.1647, 4.1543] | 12.8 min
+[E2_T3_R12k_tok2_h0] VAL1k {'C1': 4.149447754025459} at step 14000 | vmap x4, 12.8 min total
+[E2_T3_R12k_tok2_h1] VAL1k {'C1': 4.123389720916748} at step 13750 | vmap x4, 12.8 min total
+[E2_T3_R12k_tok2_h2] VAL1k {'C1': 4.147807881236076} at step 13000 | vmap x4, 12.8 min total
+[E2_T3_R12k_tok2_h3] VAL1k {'C1': 4.136181622743607} at step 14000 | vmap x4, 12.8 min total
+[E2_T3_R12k_tok2 ens4] VAL1k {'C1': 3.6348488181829453}
+##### rc=0 in 12.9 min
+
+##### src/v15_tasks.py --exp 2 --task T3 --budget R12k --tag base --vmap 1 --heads 0 1 2 3
+[T3 exp2 R12k] train 11956, val 1000, arch mlp, loss rmse
+  [E2_T3_R12k_base x4] step 0 val [9.4241, 9.4241, 9.4241, 9.4241] | 0.0 min
+  [E2_T3_R12k_base x4] step 5000 val [4.4868, 4.5223, 4.4996, 4.464] | 1.6 min
+  [E2_T3_R12k_base x4] step 10000 val [4.4283, 4.4696, 4.422, 4.4029] | 3.2 min
+  [E2_T3_R12k_base x4] step 15000 val [4.4222, 4.4631, 4.4359, 4.3993] | 4.8 min
+[E2_T3_R12k_base_h0] VAL1k {'C1': 4.42136712372303} at step 13750 | vmap x4, 6.4 min total
+[E2_T3_R12k_base_h1] VAL1k {'C1': 4.440957307815552} at step 11000 | vmap x4, 6.4 min total
+[E2_T3_R12k_base_h2] VAL1k {'C1': 4.4220320880413055} at step 10000 | vmap x4, 6.4 min total
+[E2_T3_R12k_base_h3] VAL1k {'C1': 4.386854916810989} at step 12750 | vmap x4, 6.4 min total
+[E2_T3_R12k_base ens4] VAL1k {'C1': 3.9755400270223618}
+##### rc=0 in 6.5 min

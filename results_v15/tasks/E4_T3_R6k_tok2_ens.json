@@ -1,0 +1,51 @@
+{
+ "a": {
+  "exp": 4,
+  "task": "T3",
+  "budget": "R6k",
+  "n_train": null,
+  "arch": "tok2",
+  "tag": "tok2",
+  "heads": [
+   0,
+   1
+  ],
+  "steps": 15000,
+  "patience": 6000,
+  "bs": 64,
+  "lr": 0.0003,
+  "wd": 1e-05,
+  "warm": 500,
+  "loss": "c1",
+  "npc": 64,
+  "widths": [
+   256,
+   512,
+   1024,
+   2048
+  ],
+  "d": 192,
+  "layers": 4,
+  "nhead": 4,
+  "drop": 0.0,
+  "drop_in": 0.0,
+  "vec_out": 0,
+  "rowpool": 1,
+  "aux": 0.3,
+  "w_lam": 1.0,
+  "w_phi": 1.0,
+  "noise": 0.0,
+  "syn": null,
+  "wsyn": 1.0,
+  "pre": null,
+  "ema": 0.0,
+  "cw": 48,
+  "amp": 1,
+  "vmap": 1
+ },
+ "n_heads": 2,
+ "val": {
+  "C1": 4.863954707980156
+ },
+ "crit": 4.863954707980156
+}

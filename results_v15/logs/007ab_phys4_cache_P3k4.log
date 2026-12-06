@@ -1,0 +1,6 @@
+
+===== 2026-12-05 23:02:18 try 1: python src/v15_phys4.py cache --name P4a --splits P3k4
+[P4a P3k4] 800/3000 | 1.3 min
+[P4a P3k4] 1600/3000 | 2.6 min
+[P4a P3k4] 2400/3000 | 3.8 min
+[P4a P3k4] 3200/3000 | 4.8 min

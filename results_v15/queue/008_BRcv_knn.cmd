@@ -1,0 +1,1 @@
+python src/v15_multi.py "src/v15_bridge.py --exp 2 --budget R6k --tag BRcv --heads 0 --fold 0" "src/v15_bridge.py --exp 2 --budget R6k --tag BRcv --heads 0 --fold 1" "src/v15_bridge.py --exp 2 --budget R6k --tag BRcv --heads 0 --fold 2" "src/v15_bridge.py --exp 2 --budget R6k --tag BRcv --heads 0 --fold 3" "src/v15_knn.py --exp 2 --budget R6k --base BR --cv BRcv --cv-heads 0"

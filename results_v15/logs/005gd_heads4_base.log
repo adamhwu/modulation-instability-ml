@@ -1,0 +1,32 @@
+
+===== 2026-12-05 18:59:35 try 1: python src/v15_multi.py "src/v15_tasks.py --exp 4 --task T3 --tag base --vmap 1 --heads 0 1" "src/v15_tasks.py --exp 4 --task T4 --tag base --vmap 1 --heads 0 1" "src/v15_tasks.py --exp 4 --task T56 --tag base --vmap 1 --heads 0 1"
+
+##### src/v15_tasks.py --exp 4 --task T3 --tag base --vmap 1 --heads 0 1
+[T3 exp4 R6k] train 5978, val 1000, arch mlp, loss rmse
+  [E4_T3_R6k_base x2] step 0 val [9.8719, 9.8719] | 0.0 min
+  [E4_T3_R6k_base x2] step 5000 val [5.5801, 5.6013] | 0.8 min
+  [E4_T3_R6k_base x2] step 10000 val [5.6073, 5.6089] | 1.6 min
+[E4_T3_R6k_base_h0] VAL1k {'C1': 5.568160861730576} at step 3250 | vmap x2, 1.9 min total
+[E4_T3_R6k_base_h1] VAL1k {'C1': 5.576835200190544} at step 6250 | vmap x2, 1.9 min total
+[E4_T3_R6k_base ens2] VAL1k {'C1': 5.3044091910123825}
+##### rc=0 in 2.0 min
+
+##### src/v15_tasks.py --exp 4 --task T4 --tag base --vmap 1 --heads 0 1
+[T4 exp4 R6k] train 5978, val 1000, arch mlp, loss rmse
+  [E4_T4_R6k_base x2] step 0 val [4.6777, 4.6777] | 0.0 min
+  [E4_T4_R6k_base x2] step 5000 val [1.5855, 1.5551] | 0.3 min
+  [E4_T4_R6k_base x2] step 10000 val [1.5767, 1.5462] | 0.5 min
+  [E4_T4_R6k_base x2] step 15000 val [1.5871, 1.5492] | 0.8 min
+[E4_T4_R6k_base_h0] VAL1k {'C1': 1.5675449848926022} at step 7000 | vmap x2, 0.9 min total
+[E4_T4_R6k_base_h1] VAL1k {'C1': 1.5327869411158814} at step 11500 | vmap x2, 0.9 min total
+[E4_T4_R6k_base ens2] VAL1k {'C1': 1.4429599177854924}
+##### rc=0 in 1.0 min
+
+##### src/v15_tasks.py --exp 4 --task T56 --tag base --vmap 1 --heads 0 1
+[T56 exp4 R6k] train 5978, val 1000, arch mlp, loss rmse
+  [E4_T56_R6k_base x2] step 0 val [1.9878, 1.9878] | 0.0 min
+  [E4_T56_R6k_base x2] step 5000 val [1.8754, 1.8698] | 0.3 min
+[E4_T56_R6k_base_h0] VAL1k {'T5': 13.781090684506832, 'T6_diff': 22.6795356960853, 'T6_abs': 22.90919454392555, 'readout': 'diff', 'T6': 22.6795356960853} at step 500 | vmap x2, 0.4 min total
+[E4_T56_R6k_base_h1] VAL1k {'T5': 13.919720239738757, 'T6_diff': 22.502466335163763, 'T6_abs': 23.037904614524404, 'readout': 'diff', 'T6': 22.502466335163763} at step 500 | vmap x2, 0.4 min total
+[E4_T56_R6k_base ens2] VAL1k {'T5': 13.589658938410382, 'T6_diff': 22.123665053889226, 'T6_abs': 22.66947144004981, 'readout': 'diff', 'T6': 22.123665053889226}
+##### rc=0 in 0.4 min

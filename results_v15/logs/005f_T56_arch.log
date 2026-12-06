@@ -1,0 +1,36 @@
+
+===== 2026-12-05 17:22:16 try 1: python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T56 --tag c1 --loss c1 --vmap 1 --heads 0 1" "src/v15_tasks.py --exp 2 --task T56 --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1" "src/v15_tasks.py --exp 2 --task T56 --arch row2 --tag row2 --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1"
+
+##### src/v15_tasks.py --exp 2 --task T56 --tag c1 --loss c1 --vmap 1 --heads 0 1
+[T56 exp2 R6k] train 5978, val 1000, arch mlp, loss c1
+  [E2_T56_R6k_c1 x2] step 0 val [6.9287, 6.9287] | 0.0 min
+  [E2_T56_R6k_c1 x2] step 5000 val [2.231, 2.1755] | 0.5 min
+  [E2_T56_R6k_c1 x2] step 10000 val [2.1812, 2.1744] | 1.0 min
+  [E2_T56_R6k_c1 x2] step 15000 val [2.1515, 2.1785] | 1.5 min
+  [E2_T56_R6k_c1 x2] step 20000 val [2.1751, 2.1485] | 1.9 min
+[E2_T56_R6k_c1_h0] VAL1k {'T5': 4.550100895181283, 'T6_diff': 8.92432465121242, 'T6_abs': 10.23796126389234, 'readout': 'diff', 'T6': 8.92432465121242} at step 16250 | vmap x2, 2.1 min total
+[E2_T56_R6k_c1_h1] VAL1k {'T5': 4.454265503599062, 'T6_diff': 8.890655116055113, 'T6_abs': 9.949930656993853, 'readout': 'diff', 'T6': 8.890655116055113} at step 8250 | vmap x2, 2.1 min total
+[E2_T56_R6k_c1 ens2] VAL1k {'T5': 4.22680194002081, 'T6_diff': 8.362958855159775, 'T6_abs': 9.26070176153578, 'readout': 'diff', 'T6': 8.362958855159775}
+##### rc=0 in 2.2 min
+
+##### src/v15_tasks.py --exp 2 --task T56 --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1
+[T56 exp2 R6k] train 5978, val 1000, arch cnn, loss c1
+  [E2_T56_R6k_cnn x2] step 0 val [6.9287, 6.9287] | 0.0 min
+  [E2_T56_R6k_cnn x2] step 5000 val [1.9323, 1.9505] | 2.4 min
+  [E2_T56_R6k_cnn x2] step 10000 val [1.8554, 1.8565] | 4.7 min
+  [E2_T56_R6k_cnn x2] step 15000 val [1.8472, 1.836] | 7.0 min
+[E2_T56_R6k_cnn_h0] VAL1k {'T5': 3.7367015959848726, 'T6_diff': 7.877981450472861, 'T6_abs': 9.12651131886216, 'readout': 'diff', 'T6': 7.877981450472861} at step 12000 | vmap x2, 7.1 min total
+[E2_T56_R6k_cnn_h1] VAL1k {'T5': 3.646317423222901, 'T6_diff': 7.94158371578791, 'T6_abs': 8.925141866531934, 'readout': 'diff', 'T6': 7.94158371578791} at step 11250 | vmap x2, 7.1 min total
+[E2_T56_R6k_cnn ens2] VAL1k {'T5': 3.6148136367072423, 'T6_diff': 7.656557106604679, 'T6_abs': 8.402788108935082, 'readout': 'diff', 'T6': 7.656557106604679}
+##### rc=0 in 7.1 min
+
+##### src/v15_tasks.py --exp 2 --task T56 --arch row2 --tag row2 --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1
+[T56 exp2 R6k] train 5978, val 1000, arch row2, loss c1
+  [E2_T56_R6k_row2 x2] step 0 val [6.9287, 6.9287] | 0.0 min
+  [E2_T56_R6k_row2 x2] step 5000 val [2.1489, 2.1515] | 1.8 min
+  [E2_T56_R6k_row2 x2] step 10000 val [2.0648, 2.0864] | 3.6 min
+  [E2_T56_R6k_row2 x2] step 15000 val [2.0687, 2.0783] | 5.3 min
+[E2_T56_R6k_row2_h0] VAL1k {'T5': 4.709486588622188, 'T6_diff': 7.972180843232519, 'T6_abs': 10.045142366125646, 'readout': 'diff', 'T6': 7.972180843232519} at step 8000 | vmap x2, 5.3 min total
+[E2_T56_R6k_row2_h1] VAL1k {'T5': 4.627422585422397, 'T6_diff': 8.256386665002154, 'T6_abs': 9.71154760612875, 'readout': 'diff', 'T6': 8.256386665002154} at step 11750 | vmap x2, 5.3 min total
+[E2_T56_R6k_row2 ens2] VAL1k {'T5': 4.54626801564293, 'T6_diff': 7.786586281935226, 'T6_abs': 9.187167461587647, 'readout': 'diff', 'T6': 7.786586281935226}
+##### rc=0 in 5.4 min

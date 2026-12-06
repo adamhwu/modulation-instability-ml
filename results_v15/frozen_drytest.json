@@ -1,0 +1,116 @@
+{
+ "entries": [
+  {
+   "id": "BR_R6k",
+   "exp": 2,
+   "cells": [
+    "T1",
+    "T2"
+   ],
+   "role": "best",
+   "budget": "R6k",
+   "kind": "bridge",
+   "spec": {
+    "tag": "BR",
+    "runs": [
+     "W_s0",
+     "L1_s0"
+    ],
+    "heads": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "knn": null
+   }
+  },
+  {
+   "id": "T4cnn_R6k",
+   "exp": 2,
+   "cells": [
+    "T4"
+   ],
+   "role": "best",
+   "budget": "R6k",
+   "kind": "tasks",
+   "spec": {
+    "task": "T4",
+    "names": [
+     "E2_T4_R6k_cnn_h0",
+     "E2_T4_R6k_cnn_h1"
+    ]
+   }
+  },
+  {
+   "id": "T4base_R6k",
+   "exp": 2,
+   "cells": [
+    "T4"
+   ],
+   "role": "baseline",
+   "budget": "R6k",
+   "kind": "tasks",
+   "spec": {
+    "task": "T4",
+    "names": [
+     "E2_T4_R6k_base_h0",
+     "E2_T4_R6k_base_h1"
+    ]
+   }
+  },
+  {
+   "id": "T56base_R6k",
+   "exp": 2,
+   "cells": [
+    "T5",
+    "T6"
+   ],
+   "role": "best",
+   "budget": "R6k",
+   "kind": "tasks",
+   "readout": "diff",
+   "spec": {
+    "task": "T56",
+    "names": [
+     "E2_T56_R6k_base_h0",
+     "E2_T56_R6k_base_h1",
+     "E2_T56_R6k_base_h2",
+     "E2_T56_R6k_base_h3"
+    ]
+   }
+  },
+  {
+   "id": "T3pool_R6k",
+   "exp": 2,
+   "cells": [
+    "T3"
+   ],
+   "role": "runner",
+   "budget": "R6k",
+   "kind": "pool",
+   "spec": {
+    "parts": [
+     {
+      "kind": "tasks",
+      "task": "T3",
+      "names": [
+       "E2_T3_R6k_base_h0"
+      ]
+     },
+     {
+      "kind": "tasks",
+      "task": "T3",
+      "names": [
+       "E2_T3_R6k_base_h1"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T3 --budget R12k --arch tok2 --tag tok2 --loss c1 --lr 3e-4 --warm 500 --steps 20000 --vmap 1 --heads 0 1 2 3" "src/v15_tasks.py --exp 2 --task T3 --budget R12k --tag base --vmap 1 --heads 0 1 2 3"

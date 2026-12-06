@@ -1,0 +1,18 @@
+
+===== 2026-12-05 15:47:05 try 1: python src/v15_phys.py real R6kx val
+[L1_s0 v15_R6kx] 0/2989 | 0.0 min
+[L1_s0 v15_R6kx] 800/2989 | 1.3 min
+[L1_s0 v15_R6kx] 1600/2989 | 2.5 min
+[L1_s0 v15_R6kx] 2400/2989 | 3.8 min
+[L1_s0 v15_R6kx] 2989 cases in 4.7 min
+[L1_s0 v15_val] 0/1000 | 0.0 min
+[L1_s0 v15_val] 800/1000 | 1.3 min
+[L1_s0 v15_val] 1000 cases in 1.6 min
+[W_s0 v15_R6kx] 0/2989 | 0.0 min
+[W_s0 v15_R6kx] 800/2989 | 1.3 min
+[W_s0 v15_R6kx] 1600/2989 | 2.5 min
+[W_s0 v15_R6kx] 2400/2989 | 3.8 min
+[W_s0 v15_R6kx] 2989 cases in 4.7 min
+[W_s0 v15_val] 0/1000 | 0.0 min
+[W_s0 v15_val] 800/1000 | 1.3 min
+[W_s0 v15_val] 1000 cases in 1.6 min

@@ -1,0 +1,55 @@
+{
+ "a": {
+  "exp": 2,
+  "task": "T56",
+  "budget": "R12k",
+  "n_train": null,
+  "arch": "cnn",
+  "tag": "cnn",
+  "heads": [
+   0,
+   1
+  ],
+  "steps": 20000,
+  "patience": 6000,
+  "bs": 64,
+  "lr": 0.0003,
+  "wd": 1e-05,
+  "warm": 500,
+  "loss": "c1",
+  "npc": 64,
+  "widths": [
+   256,
+   512,
+   1024,
+   2048
+  ],
+  "d": 192,
+  "layers": 4,
+  "nhead": 4,
+  "drop": 0.0,
+  "drop_in": 0.0,
+  "vec_out": 0,
+  "rowpool": 1,
+  "aux": 0.3,
+  "w_lam": 1.0,
+  "w_phi": 1.0,
+  "noise": 0.0,
+  "syn": null,
+  "wsyn": 1.0,
+  "pre": null,
+  "ema": 0.0,
+  "cw": 48,
+  "amp": 1,
+  "vmap": 1
+ },
+ "n_heads": 2,
+ "val": {
+  "T5": 2.458113614679543,
+  "T6_diff": 5.58440342846964,
+  "T6_abs": 5.767363775628091,
+  "readout": "diff",
+  "T6": 5.58440342846964
+ },
+ "crit": 1.2666426107537574
+}

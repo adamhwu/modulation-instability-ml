@@ -1,0 +1,717 @@
+[
+[
+"BR_R6k",
+2,
+[
+"T1",
+"T2"
+],
+"best",
+"R6k",
+"bridge",
+{
+"tag": "BR",
+"runs": [
+"W_s0",
+"L1_s0"
+],
+"heads": [
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"knn": null
+}
+],
+[
+"BRknn_R6k",
+2,
+[
+"T1",
+"T2"
+],
+"runner",
+"R6k",
+"bridge",
+{
+"tag": "BR",
+"runs": [
+"W_s0",
+"L1_s0"
+],
+"heads": [
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"knn": "knn/knn2_R6k_BR.json"
+}
+],
+[
+"P2_T1_R6k",
+2,
+[
+"T1"
+],
+"baseline",
+"R6k",
+"paper",
+{
+"task": "T1",
+"nets": [
+0,
+1,
+2
+]
+}
+],
+[
+"P2_T2_R6k",
+2,
+[
+"T2"
+],
+"baseline",
+"R6k",
+"paper",
+{
+"task": "T2",
+"nets": [
+0,
+1,
+2
+]
+}
+],
+[
+"T3pool_R12k",
+2,
+[
+"T3"
+],
+"best",
+"R12k",
+"pool",
+{
+"task": "T3",
+"parts": [
+[
+"E2_T3_R12k_tok2",
+[
+0,
+1,
+2,
+3
+]
+],
+[
+"E2_T3_R12k_base",
+[
+0,
+1,
+2,
+3
+]
+]
+]
+}
+],
+[
+"T3tok2_R12k",
+2,
+[
+"T3"
+],
+"runner",
+"R12k",
+"tasks",
+{
+"task": "T3",
+"fam": "E2_T3_R12k_tok2",
+"heads": [
+0,
+1,
+2,
+3
+]
+}
+],
+[
+"T3pool_R6k",
+2,
+[
+"T3"
+],
+"runner",
+"R6k",
+"pool",
+{
+"task": "T3",
+"parts": [
+[
+"E2_T3_R6k_tok2",
+[
+0,
+1
+]
+],
+[
+"E2_T3_R6k_base",
+[
+0,
+1,
+2,
+3
+]
+]
+]
+}
+],
+[
+"P2_T3_R12k",
+2,
+[
+"T3"
+],
+"baseline",
+"R12k",
+"paper",
+{
+"task": "T3",
+"nets": [
+0,
+1,
+2
+]
+}
+],
+[
+"P2_T3_R6k",
+2,
+[
+"T3"
+],
+"baseline",
+"R6k",
+"paper",
+{
+"task": "T3",
+"nets": [
+0
+]
+}
+],
+[
+"T4cnn_R12k",
+2,
+[
+"T4"
+],
+"best",
+"R12k",
+"tasks",
+{
+"task": "T4",
+"fam": "E2_T4_R12k_cnn",
+"heads": [
+0,
+1
+]
+}
+],
+[
+"T4cnn_R6k",
+2,
+[
+"T4"
+],
+"runner",
+"R6k",
+"tasks",
+{
+"task": "T4",
+"fam": "E2_T4_R6k_cnn",
+"heads": [
+0,
+1
+]
+}
+],
+[
+"P2_T4_R12k",
+2,
+[
+"T4"
+],
+"baseline",
+"R12k",
+"paper",
+{
+"task": "T4",
+"nets": [
+0,
+1,
+2
+]
+}
+],
+[
+"P2_T4_R6k",
+2,
+[
+"T4"
+],
+"baseline",
+"R6k",
+"paper",
+{
+"task": "T4",
+"nets": [
+0
+]
+}
+],
+[
+"T56cnn_R12k",
+2,
+[
+"T5",
+"T6"
+],
+"best",
+"R12k",
+"tasks",
+{
+"task": "T56",
+"fam": "E2_T56_R12k_cnn",
+"heads": [
+0,
+1
+]
+},
+"diff"
+],
+[
+"T56cnn_R6k",
+2,
+[
+"T5",
+"T6"
+],
+"runner",
+"R6k",
+"tasks",
+{
+"task": "T56",
+"fam": "E2_T56_R6k_cnn",
+"heads": [
+0,
+1
+]
+},
+"diff"
+],
+[
+"T6pool3_R6k",
+2,
+[
+"T6"
+],
+"runner",
+"R6k",
+"pool",
+{
+"task": "T56",
+"parts": [
+[
+"E2_T56_R6k_cnn",
+[
+0,
+1
+]
+],
+[
+"E2_T56_R6k_row2",
+[
+0,
+1
+]
+],
+[
+"E2_T56_R6k_c1",
+[
+0,
+1
+]
+]
+]
+},
+"diff"
+],
+[
+"P2_T56_R12k",
+2,
+[
+"T5",
+"T6"
+],
+"baseline",
+"R12k",
+"paper",
+{
+"task": "T56",
+"nets": [
+0,
+1,
+2
+]
+},
+"diff"
+],
+[
+"P2_T56_R6k",
+2,
+[
+"T5",
+"T6"
+],
+"baseline",
+"R6k",
+"paper",
+{
+"task": "T56",
+"nets": [
+0
+]
+},
+"diff"
+],
+[
+"B4c_R28k",
+4,
+[
+"T1",
+"T2"
+],
+"best",
+"R28k",
+"bridge",
+{
+"tag": "B4c",
+"runs": [
+"none"
+],
+"heads": [
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"knn": null
+}
+],
+[
+"B4_R6k",
+4,
+[
+"T1",
+"T2"
+],
+"runner",
+"R6k",
+"bridge",
+{
+"tag": "B4",
+"runs": [
+"P4a"
+],
+"heads": [
+0,
+1,
+2,
+3,
+4,
+5,
+6,
+7
+],
+"knn": null
+}
+],
+[
+"B4n_R6k",
+4,
+[
+"T1",
+"T2"
+],
+"runner",
+"R6k",
+"bridge",
+{
+"tag": "B4n",
+"runs": [
+"none"
+],
+"heads": [
+0,
+1,
+2,
+3
+],
+"knn": null
+}
+],
+[
+"P4_T1_R28k",
+4,
+[
+"T1"
+],
+"baseline",
+"R28k",
+"paper",
+{
+"task": "T1",
+"nets": [
+0,
+1,
+2
+]
+}
+],
+[
+"P4_T2_R28k",
+4,
+[
+"T2"
+],
+"baseline",
+"R28k",
+"paper",
+{
+"task": "T2",
+"nets": [
+0,
+1,
+2
+]
+}
+],
+[
+"P4_T1_R6k",
+4,
+[
+"T1"
+],
+"baseline",
+"R6k",
+"paper",
+{
+"task": "T1",
+"nets": [
+0
+]
+}
+],
+[
+"E4_T3tok2_R12k",
+4,
+[
+"T3"
+],
+"best",
+"R12k",
+"tasks",
+{
+"task": "T3",
+"fam": "E4_T3_R12k_tok2",
+"heads": [
+0,
+1,
+2,
+3
+]
+}
+],
+[
+"E4_T3tok2_R6k",
+4,
+[
+"T3"
+],
+"runner",
+"R6k",
+"tasks",
+{
+"task": "T3",
+"fam": "E4_T3_R6k_tok2",
+"heads": [
+0,
+1
+]
+}
+],
+[
+"P4_T3_R12k",
+4,
+[
+"T3"
+],
+"baseline",
+"R12k",
+"paper",
+{
+"task": "T3",
+"nets": [
+0,
+1,
+2
+]
+}
+],
+[
+"E4_T4cnn_R28k",
+4,
+[
+"T4"
+],
+"best",
+"R28k",
+"tasks",
+{
+"task": "T4",
+"fam": "E4_T4_R28k_cnn",
+"heads": [
+0,
+1
+]
+}
+],
+[
+"E4_T4cnn_R12k",
+4,
+[
+"T4"
+],
+"runner",
+"R12k",
+"tasks",
+{
+"task": "T4",
+"fam": "E4_T4_R12k_cnn",
+"heads": [
+0,
+1
+]
+}
+],
+[
+"E4_T4cnn_R6k",
+4,
+[
+"T4"
+],
+"runner",
+"R6k",
+"tasks",
+{
+"task": "T4",
+"fam": "E4_T4_R6k_cnn",
+"heads": [
+0,
+1
+]
+}
+],
+[
+"P4_T4_R28k",
+4,
+[
+"T4"
+],
+"baseline",
+"R28k",
+"paper",
+{
+"task": "T4",
+"nets": [
+0,
+1,
+2
+]
+}
+],
+[
+"P4_T4_R6k",
+4,
+[
+"T4"
+],
+"baseline",
+"R6k",
+"paper",
+{
+"task": "T4",
+"nets": [
+0
+]
+}
+],
+[
+"E4_T56cnn_R6k",
+4,
+[
+"T5",
+"T6"
+],
+"best",
+"R6k",
+"tasks",
+{
+"task": "T56",
+"fam": "E4_T56_R6k_cnn",
+"heads": [
+0,
+1,
+2,
+3
+]
+},
+"diff"
+],
+[
+"P4_T56_R6k",
+4,
+[
+"T5",
+"T6"
+],
+"baseline",
+"R6k",
+"paper",
+{
+"task": "T56",
+"nets": [
+0,
+1,
+2
+]
+},
+"diff"
+]
+]

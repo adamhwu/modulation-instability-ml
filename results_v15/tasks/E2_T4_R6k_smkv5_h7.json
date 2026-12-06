@@ -1,0 +1,71 @@
+{
+ "name": "E2_T4_R6k_smkv5_h7",
+ "a": {
+  "exp": 2,
+  "task": "T4",
+  "budget": "R6k",
+  "n_train": null,
+  "arch": "mlp",
+  "tag": "smkv5",
+  "heads": [
+   7,
+   8,
+   9
+  ],
+  "steps": 500,
+  "patience": 6000,
+  "bs": 64,
+  "lr": 0.001,
+  "wd": 1e-05,
+  "warm": 0,
+  "loss": "rmse",
+  "npc": 256,
+  "widths": [
+   256,
+   512,
+   1024,
+   2048
+  ],
+  "d": 192,
+  "layers": 4,
+  "nhead": 4,
+  "drop": 0.0,
+  "drop_in": 0.0,
+  "vec_out": 0,
+  "rowpool": 1,
+  "aux": 0.3,
+  "w_lam": 1.0,
+  "w_phi": 1.0,
+  "noise": 0.0,
+  "syn": null,
+  "wsyn": 1.0,
+  "pre": null,
+  "ema": 0.0,
+  "cw": 48,
+  "amp": 1,
+  "vmap": 1
+ },
+ "h": 7,
+ "n_train": 5978,
+ "best_step": 500,
+ "val": {
+  "C1": 1.6364358609696465
+ },
+ "crit": 1.6364358609696465,
+ "minutes": 0.0174322247505188,
+ "vmap": 3,
+ "hist": [
+  [
+   0,
+   5.8579
+  ],
+  [
+   250,
+   1.8708
+  ],
+  [
+   500,
+   1.6364
+  ]
+ ]
+}

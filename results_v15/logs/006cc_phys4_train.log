@@ -1,0 +1,28 @@
+
+===== 2026-12-05 19:56:50 try 1: python src/v15_phys4.py train --name P4a --init L1_s0 --budget R6k --steps 4000
+[P4a] gain calibration: target/pred mean spectrum ratio 0.944
+C:\Users\areeb\OneDrive\Desktop\ML4SCIENCE Project\src\v15_phys4.py:123: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  f"| gP0 {float(b_.gP0()):.2f} seed {float(b_.seed_db):.1f}dB noise {float(b_.noise_db):.1f}dB skip {skipped}", flush=True)
+[P4a] step 0 t=0.1m | train {} | VAL spec 0.0995 map 0.1319 | gP0 49.98 seed -30.8dB noise -39.1dB skip 0
+[P4a] step 200 t=1.3m | train {'train_s': 0.0603, 'train_m': 0.107, 'train_slope': 0.0268} | VAL spec 0.0727 map 0.1217 | gP0 50.13 seed -31.6dB noise -38.1dB skip 0
+[P4a] step 400 t=2.6m | train {'train_s': 0.0529, 'train_m': 0.102, 'train_slope': 0.0243} | VAL spec 0.0766 map 0.1245 | gP0 49.76 seed -31.9dB noise -37.2dB skip 0
+[P4a] step 600 t=3.8m | train {'train_s': 0.0515, 'train_m': 0.0995, 'train_slope': 0.0236} | VAL spec 0.0778 map 0.1247 | gP0 50.09 seed -32.5dB noise -37.2dB skip 0
+[P4a] step 800 t=5.0m | train {'train_s': 0.0512, 'train_m': 0.1005, 'train_slope': 0.0235} | VAL spec 0.0756 map 0.1226 | gP0 50.06 seed -33.0dB noise -37.0dB skip 0
+[P4a] step 1000 t=6.3m | train {'train_s': 0.0501, 'train_m': 0.0985, 'train_slope': 0.0229} | VAL spec 0.0767 map 0.1311 | gP0 50.12 seed -33.3dB noise -37.0dB skip 0
+[P4a] step 1200 t=7.5m | train {'train_s': 0.0489, 'train_m': 0.0959, 'train_slope': 0.0225} | VAL spec 0.0766 map 0.1222 | gP0 50.12 seed -33.3dB noise -36.8dB skip 0
+[P4a] step 1400 t=9.0m | train {'train_s': 0.0496, 'train_m': 0.0973, 'train_slope': 0.0225} | VAL spec 0.0693 map 0.1252 | gP0 49.99 seed -33.6dB noise -36.5dB skip 0
+[P4a] step 1600 t=10.3m | train {'train_s': 0.0471, 'train_m': 0.0955, 'train_slope': 0.0215} | VAL spec 0.0698 map 0.1218 | gP0 49.91 seed -33.8dB noise -36.9dB skip 0
+[P4a] step 1800 t=11.5m | train {'train_s': 0.0473, 'train_m': 0.0969, 'train_slope': 0.022} | VAL spec 0.0714 map 0.1215 | gP0 49.92 seed -33.9dB noise -36.8dB skip 0
+[P4a] step 2000 t=12.8m | train {'train_s': 0.0461, 'train_m': 0.0958, 'train_slope': 0.0212} | VAL spec 0.0745 map 0.1217 | gP0 49.87 seed -34.1dB noise -37.1dB skip 0
+[P4a] step 2200 t=14.3m | train {'train_s': 0.0462, 'train_m': 0.0961, 'train_slope': 0.0212} | VAL spec 0.0734 map 0.1235 | gP0 49.97 seed -34.3dB noise -36.9dB skip 0
+[P4a] step 2400 t=15.5m | train {'train_s': 0.0463, 'train_m': 0.0938, 'train_slope': 0.0212} | VAL spec 0.0744 map 0.1253 | gP0 50.00 seed -34.5dB noise -37.3dB skip 0
+[P4a] step 2600 t=16.8m | train {'train_s': 0.0456, 'train_m': 0.0947, 'train_slope': 0.0213} | VAL spec 0.0710 map 0.1205 | gP0 49.90 seed -34.4dB noise -37.6dB skip 0
+[P4a] step 2800 t=18.0m | train {'train_s': 0.0455, 'train_m': 0.0946, 'train_slope': 0.0208} | VAL spec 0.0716 map 0.1220 | gP0 49.98 seed -34.5dB noise -37.1dB skip 0
+[P4a] step 3000 t=19.2m | train {'train_s': 0.0453, 'train_m': 0.0936, 'train_slope': 0.0208} | VAL spec 0.0704 map 0.1196 | gP0 50.00 seed -34.6dB noise -37.4dB skip 0
+[P4a] step 3200 t=20.5m | train {'train_s': 0.0422, 'train_m': 0.0919, 'train_slope': 0.0195} | VAL spec 0.0739 map 0.1208 | gP0 49.86 seed -34.6dB noise -37.4dB skip 0
+[P4a] step 3400 t=21.7m | train {'train_s': 0.0456, 'train_m': 0.0946, 'train_slope': 0.0208} | VAL spec 0.0696 map 0.1215 | gP0 49.92 seed -34.8dB noise -37.6dB skip 0
+[P4a] step 3600 t=23.0m | train {'train_s': 0.0432, 'train_m': 0.0922, 'train_slope': 0.02} | VAL spec 0.0710 map 0.1206 | gP0 49.99 seed -34.9dB noise -37.9dB skip 0
+[P4a] step 3800 t=24.2m | train {'train_s': 0.0414, 'train_m': 0.0912, 'train_slope': 0.0194} | VAL spec 0.0683 map 0.1195 | gP0 50.05 seed -34.9dB noise -37.9dB skip 0
+[P4a] step 4000 t=25.5m | train {'train_s': 0.0427, 'train_m': 0.0915, 'train_slope': 0.0198} | VAL spec 0.0702 map 0.1217 | gP0 49.92 seed -34.9dB noise -38.0dB skip 0
+[P4a] done: best val spec+map 0.1878 at step 3800, 25.5 min

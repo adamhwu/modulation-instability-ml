@@ -1,0 +1,67 @@
+{
+ "name": "E2_T56_R6k_smkr2_h9",
+ "a": {
+  "exp": 2,
+  "task": "T56",
+  "budget": "R6k",
+  "n_train": null,
+  "arch": "row",
+  "tag": "smkr2",
+  "heads": [
+   9
+  ],
+  "steps": 300,
+  "patience": 6000,
+  "bs": 64,
+  "lr": 0.0003,
+  "wd": 1e-05,
+  "warm": 0,
+  "loss": "c1",
+  "npc": 64,
+  "widths": [
+   256,
+   512,
+   1024,
+   2048
+  ],
+  "d": 192,
+  "layers": 4,
+  "nhead": 4,
+  "drop": 0.0,
+  "drop_in": 0.0,
+  "vec_out": 0,
+  "rowpool": 1,
+  "aux": 0.3,
+  "w_lam": 1.0,
+  "w_phi": 1.0,
+  "noise": 0.0,
+  "syn": null,
+  "wsyn": 1.0,
+  "pre": null,
+  "ema": 0.0,
+  "cw": 48,
+  "amp": 1
+ },
+ "h": 9,
+ "n_train": 5978,
+ "best_step": 250,
+ "val": {
+  "T5": 7.869760598009974,
+  "T6_diff": 14.367732846545298,
+  "T6_abs": 21.506760752671763,
+  "readout": "diff",
+  "T6": 14.367732846545298
+ },
+ "crit": 3.574256173149141,
+ "minutes": 0.07436664899190266,
+ "hist": [
+  [
+   0,
+   6.9287
+  ],
+  [
+   250,
+   3.5743
+  ]
+ ]
+}

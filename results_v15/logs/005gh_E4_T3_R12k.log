@@ -1,0 +1,24 @@
+
+===== 2026-12-05 19:29:55 try 1: python src/v15_multi.py "src/v15_tasks.py --exp 4 --task T3 --budget R12k --arch tok2 --tag tok2 --loss c1 --lr 3e-4 --warm 500 --steps 20000 --vmap 1 --heads 0 1 2 3" "src/v15_tasks.py --exp 4 --task T3 --budget R12k --tag base --vmap 1 --heads 0 1 2 3"
+
+##### src/v15_tasks.py --exp 4 --task T3 --budget R12k --arch tok2 --tag tok2 --loss c1 --lr 3e-4 --warm 500 --steps 20000 --vmap 1 --heads 0 1 2 3
+[T3 exp4 R12k] train 11956, val 1000, arch tok2, loss c1
+  [E4_T3_R12k_tok2 x4] step 0 val [9.8702, 9.8702, 9.8702, 9.8702] | 0.0 min
+  [E4_T3_R12k_tok2 x4] step 5000 val [5.0019, 4.9635, 4.9381, 4.9387] | 3.2 min
+  [E4_T3_R12k_tok2 x4] step 10000 val [4.8714, 4.8633, 4.8078, 4.8556] | 6.4 min
+  [E4_T3_R12k_tok2 x4] step 15000 val [4.9208, 4.8908, 4.8779, 4.9215] | 9.6 min
+[E4_T3_R12k_tok2_h0] VAL1k {'C1': 4.864827170968056} at step 10250 | vmap x4, 10.5 min total
+[E4_T3_R12k_tok2_h1] VAL1k {'C1': 4.840847849845886} at step 9250 | vmap x4, 10.5 min total
+[E4_T3_R12k_tok2_h2] VAL1k {'C1': 4.807814210653305} at step 10000 | vmap x4, 10.5 min total
+[E4_T3_R12k_tok2_h3] VAL1k {'C1': 4.8487696796655655} at step 10500 | vmap x4, 10.5 min total
+[E4_T3_R12k_tok2 ens4] VAL1k {'C1': 4.397600144147873}
+##### rc=0 in 10.6 min
+
+##### src/v15_tasks.py --exp 4 --task T3 --budget R12k --tag base --vmap 1 --heads 0 1 2 3
+[T3 exp4 R12k] train 11956, val 1000, arch mlp, loss rmse
+  [E4_T3_R12k_base x4] step 0 val [9.8702, 9.8702, 9.8702, 9.8702] | 0.0 min
+  [E4_T3_R12k_base x4] step 5000 val [5.2758, 5.2601, 5.2439, 5.2607] | 1.5 min
+  [E4_T3_R12k_base x4] step 10000 val [5.2304, 5.2273, 5.2336, 5.2405] | 2.9 min
+
+===== 2026-12-05 19:43:44 try 2: python -c "print(1)"
+1

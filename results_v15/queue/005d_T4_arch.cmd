@@ -1,0 +1,1 @@
+python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T4 --tag c1 --loss c1 --heads 0 1" "src/v15_tasks.py --exp 2 --task T4 --tag pc256 --loss c1 --npc 256 --heads 0 1" "src/v15_tasks.py --exp 2 --task T4 --arch row --tag row --loss c1 --lr 3e-4 --warm 500 --heads 0"

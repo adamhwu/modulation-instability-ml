@@ -1,0 +1,65 @@
+
+===== 2026-12-05 15:59:37 try 1: python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T3 --arch mlp --tag smk --heads 9 --steps 300" "src/v15_tasks.py --exp 2 --task T3 --arch tok --tag smkt --heads 9 --steps 300 --loss c1 --lr 3e-4 --warm 100" "src/v15_tasks.py --exp 2 --task T4 --arch row --tag smkr --heads 9 --steps 300 --loss c1 --lr 3e-4" "src/v15_tasks.py --exp 2 --task T4 --arch cnn --tag smkc --heads 9 --steps 300 --loss c1 --lr 3e-4" "src/v15_tasks.py --exp 4 --task T56 --arch cnn --tag smkc --heads 9 --steps 300 --loss c1 --lr 3e-4" "src/v15_tasks.py --exp 4 --task T56 --arch row --tag smkr --heads 9 --steps 300 --loss c1 --lr 3e-4" "src/v15_tasks.py --exp 2 --task T56 --arch mlp --tag smk --heads 9 --steps 300" "src/v15_bridge.py --exp 2 --tag SMK --runs L1_s0 --heads 9 --steps 300" "src/v15_bridge.py --exp 4 --tag SMK --runs none --heads 9 --steps 300" "src/v15_bridge.py --exp 2 --tag SMKcv --runs L1_s0 --heads 9 --steps 300 --fold 0"
+
+##### src/v15_tasks.py --exp 2 --task T3 --arch mlp --tag smk --heads 9 --steps 300
+[T3 exp2 R6k] train 5978, val 1000, arch mlp, loss rmse
+  [E2_T3_R6k_smk_h9] step 0 val {'C1': 9.424704313278198} | 0.0 min
+[E2_T3_R6k_smk_h9] VAL1k {'C1': 5.976766347885132} at step 250 | 0.1 min
+[E2_T3_R6k_smk ens1] VAL1k {'C1': 5.976778641343117}
+##### rc=0 in 0.2 min
+
+##### src/v15_tasks.py --exp 2 --task T3 --arch tok --tag smkt --heads 9 --steps 300 --loss c1 --lr 3e-4 --warm 100
+[T3 exp2 R6k] train 5978, val 1000, arch tok, loss c1
+  [E2_T3_R6k_smkt_h9] step 0 val {'C1': 9.424704313278198} | 0.0 min
+[E2_T3_R6k_smkt_h9] VAL1k {'C1': 7.297523319721222} at step 250 | 0.1 min
+[E2_T3_R6k_smkt ens1] VAL1k {'C1': 7.2975389659404755}
+##### rc=0 in 0.2 min
+
+##### src/v15_tasks.py --exp 2 --task T4 --arch row --tag smkr --heads 9 --steps 300 --loss c1 --lr 3e-4
+[T4 exp2 R6k] train 5978, val 1000, arch row, loss c1
+  [E2_T4_R6k_smkr_h9] step 0 val {'C1': 5.857878477756216} | 0.0 min
+[E2_T4_R6k_smkr_h9] VAL1k {'C1': 2.8462076973732726} at step 250 | 0.1 min
+[E2_T4_R6k_smkr ens1] VAL1k {'C1': 2.8462076973732726}
+##### rc=0 in 0.2 min
+
+##### src/v15_tasks.py --exp 2 --task T4 --arch cnn --tag smkc --heads 9 --steps 300 --loss c1 --lr 3e-4
+[T4 exp2 R6k] train 5978, val 1000, arch cnn, loss c1
+  [E2_T4_R6k_smkc_h9] step 0 val {'C1': 5.857878477756216} | 0.0 min
+[E2_T4_R6k_smkc_h9] VAL1k {'C1': 2.678876224223713} at step 250 | 1.2 min
+[E2_T4_R6k_smkc ens1] VAL1k {'C1': 2.678876224223713}
+##### rc=0 in 1.3 min
+
+##### src/v15_tasks.py --exp 4 --task T56 --arch cnn --tag smkc --heads 9 --steps 300 --loss c1 --lr 3e-4
+[T56 exp4 R6k] train 5978, val 1000, arch cnn, loss c1
+  [E4_T56_R6k_smkc_h9] step 0 val {'T5': 14.935020072022711, 'T6_diff': 24.634574176901804, 'T6_abs': 25.05977244589923, 'readout': 'diff', 'T6': 24.634574176901804} | 0.1 min
+[E4_T56_R6k_smkc_h9] VAL1k {'T5': 14.322323765662956, 'T6_diff': 25.22190461854147, 'T6_abs': 24.835192937228655, 'readout': 'abs', 'T6': 24.835192937228655} at step 250 | 1.4 min
+[E4_T56_R6k_smkc ens1] VAL1k {'T5': 14.322323765662956, 'T6_diff': 25.22190461854147, 'T6_abs': 24.835192937228655, 'readout': 'abs', 'T6': 24.835192937228655}
+##### rc=0 in 1.5 min
+
+##### src/v15_tasks.py --exp 4 --task T56 --arch row --tag smkr --heads 9 --steps 300 --loss c1 --lr 3e-4
+[T56 exp4 R6k] train 5978, val 1000, arch row, loss c1
+  [E4_T56_R6k_smkr_h9] step 0 val {'T5': 14.935020072022711, 'T6_diff': 24.634574176901804, 'T6_abs': 25.05977244589923, 'readout': 'diff', 'T6': 24.634574176901804} | 0.0 min
+[E4_T56_R6k_smkr_h9] VAL1k {'T5': 13.195041473203087, 'T6_diff': 24.120613604923953, 'T6_abs': 24.525141208448254, 'readout': 'diff', 'T6': 24.120613604923953} at step 250 | 0.1 min
+[E4_T56_R6k_smkr ens1] VAL1k {'T5': 13.195041473203087, 'T6_diff': 24.120613604923953, 'T6_abs': 24.525141208448254, 'readout': 'diff', 'T6': 24.120613604923953}
+##### rc=0 in 0.1 min
+
+##### src/v15_tasks.py --exp 2 --task T56 --arch mlp --tag smk --heads 9 --steps 300
+[T56 exp2 R6k] train 5978, val 1000, arch mlp, loss rmse
+  [E2_T56_R6k_smk_h9] step 0 val {'T5': 16.96410164354636, 'T6_diff': 25.394061777531945, 'T6_abs': 25.30652883245987, 'readout': 'abs', 'T6': 25.30652883245987} | 0.0 min
+[E2_T56_R6k_smk_h9] VAL1k {'T5': 11.3765248320486, 'T6_diff': 11.851901922521039, 'T6_abs': 13.184695685375317, 'readout': 'diff', 'T6': 11.851901922521039} at step 250 | 0.0 min
+[E2_T56_R6k_smk ens1] VAL1k {'T5': 11.3765248320486, 'T6_diff': 11.851901922521039, 'T6_abs': 13.184695685375317, 'readout': 'diff', 'T6': 11.851901922521039}
+##### rc=0 in 0.1 min
+
+##### src/v15_bridge.py --exp 2 --tag SMK --runs L1_s0 --heads 9 --steps 300
+[SMK2_R6k__L1_s0__h9] VAL1k spec 3.614 map 7.913 at step 250 | 0.0 min
+[SMK2_R6k ens1] VAL1k {'n': 1, 'T1': 3.614369474646436, 'T2': 7.913243197651138}
+##### rc=0 in 0.1 min
+
+##### src/v15_bridge.py --exp 4 --tag SMK --runs none --heads 9 --steps 300
+[SMK4_R6k__none__h9] VAL1k spec 3.634 map 9.284 at step 250 | 0.1 min
+[SMK4_R6k ens1] VAL1k {'n': 1, 'T1': 3.6342459694079525, 'T2': 9.283913740502731}
+##### rc=0 in 0.1 min
+
+##### src/v15_bridge.py --exp 2 --tag SMKcv --runs L1_s0 --heads 9 --steps 300 --fold 0
+[SMKcv2_R6k_f0__L1_s0__h9] VAL1k spec 3.616 map 7.914 at step 250 | 0.0 min
+##### rc=0 in 0.1 min

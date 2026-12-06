@@ -1,0 +1,1636 @@
+{
+ "dry": false,
+ "minutes": 1.3374634663263956,
+ "failed": [],
+ "results": {
+  "BR_R6k|T1|P3k": {
+   "id": "BR_R6k",
+   "exp": 2,
+   "cell": "T1",
+   "part": "P3k",
+   "role": "best",
+   "budget": "R6k",
+   "C1": 3.472333488434382,
+   "ci": [
+    3.4249549329277493,
+    3.52125368559067
+   ],
+   "n": 3000
+  },
+  "BR_R6k|T2|P3k": {
+   "id": "BR_R6k",
+   "exp": 2,
+   "cell": "T2",
+   "part": "P3k",
+   "role": "best",
+   "budget": "R6k",
+   "C1": 7.22593931722548,
+   "ci": [
+    7.162253368484555,
+    7.28961417280906
+   ],
+   "n": 3000
+  },
+  "BR_R6k|T1|band": {
+   "id": "BR_R6k",
+   "exp": 2,
+   "cell": "T1",
+   "part": "band",
+   "role": "best",
+   "budget": "R6k",
+   "C1": 4.1423262364198905,
+   "ci": [
+    4.048772532494124,
+    4.2366434833892335
+   ],
+   "n": 1000
+  },
+  "BR_R6k|T2|band": {
+   "id": "BR_R6k",
+   "exp": 2,
+   "cell": "T2",
+   "part": "band",
+   "role": "best",
+   "budget": "R6k",
+   "C1": 7.353049271717365,
+   "ci": [
+    7.253681499064409,
+    7.455626567004709
+   ],
+   "n": 1000
+  },
+  "BRknn_R6k|T1|P3k": {
+   "id": "BRknn_R6k",
+   "exp": 2,
+   "cell": "T1",
+   "part": "P3k",
+   "role": "runner",
+   "budget": "R6k",
+   "C1": 3.45755498414006,
+   "ci": [
+    3.408915251827459,
+    3.506529699479952
+   ],
+   "n": 3000
+  },
+  "BRknn_R6k|T2|P3k": {
+   "id": "BRknn_R6k",
+   "exp": 2,
+   "cell": "T2",
+   "part": "P3k",
+   "role": "runner",
+   "budget": "R6k",
+   "C1": 7.145841363729288,
+   "ci": [
+    7.077173515017862,
+    7.21136089787683
+   ],
+   "n": 3000
+  },
+  "BRknn_R6k|T1|band": {
+   "id": "BRknn_R6k",
+   "exp": 2,
+   "cell": "T1",
+   "part": "band",
+   "role": "runner",
+   "budget": "R6k",
+   "C1": 4.152445488384926,
+   "ci": [
+    4.0584967482544485,
+    4.24761149422751
+   ],
+   "n": 1000
+  },
+  "BRknn_R6k|T2|band": {
+   "id": "BRknn_R6k",
+   "exp": 2,
+   "cell": "T2",
+   "part": "band",
+   "role": "runner",
+   "budget": "R6k",
+   "C1": 7.364107571069117,
+   "ci": [
+    7.259858569076879,
+    7.473079213415551
+   ],
+   "n": 1000
+  },
+  "P2_T1_R6k|T1|P3k": {
+   "id": "P2_T1_R6k",
+   "exp": 2,
+   "cell": "T1",
+   "part": "P3k",
+   "role": "baseline",
+   "budget": "R6k",
+   "C1": 3.727344157572217,
+   "ci": [
+    3.676795932214246,
+    3.7767940237460973
+   ],
+   "n": 3000
+  },
+  "P2_T1_R6k|T1|band": {
+   "id": "P2_T1_R6k",
+   "exp": 2,
+   "cell": "T1",
+   "part": "band",
+   "role": "baseline",
+   "budget": "R6k",
+   "C1": 4.965366471187766,
+   "ci": [
+    4.851331413630879,
+    5.075875872071322
+   ],
+   "n": 1000
+  },
+  "P2_T2_R6k|T2|P3k": {
+   "id": "P2_T2_R6k",
+   "exp": 2,
+   "cell": "T2",
+   "part": "P3k",
+   "role": "baseline",
+   "budget": "R6k",
+   "C1": 7.525204468451324,
+   "ci": [
+    7.4619993101532405,
+    7.590911783270806
+   ],
+   "n": 3000
+  },
+  "P2_T2_R6k|T2|band": {
+   "id": "P2_T2_R6k",
+   "exp": 2,
+   "cell": "T2",
+   "part": "band",
+   "role": "baseline",
+   "budget": "R6k",
+   "C1": 8.294919185990915,
+   "ci": [
+    8.185981135865008,
+    8.41308930764468
+   ],
+   "n": 1000
+  },
+  "T3pool_R12k|T3|P3k": {
+   "id": "T3pool_R12k",
+   "exp": 2,
+   "cell": "T3",
+   "part": "P3k",
+   "role": "best",
+   "budget": "R12k",
+   "C1": 3.655641876449916,
+   "ci": [
+    3.6034284510339187,
+    3.7065518019958534
+   ],
+   "n": 3000
+  },
+  "T3tok2_R12k|T3|P3k": {
+   "id": "T3tok2_R12k",
+   "exp": 2,
+   "cell": "T3",
+   "part": "P3k",
+   "role": "runner",
+   "budget": "R12k",
+   "C1": 3.7245983920799883,
+   "ci": [
+    3.6710145485209256,
+    3.777611615261473
+   ],
+   "n": 3000
+  },
+  "T3pool_R6k|T3|P3k": {
+   "id": "T3pool_R6k",
+   "exp": 2,
+   "cell": "T3",
+   "part": "P3k",
+   "role": "runner",
+   "budget": "R6k",
+   "C1": 4.276396401251989,
+   "ci": [
+    4.21716033781768,
+    4.336420118270267
+   ],
+   "n": 3000
+  },
+  "P2_T3_R12k|T3|P3k": {
+   "id": "P2_T3_R12k",
+   "exp": 2,
+   "cell": "T3",
+   "part": "P3k",
+   "role": "baseline",
+   "budget": "R12k",
+   "C1": 4.7386396246847085,
+   "ci": [
+    4.678866152018664,
+    4.798861023869069
+   ],
+   "n": 3000
+  },
+  "P2_T3_R6k|T3|P3k": {
+   "id": "P2_T3_R6k",
+   "exp": 2,
+   "cell": "T3",
+   "part": "P3k",
+   "role": "baseline",
+   "budget": "R6k",
+   "C1": 5.853795429318223,
+   "ci": [
+    5.782796309299399,
+    5.92768916113314
+   ],
+   "n": 3000
+  },
+  "T4cnn_R12k|T4|P3k": {
+   "id": "T4cnn_R12k",
+   "exp": 2,
+   "cell": "T4",
+   "part": "P3k",
+   "role": "best",
+   "budget": "R12k",
+   "C1": 0.783643934826078,
+   "ci": [
+    0.7690642282491752,
+    0.7995500896942604
+   ],
+   "n": 3000
+  },
+  "T4cnn_R6k|T4|P3k": {
+   "id": "T4cnn_R6k",
+   "exp": 2,
+   "cell": "T4",
+   "part": "P3k",
+   "role": "runner",
+   "budget": "R6k",
+   "C1": 0.9671216626318369,
+   "ci": [
+    0.9491032293681833,
+    0.9867813045600369
+   ],
+   "n": 3000
+  },
+  "P2_T4_R12k|T4|P3k": {
+   "id": "P2_T4_R12k",
+   "exp": 2,
+   "cell": "T4",
+   "part": "P3k",
+   "role": "baseline",
+   "budget": "R12k",
+   "C1": 1.1480198595052935,
+   "ci": [
+    1.129540390700197,
+    1.1660579015043777
+   ],
+   "n": 3000
+  },
+  "P2_T4_R6k|T4|P3k": {
+   "id": "P2_T4_R6k",
+   "exp": 2,
+   "cell": "T4",
+   "part": "P3k",
+   "role": "baseline",
+   "budget": "R6k",
+   "C1": 1.5462520010283447,
+   "ci": [
+    1.5242004235352145,
+    1.5701262385557166
+   ],
+   "n": 3000
+  },
+  "T56cnn_R12k|T5|P3k": {
+   "id": "T56cnn_R12k",
+   "exp": 2,
+   "cell": "T5",
+   "part": "P3k",
+   "role": "best",
+   "budget": "R12k",
+   "C1": 2.4265952290399957,
+   "ci": [
+    2.3182339578389835,
+    2.533074760592041
+   ],
+   "n": 3000,
+   "PMabs": 121.32836070223688
+  },
+  "T56cnn_R12k|T6|P3k": {
+   "id": "T56cnn_R12k",
+   "exp": 2,
+   "cell": "T6",
+   "part": "P3k",
+   "role": "best",
+   "budget": "R12k",
+   "C1": 5.636137531182149,
+   "ci": [
+    5.398971220720336,
+    5.879565158811005
+   ],
+   "n": 3000,
+   "DEGabs": 20.290095112255734
+  },
+  "T56cnn_R6k|T5|P3k": {
+   "id": "T56cnn_R6k",
+   "exp": 2,
+   "cell": "T5",
+   "part": "P3k",
+   "role": "runner",
+   "budget": "R6k",
+   "C1": 3.6196464967493327,
+   "ci": [
+    3.467833804382975,
+    3.755883675171089
+   ],
+   "n": 3000,
+   "PMabs": 180.98023540000653
+  },
+  "T56cnn_R6k|T6|P3k": {
+   "id": "T56cnn_R6k",
+   "exp": 2,
+   "cell": "T6",
+   "part": "P3k",
+   "role": "runner",
+   "budget": "R6k",
+   "C1": 7.531153136868241,
+   "ci": [
+    7.223932782294782,
+    7.831107977079918
+   ],
+   "n": 3000,
+   "DEGabs": 27.112151292725667
+  },
+  "T6pool3_R6k|T6|P3k": {
+   "id": "T6pool3_R6k",
+   "exp": 2,
+   "cell": "T6",
+   "part": "P3k",
+   "role": "runner",
+   "budget": "R6k",
+   "C1": 7.304364392703697,
+   "ci": [
+    7.022794830791747,
+    7.583159201121628
+   ],
+   "n": 3000,
+   "DEGabs": 26.295711813733313
+  },
+  "P2_T56_R12k|T5|P3k": {
+   "id": "P2_T56_R12k",
+   "exp": 2,
+   "cell": "T5",
+   "part": "P3k",
+   "role": "baseline",
+   "budget": "R12k",
+   "C1": 7.459018166816522,
+   "ci": [
+    7.27068756160561,
+    7.636126638328876
+   ],
+   "n": 3000,
+   "PMabs": 372.9466026297607
+  },
+  "P2_T56_R12k|T6|P3k": {
+   "id": "P2_T56_R12k",
+   "exp": 2,
+   "cell": "T6",
+   "part": "P3k",
+   "role": "baseline",
+   "budget": "R12k",
+   "C1": 9.6895000991005,
+   "ci": [
+    9.342957230485334,
+    10.037146337993667
+   ],
+   "n": 3000,
+   "DEGabs": 34.8822003567618
+  },
+  "P2_T56_R6k|T5|P3k": {
+   "id": "P2_T56_R6k",
+   "exp": 2,
+   "cell": "T5",
+   "part": "P3k",
+   "role": "baseline",
+   "budget": "R6k",
+   "C1": 9.580226413401293,
+   "ci": [
+    9.346985613164122,
+    9.810439551963626
+   ],
+   "n": 3000,
+   "PMabs": 479.00579049357856
+  },
+  "P2_T56_R6k|T6|P3k": {
+   "id": "P2_T56_R6k",
+   "exp": 2,
+   "cell": "T6",
+   "part": "P3k",
+   "role": "baseline",
+   "budget": "R6k",
+   "C1": 12.413541288933887,
+   "ci": [
+    11.98890274999215,
+    12.814624206912184
+   ],
+   "n": 3000,
+   "DEGabs": 44.688748640162
+  },
+  "B4c_R28k|T1|P3k4": {
+   "id": "B4c_R28k",
+   "exp": 4,
+   "cell": "T1",
+   "part": "P3k4",
+   "role": "best",
+   "budget": "R28k",
+   "C1": 2.5017190756212093,
+   "ci": [
+    2.4418540025779034,
+    2.5609394360378257
+   ],
+   "n": 3000
+  },
+  "B4c_R28k|T2|P3k4": {
+   "id": "B4c_R28k",
+   "exp": 4,
+   "cell": "T2",
+   "part": "P3k4",
+   "role": "best",
+   "budget": "R28k",
+   "C1": 7.726362422389315,
+   "ci": [
+    7.620754090653224,
+    7.826527882639358
+   ],
+   "n": 3000
+  },
+  "B4_R6k|T1|P3k4": {
+   "id": "B4_R6k",
+   "exp": 4,
+   "cell": "T1",
+   "part": "P3k4",
+   "role": "runner",
+   "budget": "R6k",
+   "C1": 2.826332767056487,
+   "ci": [
+    2.771813004028478,
+    2.8835169963146354
+   ],
+   "n": 3000
+  },
+  "B4_R6k|T2|P3k4": {
+   "id": "B4_R6k",
+   "exp": 4,
+   "cell": "T2",
+   "part": "P3k4",
+   "role": "runner",
+   "budget": "R6k",
+   "C1": 8.59251500580178,
+   "ci": [
+    8.508934498587324,
+    8.679202438947213
+   ],
+   "n": 3000
+  },
+  "B4n_R6k|T1|P3k4": {
+   "id": "B4n_R6k",
+   "exp": 4,
+   "cell": "T1",
+   "part": "P3k4",
+   "role": "runner",
+   "budget": "R6k",
+   "C1": 2.9109889099500132,
+   "ci": [
+    2.8562865678310208,
+    2.962452473764488
+   ],
+   "n": 3000
+  },
+  "B4n_R6k|T2|P3k4": {
+   "id": "B4n_R6k",
+   "exp": 4,
+   "cell": "T2",
+   "part": "P3k4",
+   "role": "runner",
+   "budget": "R6k",
+   "C1": 8.489973792313736,
+   "ci": [
+    8.399364075522934,
+    8.57729351449433
+   ],
+   "n": 3000
+  },
+  "P4_T1_R28k|T1|P3k4": {
+   "id": "P4_T1_R28k",
+   "exp": 4,
+   "cell": "T1",
+   "part": "P3k4",
+   "role": "baseline",
+   "budget": "R28k",
+   "C1": 2.9061115614485376,
+   "ci": [
+    2.8516405543495567,
+    2.958211657028947
+   ],
+   "n": 3000
+  },
+  "P4_T2_R28k|T2|P3k4": {
+   "id": "P4_T2_R28k",
+   "exp": 4,
+   "cell": "T2",
+   "part": "P3k4",
+   "role": "baseline",
+   "budget": "R28k",
+   "C1": 8.253458675549373,
+   "ci": [
+    8.160347216429107,
+    8.344948419799803
+   ],
+   "n": 3000
+  },
+  "P4_T1_R6k|T1|P3k4": {
+   "id": "P4_T1_R6k",
+   "exp": 4,
+   "cell": "T1",
+   "part": "P3k4",
+   "role": "baseline",
+   "budget": "R6k",
+   "C1": 3.5911676874934977,
+   "ci": [
+    3.5382263292706377,
+    3.6426475189331224
+   ],
+   "n": 3000
+  },
+  "E4_T3tok2_R12k|T3|P3k4": {
+   "id": "E4_T3tok2_R12k",
+   "exp": 4,
+   "cell": "T3",
+   "part": "P3k4",
+   "role": "best",
+   "budget": "R12k",
+   "C1": 4.448696824950569,
+   "ci": [
+    4.358692956596793,
+    4.535888681727415
+   ],
+   "n": 3000
+  },
+  "E4_T3tok2_R6k|T3|P3k4": {
+   "id": "E4_T3tok2_R6k",
+   "exp": 4,
+   "cell": "T3",
+   "part": "P3k4",
+   "role": "runner",
+   "budget": "R6k",
+   "C1": 4.944039325291452,
+   "ci": [
+    4.8498372890034105,
+    5.035413039261968
+   ],
+   "n": 3000
+  },
+  "P4_T3_R12k|T3|P3k4": {
+   "id": "P4_T3_R12k",
+   "exp": 4,
+   "cell": "T3",
+   "part": "P3k4",
+   "role": "baseline",
+   "budget": "R12k",
+   "C1": 5.390657643171058,
+   "ci": [
+    5.300220906402376,
+    5.480313519220674
+   ],
+   "n": 3000
+  },
+  "E4_T4cnn_R28k|T4|P3k4": {
+   "id": "E4_T4cnn_R28k",
+   "exp": 4,
+   "cell": "T4",
+   "part": "P3k4",
+   "role": "best",
+   "budget": "R28k",
+   "C1": 0.6429976931560829,
+   "ci": [
+    0.6258261591316029,
+    0.6596170929148891
+   ],
+   "n": 3000
+  },
+  "E4_T4cnn_R12k|T4|P3k4": {
+   "id": "E4_T4cnn_R12k",
+   "exp": 4,
+   "cell": "T4",
+   "part": "P3k4",
+   "role": "runner",
+   "budget": "R12k",
+   "C1": 0.7803554888384495,
+   "ci": [
+    0.7605071204702547,
+    0.8006019109250074
+   ],
+   "n": 3000
+  },
+  "E4_T4cnn_R6k|T4|P3k4": {
+   "id": "E4_T4cnn_R6k",
+   "exp": 4,
+   "cell": "T4",
+   "part": "P3k4",
+   "role": "runner",
+   "budget": "R6k",
+   "C1": 0.9174228598406036,
+   "ci": [
+    0.894187706707829,
+    0.9407208391018402
+   ],
+   "n": 3000
+  },
+  "P4_T4_R28k|T4|P3k4": {
+   "id": "P4_T4_R28k",
+   "exp": 4,
+   "cell": "T4",
+   "part": "P3k4",
+   "role": "baseline",
+   "budget": "R28k",
+   "C1": 0.8662479619482257,
+   "ci": [
+    0.8474139721430964,
+    0.8860420449095043
+   ],
+   "n": 3000
+  },
+  "P4_T4_R6k|T4|P3k4": {
+   "id": "P4_T4_R6k",
+   "exp": 4,
+   "cell": "T4",
+   "part": "P3k4",
+   "role": "baseline",
+   "budget": "R6k",
+   "C1": 1.3082535509235458,
+   "ci": [
+    1.2793316628398692,
+    1.335665726783527
+   ],
+   "n": 3000
+  },
+  "E4_T56cnn_R6k|T5|P3k4": {
+   "id": "E4_T56cnn_R6k",
+   "exp": 4,
+   "cell": "T5",
+   "part": "P3k4",
+   "role": "best",
+   "budget": "R6k",
+   "C1": 12.282086599940719,
+   "ci": [
+    12.037717966215277,
+    12.513703904452894
+   ],
+   "n": 3000,
+   "PMabs": 614.1016905805499
+  },
+  "E4_T56cnn_R6k|T6|P3k4": {
+   "id": "E4_T56cnn_R6k",
+   "exp": 4,
+   "cell": "T6",
+   "part": "P3k4",
+   "role": "best",
+   "budget": "R6k",
+   "C1": 21.53435574612463,
+   "ci": [
+    21.296937898635125,
+    21.769811406501624
+   ],
+   "n": 3000,
+   "DEGabs": 77.52368068604866
+  },
+  "P4_T56_R6k|T5|P3k4": {
+   "id": "P4_T56_R6k",
+   "exp": 4,
+   "cell": "T5",
+   "part": "P3k4",
+   "role": "baseline",
+   "budget": "R6k",
+   "C1": 13.560426544394396,
+   "ci": [
+    13.339873704873112,
+    13.77577251672519
+   ],
+   "n": 3000,
+   "PMabs": 678.0184130883882
+  },
+  "P4_T56_R6k|T6|P3k4": {
+   "id": "P4_T56_R6k",
+   "exp": 4,
+   "cell": "T6",
+   "part": "P3k4",
+   "role": "baseline",
+   "budget": "R6k",
+   "C1": 22.220652166250098,
+   "ci": [
+    21.991845495221813,
+    22.44886133359012
+   ],
+   "n": 3000,
+   "DEGabs": 79.99434779850036
+  }
+ },
+ "paired": {
+  "BR_R6k|T1|P3k - P2_T1_R6k": {
+   "diff": -0.25501066913783466,
+   "lo": -0.2829262077361458,
+   "hi": -0.2254896149544276
+  },
+  "BR_R6k|T2|P3k - P2_T2_R6k": {
+   "diff": -0.2992651512258443,
+   "lo": -0.3182398310950482,
+   "hi": -0.28039316444343
+  },
+  "BR_R6k|T1|band - P2_T1_R6k": {
+   "diff": -0.8230402347678745,
+   "lo": -0.9029631959906427,
+   "hi": -0.7402595162569249
+  },
+  "BR_R6k|T2|band - P2_T2_R6k": {
+   "diff": -0.9418699142735493,
+   "lo": -0.9887358494106937,
+   "hi": -0.8994755524510784
+  },
+  "BRknn_R6k|T1|P3k - P2_T1_R6k": {
+   "diff": -0.26978917343215697,
+   "lo": -0.29879648999689384,
+   "hi": -0.2403968771868769
+  },
+  "BRknn_R6k|T2|P3k - P2_T2_R6k": {
+   "diff": -0.3793631047220358,
+   "lo": -0.40277007303356455,
+   "hi": -0.3571079904896027
+  },
+  "BRknn_R6k|T1|band - P2_T1_R6k": {
+   "diff": -0.8129209828028388,
+   "lo": -0.89473263562681,
+   "hi": -0.7302489168249009
+  },
+  "BRknn_R6k|T2|band - P2_T2_R6k": {
+   "diff": -0.9308116149217976,
+   "lo": -0.9770718229321376,
+   "hi": -0.8892809418537141
+  },
+  "T3pool_R12k|T3|P3k - P2_T3_R12k": {
+   "diff": -1.0829977482347923,
+   "lo": -1.1052182698854671,
+   "hi": -1.0604793559572967
+  },
+  "T3tok2_R12k|T3|P3k - P2_T3_R12k": {
+   "diff": -1.0140412326047197,
+   "lo": -1.040401369768166,
+   "hi": -0.9879877896491536
+  },
+  "T3pool_R6k|T3|P3k - P2_T3_R6k": {
+   "diff": -1.5773990280662336,
+   "lo": -1.6075085037443506,
+   "hi": -1.5487040998159844
+  },
+  "T4cnn_R12k|T4|P3k - P2_T4_R12k": {
+   "diff": -0.3643759246792154,
+   "lo": -0.374995840499428,
+   "hi": -0.35361569497407025
+  },
+  "T4cnn_R6k|T4|P3k - P2_T4_R6k": {
+   "diff": -0.5791303383965077,
+   "lo": -0.5932568973390037,
+   "hi": -0.5641297666901268
+  },
+  "T56cnn_R12k|T5|P3k - P2_T56_R12k": {
+   "diff": -5.032422937776526,
+   "lo": -5.19228345234106,
+   "hi": -4.873158184031514
+  },
+  "T56cnn_R12k|T6|P3k - P2_T56_R12k": {
+   "diff": -4.053362567918351,
+   "lo": -4.343206192002691,
+   "hi": -3.7319803794617856
+  },
+  "T56cnn_R6k|T5|P3k - P2_T56_R6k": {
+   "diff": -5.9605799166519615,
+   "lo": -6.149559740027604,
+   "hi": -5.747548369904171
+  },
+  "T56cnn_R6k|T6|P3k - P2_T56_R6k": {
+   "diff": -4.882388152065646,
+   "lo": -5.265313837645497,
+   "hi": -4.5071256638828165
+  },
+  "T6pool3_R6k|T6|P3k - P2_T56_R6k": {
+   "diff": -5.10917689623019,
+   "lo": -5.482056567045308,
+   "hi": -4.753483567273702
+  },
+  "B4c_R28k|T1|P3k4 - P4_T1_R28k": {
+   "diff": -0.40439248582732834,
+   "lo": -0.4267363248749197,
+   "hi": -0.383260620498829
+  },
+  "B4c_R28k|T2|P3k4 - P4_T2_R28k": {
+   "diff": -0.5270962531600587,
+   "lo": -0.5570420853590708,
+   "hi": -0.4994525255077659
+  },
+  "B4_R6k|T1|P3k4 - P4_T1_R6k": {
+   "diff": -0.7648349204370103,
+   "lo": -0.798837022427207,
+   "hi": -0.7268069658930552
+  },
+  "B4n_R6k|T1|P3k4 - P4_T1_R6k": {
+   "diff": -0.6801787775434841,
+   "lo": -0.7110173861474621,
+   "hi": -0.6478677756075535
+  },
+  "E4_T3tok2_R12k|T3|P3k4 - P4_T3_R12k": {
+   "diff": -0.9419608182204886,
+   "lo": -0.9705163763017224,
+   "hi": -0.9123734826399823
+  },
+  "E4_T4cnn_R28k|T4|P3k4 - P4_T4_R28k": {
+   "diff": -0.22325026879214288,
+   "lo": -0.23332969941803908,
+   "hi": -0.21336664609294043
+  },
+  "E4_T4cnn_R6k|T4|P3k4 - P4_T4_R6k": {
+   "diff": -0.39083069108294227,
+   "lo": -0.406002520279621,
+   "hi": -0.37589414894387907
+  },
+  "E4_T56cnn_R6k|T5|P3k4 - P4_T56_R6k": {
+   "diff": -1.2783399444536783,
+   "lo": -1.4344895684676229,
+   "hi": -1.1319742820795542
+  },
+  "E4_T56cnn_R6k|T6|P3k4 - P4_T56_R6k": {
+   "diff": -0.6862964201254707,
+   "lo": -0.941915991526225,
+   "hi": -0.4207307500166126
+  }
+ },
+ "paper": {
+  "2": {
+   "T1": 4.1,
+   "T2": 8.1,
+   "T3": 4.0,
+   "T4": 0.9,
+   "T5": 4.9,
+   "T6": 7.3
+  },
+  "4": {
+   "T1": 2.6,
+   "T2": 7.6,
+   "T3": 3.9,
+   "T4": 0.8,
+   "T5": 15.4,
+   "T6": 24.2
+  }
+ },
+ "time": "2026-12-06 00:13:06",
+ "frozen": {
+  "entries": [
+   {
+    "id": "BR_R6k",
+    "exp": 2,
+    "cells": [
+     "T1",
+     "T2"
+    ],
+    "role": "best",
+    "budget": "R6k",
+    "kind": "bridge",
+    "spec": {
+     "tag": "BR",
+     "runs": [
+      "W_s0",
+      "L1_s0"
+     ],
+     "heads": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "knn": null
+    },
+    "desc": "bridge BR (2 physics × 8 heads)"
+   },
+   {
+    "id": "BRknn_R6k",
+    "exp": 2,
+    "cells": [
+     "T1",
+     "T2"
+    ],
+    "role": "runner",
+    "budget": "R6k",
+    "kind": "bridge",
+    "spec": {
+     "tag": "BR",
+     "runs": [
+      "W_s0",
+      "L1_s0"
+     ],
+     "heads": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "knn": "knn/knn2_R6k_BR.json"
+    },
+    "desc": "bridge BR (2 physics × 8 heads) + k-NN"
+   },
+   {
+    "id": "P2_T1_R6k",
+    "exp": 2,
+    "cells": [
+     "T1"
+    ],
+    "role": "baseline",
+    "budget": "R6k",
+    "kind": "paper",
+    "spec": {
+     "task": "T1",
+     "names": [
+      "P2_T1_R6k_s0",
+      "P2_T1_R6k_s1",
+      "P2_T1_R6k_s2"
+     ]
+    },
+    "desc": "paper network ×3"
+   },
+   {
+    "id": "P2_T2_R6k",
+    "exp": 2,
+    "cells": [
+     "T2"
+    ],
+    "role": "baseline",
+    "budget": "R6k",
+    "kind": "paper",
+    "spec": {
+     "task": "T2",
+     "names": [
+      "P2_T2_R6k_s0",
+      "P2_T2_R6k_s1",
+      "P2_T2_R6k_s2"
+     ]
+    },
+    "desc": "paper network ×3"
+   },
+   {
+    "id": "T3pool_R12k",
+    "exp": 2,
+    "cells": [
+     "T3"
+    ],
+    "role": "best",
+    "budget": "R12k",
+    "kind": "pool",
+    "spec": {
+     "parts": [
+      {
+       "kind": "tasks",
+       "task": "T3",
+       "names": [
+        "E2_T3_R12k_tok2_h0",
+        "E2_T3_R12k_tok2_h1",
+        "E2_T3_R12k_tok2_h2",
+        "E2_T3_R12k_tok2_h3"
+       ]
+      },
+      {
+       "kind": "tasks",
+       "task": "T3",
+       "names": [
+        "E2_T3_R12k_base_h0",
+        "E2_T3_R12k_base_h1",
+        "E2_T3_R12k_base_h2",
+        "E2_T3_R12k_base_h3"
+       ]
+      }
+     ]
+    },
+    "desc": "pool: E2_T3_R12k_tok2 ×4 + E2_T3_R12k_base ×4"
+   },
+   {
+    "id": "T3tok2_R12k",
+    "exp": 2,
+    "cells": [
+     "T3"
+    ],
+    "role": "runner",
+    "budget": "R12k",
+    "kind": "tasks",
+    "spec": {
+     "task": "T3",
+     "names": [
+      "E2_T3_R12k_tok2_h0",
+      "E2_T3_R12k_tok2_h1",
+      "E2_T3_R12k_tok2_h2",
+      "E2_T3_R12k_tok2_h3"
+     ]
+    },
+    "desc": "E2_T3_R12k_tok2 ×4"
+   },
+   {
+    "id": "T3pool_R6k",
+    "exp": 2,
+    "cells": [
+     "T3"
+    ],
+    "role": "runner",
+    "budget": "R6k",
+    "kind": "pool",
+    "spec": {
+     "parts": [
+      {
+       "kind": "tasks",
+       "task": "T3",
+       "names": [
+        "E2_T3_R6k_tok2_h0",
+        "E2_T3_R6k_tok2_h1"
+       ]
+      },
+      {
+       "kind": "tasks",
+       "task": "T3",
+       "names": [
+        "E2_T3_R6k_base_h0",
+        "E2_T3_R6k_base_h1",
+        "E2_T3_R6k_base_h2",
+        "E2_T3_R6k_base_h3"
+       ]
+      }
+     ]
+    },
+    "desc": "pool: E2_T3_R6k_tok2 ×2 + E2_T3_R6k_base ×4"
+   },
+   {
+    "id": "P2_T3_R12k",
+    "exp": 2,
+    "cells": [
+     "T3"
+    ],
+    "role": "baseline",
+    "budget": "R12k",
+    "kind": "paper",
+    "spec": {
+     "task": "T3",
+     "names": [
+      "P2_T3_R12k_s0",
+      "P2_T3_R12k_s1",
+      "P2_T3_R12k_s2"
+     ]
+    },
+    "desc": "paper network ×3"
+   },
+   {
+    "id": "P2_T3_R6k",
+    "exp": 2,
+    "cells": [
+     "T3"
+    ],
+    "role": "baseline",
+    "budget": "R6k",
+    "kind": "paper",
+    "spec": {
+     "task": "T3",
+     "names": [
+      "P2_T3_R6k_s0"
+     ]
+    },
+    "desc": "paper network ×1"
+   },
+   {
+    "id": "T4cnn_R12k",
+    "exp": 2,
+    "cells": [
+     "T4"
+    ],
+    "role": "best",
+    "budget": "R12k",
+    "kind": "tasks",
+    "spec": {
+     "task": "T4",
+     "names": [
+      "E2_T4_R12k_cnn_h0",
+      "E2_T4_R12k_cnn_h1"
+     ]
+    },
+    "desc": "E2_T4_R12k_cnn ×2"
+   },
+   {
+    "id": "T4cnn_R6k",
+    "exp": 2,
+    "cells": [
+     "T4"
+    ],
+    "role": "runner",
+    "budget": "R6k",
+    "kind": "tasks",
+    "spec": {
+     "task": "T4",
+     "names": [
+      "E2_T4_R6k_cnn_h0",
+      "E2_T4_R6k_cnn_h1"
+     ]
+    },
+    "desc": "E2_T4_R6k_cnn ×2"
+   },
+   {
+    "id": "P2_T4_R12k",
+    "exp": 2,
+    "cells": [
+     "T4"
+    ],
+    "role": "baseline",
+    "budget": "R12k",
+    "kind": "paper",
+    "spec": {
+     "task": "T4",
+     "names": [
+      "P2_T4_R12k_s0",
+      "P2_T4_R12k_s1",
+      "P2_T4_R12k_s2"
+     ]
+    },
+    "desc": "paper network ×3"
+   },
+   {
+    "id": "P2_T4_R6k",
+    "exp": 2,
+    "cells": [
+     "T4"
+    ],
+    "role": "baseline",
+    "budget": "R6k",
+    "kind": "paper",
+    "spec": {
+     "task": "T4",
+     "names": [
+      "P2_T4_R6k_s0"
+     ]
+    },
+    "desc": "paper network ×1"
+   },
+   {
+    "id": "T56cnn_R12k",
+    "exp": 2,
+    "cells": [
+     "T5",
+     "T6"
+    ],
+    "role": "best",
+    "budget": "R12k",
+    "kind": "tasks",
+    "spec": {
+     "task": "T56",
+     "names": [
+      "E2_T56_R12k_cnn_h0",
+      "E2_T56_R12k_cnn_h1"
+     ]
+    },
+    "desc": "E2_T56_R12k_cnn ×2",
+    "readout": "diff"
+   },
+   {
+    "id": "T56cnn_R6k",
+    "exp": 2,
+    "cells": [
+     "T5",
+     "T6"
+    ],
+    "role": "runner",
+    "budget": "R6k",
+    "kind": "tasks",
+    "spec": {
+     "task": "T56",
+     "names": [
+      "E2_T56_R6k_cnn_h0",
+      "E2_T56_R6k_cnn_h1"
+     ]
+    },
+    "desc": "E2_T56_R6k_cnn ×2",
+    "readout": "diff"
+   },
+   {
+    "id": "T6pool3_R6k",
+    "exp": 2,
+    "cells": [
+     "T6"
+    ],
+    "role": "runner",
+    "budget": "R6k",
+    "kind": "pool",
+    "spec": {
+     "parts": [
+      {
+       "kind": "tasks",
+       "task": "T56",
+       "names": [
+        "E2_T56_R6k_cnn_h0",
+        "E2_T56_R6k_cnn_h1"
+       ]
+      },
+      {
+       "kind": "tasks",
+       "task": "T56",
+       "names": [
+        "E2_T56_R6k_row2_h0",
+        "E2_T56_R6k_row2_h1"
+       ]
+      },
+      {
+       "kind": "tasks",
+       "task": "T56",
+       "names": [
+        "E2_T56_R6k_c1_h0",
+        "E2_T56_R6k_c1_h1"
+       ]
+      }
+     ]
+    },
+    "desc": "pool: E2_T56_R6k_cnn ×2 + E2_T56_R6k_row2 ×2 + E2_T56_R6k_c1 ×2",
+    "readout": "diff"
+   },
+   {
+    "id": "P2_T56_R12k",
+    "exp": 2,
+    "cells": [
+     "T5",
+     "T6"
+    ],
+    "role": "baseline",
+    "budget": "R12k",
+    "kind": "paper",
+    "spec": {
+     "task": "T56",
+     "names": [
+      "P2_T56_R12k_s0",
+      "P2_T56_R12k_s1",
+      "P2_T56_R12k_s2"
+     ]
+    },
+    "desc": "paper network ×3",
+    "readout": "diff"
+   },
+   {
+    "id": "P2_T56_R6k",
+    "exp": 2,
+    "cells": [
+     "T5",
+     "T6"
+    ],
+    "role": "baseline",
+    "budget": "R6k",
+    "kind": "paper",
+    "spec": {
+     "task": "T56",
+     "names": [
+      "P2_T56_R6k_s0"
+     ]
+    },
+    "desc": "paper network ×1",
+    "readout": "diff"
+   },
+   {
+    "id": "B4c_R28k",
+    "exp": 4,
+    "cells": [
+     "T1",
+     "T2"
+    ],
+    "role": "best",
+    "budget": "R28k",
+    "kind": "bridge",
+    "spec": {
+     "tag": "B4c",
+     "runs": [
+      "none"
+     ],
+     "heads": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "knn": null
+    },
+    "desc": "bridge B4c (1 physics × 8 heads)"
+   },
+   {
+    "id": "B4_R6k",
+    "exp": 4,
+    "cells": [
+     "T1",
+     "T2"
+    ],
+    "role": "runner",
+    "budget": "R6k",
+    "kind": "bridge",
+    "spec": {
+     "tag": "B4",
+     "runs": [
+      "P4a"
+     ],
+     "heads": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "knn": null
+    },
+    "desc": "bridge B4 (1 physics × 8 heads)"
+   },
+   {
+    "id": "B4n_R6k",
+    "exp": 4,
+    "cells": [
+     "T1",
+     "T2"
+    ],
+    "role": "runner",
+    "budget": "R6k",
+    "kind": "bridge",
+    "spec": {
+     "tag": "B4n",
+     "runs": [
+      "none"
+     ],
+     "heads": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "knn": null
+    },
+    "desc": "bridge B4n (1 physics × 4 heads)"
+   },
+   {
+    "id": "P4_T1_R28k",
+    "exp": 4,
+    "cells": [
+     "T1"
+    ],
+    "role": "baseline",
+    "budget": "R28k",
+    "kind": "paper",
+    "spec": {
+     "task": "T1",
+     "names": [
+      "P4_T1_R28k_s0",
+      "P4_T1_R28k_s1",
+      "P4_T1_R28k_s2"
+     ]
+    },
+    "desc": "paper network ×3"
+   },
+   {
+    "id": "P4_T2_R28k",
+    "exp": 4,
+    "cells": [
+     "T2"
+    ],
+    "role": "baseline",
+    "budget": "R28k",
+    "kind": "paper",
+    "spec": {
+     "task": "T2",
+     "names": [
+      "P4_T2_R28k_s0",
+      "P4_T2_R28k_s1",
+      "P4_T2_R28k_s2"
+     ]
+    },
+    "desc": "paper network ×3"
+   },
+   {
+    "id": "P4_T1_R6k",
+    "exp": 4,
+    "cells": [
+     "T1"
+    ],
+    "role": "baseline",
+    "budget": "R6k",
+    "kind": "paper",
+    "spec": {
+     "task": "T1",
+     "names": [
+      "P4_T1_R6k_s0"
+     ]
+    },
+    "desc": "paper network ×1"
+   },
+   {
+    "id": "E4_T3tok2_R12k",
+    "exp": 4,
+    "cells": [
+     "T3"
+    ],
+    "role": "best",
+    "budget": "R12k",
+    "kind": "tasks",
+    "spec": {
+     "task": "T3",
+     "names": [
+      "E4_T3_R12k_tok2_h0",
+      "E4_T3_R12k_tok2_h1",
+      "E4_T3_R12k_tok2_h2",
+      "E4_T3_R12k_tok2_h3"
+     ]
+    },
+    "desc": "E4_T3_R12k_tok2 ×4"
+   },
+   {
+    "id": "E4_T3tok2_R6k",
+    "exp": 4,
+    "cells": [
+     "T3"
+    ],
+    "role": "runner",
+    "budget": "R6k",
+    "kind": "tasks",
+    "spec": {
+     "task": "T3",
+     "names": [
+      "E4_T3_R6k_tok2_h0",
+      "E4_T3_R6k_tok2_h1"
+     ]
+    },
+    "desc": "E4_T3_R6k_tok2 ×2"
+   },
+   {
+    "id": "P4_T3_R12k",
+    "exp": 4,
+    "cells": [
+     "T3"
+    ],
+    "role": "baseline",
+    "budget": "R12k",
+    "kind": "paper",
+    "spec": {
+     "task": "T3",
+     "names": [
+      "P4_T3_R12k_s0",
+      "P4_T3_R12k_s1",
+      "P4_T3_R12k_s2"
+     ]
+    },
+    "desc": "paper network ×3"
+   },
+   {
+    "id": "E4_T4cnn_R28k",
+    "exp": 4,
+    "cells": [
+     "T4"
+    ],
+    "role": "best",
+    "budget": "R28k",
+    "kind": "tasks",
+    "spec": {
+     "task": "T4",
+     "names": [
+      "E4_T4_R28k_cnn_h0",
+      "E4_T4_R28k_cnn_h1"
+     ]
+    },
+    "desc": "E4_T4_R28k_cnn ×2"
+   },
+   {
+    "id": "E4_T4cnn_R12k",
+    "exp": 4,
+    "cells": [
+     "T4"
+    ],
+    "role": "runner",
+    "budget": "R12k",
+    "kind": "tasks",
+    "spec": {
+     "task": "T4",
+     "names": [
+      "E4_T4_R12k_cnn_h0",
+      "E4_T4_R12k_cnn_h1"
+     ]
+    },
+    "desc": "E4_T4_R12k_cnn ×2"
+   },
+   {
+    "id": "E4_T4cnn_R6k",
+    "exp": 4,
+    "cells": [
+     "T4"
+    ],
+    "role": "runner",
+    "budget": "R6k",
+    "kind": "tasks",
+    "spec": {
+     "task": "T4",
+     "names": [
+      "E4_T4_R6k_cnn_h0",
+      "E4_T4_R6k_cnn_h1"
+     ]
+    },
+    "desc": "E4_T4_R6k_cnn ×2"
+   },
+   {
+    "id": "P4_T4_R28k",
+    "exp": 4,
+    "cells": [
+     "T4"
+    ],
+    "role": "baseline",
+    "budget": "R28k",
+    "kind": "paper",
+    "spec": {
+     "task": "T4",
+     "names": [
+      "P4_T4_R28k_s0",
+      "P4_T4_R28k_s1",
+      "P4_T4_R28k_s2"
+     ]
+    },
+    "desc": "paper network ×3"
+   },
+   {
+    "id": "P4_T4_R6k",
+    "exp": 4,
+    "cells": [
+     "T4"
+    ],
+    "role": "baseline",
+    "budget": "R6k",
+    "kind": "paper",
+    "spec": {
+     "task": "T4",
+     "names": [
+      "P4_T4_R6k_s0"
+     ]
+    },
+    "desc": "paper network ×1"
+   },
+   {
+    "id": "E4_T56cnn_R6k",
+    "exp": 4,
+    "cells": [
+     "T5",
+     "T6"
+    ],
+    "role": "best",
+    "budget": "R6k",
+    "kind": "tasks",
+    "spec": {
+     "task": "T56",
+     "names": [
+      "E4_T56_R6k_cnn_h0",
+      "E4_T56_R6k_cnn_h1",
+      "E4_T56_R6k_cnn_h2",
+      "E4_T56_R6k_cnn_h3"
+     ]
+    },
+    "desc": "E4_T56_R6k_cnn ×4",
+    "readout": "diff"
+   },
+   {
+    "id": "P4_T56_R6k",
+    "exp": 4,
+    "cells": [
+     "T5",
+     "T6"
+    ],
+    "role": "baseline",
+    "budget": "R6k",
+    "kind": "paper",
+    "spec": {
+     "task": "T56",
+     "names": [
+      "P4_T56_R6k_s0",
+      "P4_T56_R6k_s1",
+      "P4_T56_R6k_s2"
+     ]
+    },
+    "desc": "paper network ×3",
+    "readout": "diff"
+   }
+  ]
+ }
+}

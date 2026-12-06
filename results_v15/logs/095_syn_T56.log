@@ -1,0 +1,13 @@
+
+===== 2026-12-06 00:50:10 try 1: python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T56 --arch cnn --tag cnnsyn --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1 --syn C:/Users/areeb/ml4sci_data/v15_cache/synbank_s2b.npz --wsyn 1.0"
+
+##### src/v15_tasks.py --exp 2 --task T56 --arch cnn --tag cnnsyn --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1 --syn C:/Users/areeb/ml4sci_data/v15_cache/synbank_s2b.npz --wsyn 1.0
+[T56 exp2 R6k] train 5978, val 1000, arch cnn, loss c1
+  [E2_T56_R6k_cnnsyn x2] step 0 val [6.9287, 6.9287] | 0.0 min
+  [E2_T56_R6k_cnnsyn x2] step 5000 val [1.9683, 1.9837] | 4.3 min
+  [E2_T56_R6k_cnnsyn x2] step 10000 val [1.887, 1.9075] | 8.5 min
+  [E2_T56_R6k_cnnsyn x2] step 15000 val [1.8811, 1.8996] | 12.7 min
+[E2_T56_R6k_cnnsyn_h0] VAL1k {'T5': 3.935959538239622, 'T6_diff': 7.848777930739945, 'T6_abs': 8.982251283298535, 'readout': 'diff', 'T6': 7.848777930739945} at step 10250 | vmap x2, 12.8 min total
+[E2_T56_R6k_cnnsyn_h1] VAL1k {'T5': 3.8964172667329775, 'T6_diff': 7.935686404581601, 'T6_abs': 8.957136977144685, 'readout': 'diff', 'T6': 7.935686404581601} at step 9000 | vmap x2, 12.8 min total
+[E2_T56_R6k_cnnsyn ens2] VAL1k {'T5': 3.832094586969561, 'T6_diff': 7.718005475199419, 'T6_abs': 8.330056827951287, 'readout': 'diff', 'T6': 7.718005475199419}
+##### rc=0 in 12.8 min

@@ -1,0 +1,73 @@
+
+===== 2026-12-05 16:18:18 try 1: python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T3 --tag base" "src/v15_tasks.py --exp 2 --task T4 --tag base" "src/v15_tasks.py --exp 2 --task T56 --tag base"
+
+##### src/v15_tasks.py --exp 2 --task T3 --tag base
+[T3 exp2 R6k] train 5978, val 1000, arch mlp, loss rmse
+  [E2_T3_R6k_base_h0] step 0 val {'C1': 9.424704313278198} | 0.0 min
+  [E2_T3_R6k_base_h0] step 5000 val {'C1': 5.003547668457031} | 0.4 min
+  [E2_T3_R6k_base_h0] step 10000 val {'C1': 5.003673210740089} | 0.9 min
+[E2_T3_R6k_base_h0] VAL1k {'C1': 4.979464411735535} at step 6000 | 1.1 min
+  [E2_T3_R6k_base_h1] step 0 val {'C1': 9.424704313278198} | 0.0 min
+  [E2_T3_R6k_base_h1] step 5000 val {'C1': 5.036171153187752} | 0.5 min
+  [E2_T3_R6k_base_h1] step 10000 val {'C1': 5.023467540740967} | 0.9 min
+[E2_T3_R6k_base_h1] VAL1k {'C1': 5.00386469066143} at step 4500 | 1.0 min
+  [E2_T3_R6k_base_h2] step 0 val {'C1': 9.424704313278198} | 0.0 min
+  [E2_T3_R6k_base_h2] step 5000 val {'C1': 4.996422678232193} | 0.5 min
+  [E2_T3_R6k_base_h2] step 10000 val {'C1': 5.018840357661247} | 0.9 min
+[E2_T3_R6k_base_h2] VAL1k {'C1': 4.996422678232193} at step 5000 | 1.0 min
+  [E2_T3_R6k_base_h3] step 0 val {'C1': 9.424704313278198} | 0.0 min
+  [E2_T3_R6k_base_h3] step 5000 val {'C1': 5.00512421131134} | 0.5 min
+  [E2_T3_R6k_base_h3] step 10000 val {'C1': 5.004086717963219} | 0.9 min
+[E2_T3_R6k_base_h3] VAL1k {'C1': 4.979089647531509} at step 7000 | 1.2 min
+[E2_T3_R6k_base ens4] VAL1k {'C1': 4.5762039721012115}
+##### rc=0 in 4.3 min
+
+##### src/v15_tasks.py --exp 2 --task T4 --tag base
+[T4 exp2 R6k] train 5978, val 1000, arch mlp, loss rmse
+  [E2_T4_R6k_base_h0] step 0 val {'C1': 5.857878477756216} | 0.0 min
+  [E2_T4_R6k_base_h0] step 5000 val {'C1': 1.5953994077988376} | 0.4 min
+  [E2_T4_R6k_base_h0] step 10000 val {'C1': 1.5813385282453474} | 0.8 min
+  [E2_T4_R6k_base_h0] step 15000 val {'C1': 1.5821237496044334} | 1.1 min
+  [E2_T4_R6k_base_h0] step 20000 val {'C1': 1.5831837017030237} | 1.5 min
+[E2_T4_R6k_base_h0] VAL1k {'C1': 1.5746056904039756} at step 14750 | 1.5 min
+  [E2_T4_R6k_base_h1] step 0 val {'C1': 5.857878477756216} | 0.0 min
+  [E2_T4_R6k_base_h1] step 5000 val {'C1': 1.5960844381186174} | 0.4 min
+[E2_T4_R6k_base_h1] VAL1k {'C1': 1.5703433563000875} at step 3000 | 0.7 min
+  [E2_T4_R6k_base_h2] step 0 val {'C1': 5.857878477756216} | 0.0 min
+  [E2_T4_R6k_base_h2] step 5000 val {'C1': 1.5856383130687552} | 0.4 min
+  [E2_T4_R6k_base_h2] step 10000 val {'C1': 1.582103849591109} | 0.7 min
+  [E2_T4_R6k_base_h2] step 15000 val {'C1': 1.5767590376791039} | 1.1 min
+[E2_T4_R6k_base_h2] VAL1k {'C1': 1.5668875255139794} at step 13250 | 1.4 min
+  [E2_T4_R6k_base_h3] step 0 val {'C1': 5.857878477756216} | 0.0 min
+  [E2_T4_R6k_base_h3] step 5000 val {'C1': 1.598667017625587} | 0.4 min
+  [E2_T4_R6k_base_h3] step 10000 val {'C1': 1.5908135602838935} | 0.7 min
+  [E2_T4_R6k_base_h3] step 15000 val {'C1': 1.5894667163265452} | 1.1 min
+[E2_T4_R6k_base_h3] VAL1k {'C1': 1.5680999061868521} at step 12250 | 1.3 min
+[E2_T4_R6k_base ens4] VAL1k {'C1': 1.377383015296021}
+##### rc=0 in 5.1 min
+
+##### src/v15_tasks.py --exp 2 --task T56 --tag base
+[T56 exp2 R6k] train 5978, val 1000, arch mlp, loss rmse
+  [E2_T56_R6k_base_h0] step 0 val {'T5': 16.96410164354636, 'T6_diff': 25.394061777531945, 'T6_abs': 25.30652883245987, 'readout': 'abs', 'T6': 25.30652883245987} | 0.0 min
+  [E2_T56_R6k_base_h0] step 5000 val {'T5': 7.429345089083188, 'T6_diff': 9.823687991444462, 'T6_abs': 10.39038405797148, 'readout': 'diff', 'T6': 9.823687991444462} | 0.4 min
+  [E2_T56_R6k_base_h0] step 10000 val {'T5': 7.219141538307744, 'T6_diff': 9.496894844871463, 'T6_abs': 9.935939973485713, 'readout': 'diff', 'T6': 9.496894844871463} | 0.8 min
+[E2_T56_R6k_base_h0] VAL1k {'T5': 7.177625680774812, 'T6_diff': 9.349387128609413, 'T6_abs': 9.950442840895558, 'readout': 'diff', 'T6': 9.349387128609413} at step 6500 | 1.0 min
+  [E2_T56_R6k_base_h1] step 0 val {'T5': 16.96410164354636, 'T6_diff': 25.394061777531945, 'T6_abs': 25.30652883245987, 'readout': 'abs', 'T6': 25.30652883245987} | 0.0 min
+  [E2_T56_R6k_base_h1] step 5000 val {'T5': 7.393578325614872, 'T6_diff': 9.244124142297073, 'T6_abs': 9.888942569551428, 'readout': 'diff', 'T6': 9.244124142297073} | 0.4 min
+  [E2_T56_R6k_base_h1] step 10000 val {'T5': 7.271015388646106, 'T6_diff': 9.450352818706664, 'T6_abs': 10.238886532190278, 'readout': 'diff', 'T6': 9.450352818706664} | 0.8 min
+[E2_T56_R6k_base_h1] VAL1k {'T5': 7.348815571976433, 'T6_diff': 9.161254795812834, 'T6_abs': 9.964494389920828, 'readout': 'diff', 'T6': 9.161254795812834} at step 6500 | 1.0 min
+  [E2_T56_R6k_base_h2] step 0 val {'T5': 16.96410164354636, 'T6_diff': 25.394061777531945, 'T6_abs': 25.30652883245987, 'readout': 'abs', 'T6': 25.30652883245987} | 0.0 min
+  [E2_T56_R6k_base_h2] step 5000 val {'T5': 7.343434422772637, 'T6_diff': 9.353707015436518, 'T6_abs': 9.949392055539581, 'readout': 'diff', 'T6': 9.353707015436518} | 0.4 min
+  [E2_T56_R6k_base_h2] step 10000 val {'T5': 7.119564350661264, 'T6_diff': 9.542523594081237, 'T6_abs': 10.067826684748097, 'readout': 'diff', 'T6': 9.542523594081237} | 0.8 min
+  [E2_T56_R6k_base_h2] step 15000 val {'T5': 7.017350325086842, 'T6_diff': 9.413763628269209, 'T6_abs': 10.069634370256681, 'readout': 'diff', 'T6': 9.413763628269209} | 1.2 min
+  [E2_T56_R6k_base_h2] step 20000 val {'T5': 6.9023555349526395, 'T6_diff': 9.425907811287452, 'T6_abs': 10.137390807464577, 'readout': 'diff', 'T6': 9.425907811287452} | 1.5 min
+  [E2_T56_R6k_base_h2] step 25000 val {'T5': 6.898512667268619, 'T6_diff': 9.447946404393567, 'T6_abs': 10.091566460926478, 'readout': 'diff', 'T6': 9.447946404393567} | 1.9 min
+[E2_T56_R6k_base_h2] VAL1k {'T5': 6.890758310588492, 'T6_diff': 9.434734052114173, 'T6_abs': 10.046882122188087, 'readout': 'diff', 'T6': 9.434734052114173} at step 21250 | 2.1 min
+  [E2_T56_R6k_base_h3] step 0 val {'T5': 16.96410164354636, 'T6_diff': 25.394061777531945, 'T6_abs': 25.30652883245987, 'readout': 'abs', 'T6': 25.30652883245987} | 0.0 min
+  [E2_T56_R6k_base_h3] step 5000 val {'T5': 7.273143053241782, 'T6_diff': 9.274214775259203, 'T6_abs': 10.135410381230422, 'readout': 'diff', 'T6': 9.274214775259203} | 0.4 min
+  [E2_T56_R6k_base_h3] step 10000 val {'T5': 7.19511378104116, 'T6_diff': 9.405342075227583, 'T6_abs': 10.14529517530947, 'readout': 'diff', 'T6': 9.405342075227583} | 0.8 min
+  [E2_T56_R6k_base_h3] step 15000 val {'T5': 7.085414574659353, 'T6_diff': 9.210503751815596, 'T6_abs': 9.967712605710396, 'readout': 'diff', 'T6': 9.210503751815596} | 1.1 min
+  [E2_T56_R6k_base_h3] step 20000 val {'T5': 7.09182939408336, 'T6_diff': 9.191855188080348, 'T6_abs': 9.999337244992187, 'readout': 'diff', 'T6': 9.191855188080348} | 1.5 min
+[E2_T56_R6k_base_h3] VAL1k {'T5': 7.071191667659353, 'T6_diff': 9.133492497324728, 'T6_abs': 9.991447366283921, 'readout': 'diff', 'T6': 9.133492497324728} at step 17500 | 1.8 min
+[E2_T56_R6k_base ens4] VAL1k {'T5': 6.0114190573334145, 'T6_diff': 8.307247832799733, 'T6_abs': 9.18795836817977, 'readout': 'diff', 'T6': 8.307247832799733}
+##### rc=0 in 5.9 min

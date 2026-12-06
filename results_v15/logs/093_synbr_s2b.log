@@ -1,0 +1,6 @@
+
+===== 2026-12-06 00:26:23 try 1: python src/v15_synbr.py --exp 2 --src s2a --out s2b --budget R6k --tag BR --run L1_s0
+2000/6000
+4000/6000
+6000/6000
+done: 6000 cases; bridge correction RMS spec 0.0182 map 0.0377

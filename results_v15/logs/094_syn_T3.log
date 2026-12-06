@@ -1,0 +1,12 @@
+
+===== 2026-12-06 00:26:31 try 1: python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T3 --arch tok2 --tag tok2syn --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1 --syn C:/Users/areeb/ml4sci_data/v15_cache/synbank_s2b.npz --wsyn 1.0"
+
+##### src/v15_tasks.py --exp 2 --task T3 --arch tok2 --tag tok2syn --loss c1 --lr 3e-4 --warm 500 --steps 15000 --vmap 1 --heads 0 1 --syn C:/Users/areeb/ml4sci_data/v15_cache/synbank_s2b.npz --wsyn 1.0
+[T3 exp2 R6k] train 5978, val 1000, arch tok2, loss c1
+  [E2_T3_R6k_tok2syn x2] step 0 val [9.4247, 9.4247] | 0.1 min
+  [E2_T3_R6k_tok2syn x2] step 5000 val [4.9545, 4.9138] | 4.2 min
+  [E2_T3_R6k_tok2syn x2] step 10000 val [4.9187, 4.8661] | 8.2 min
+[E2_T3_R6k_tok2syn_h0] VAL1k {'C1': 4.890252277255058} at step 8250 | vmap x2, 12.1 min total
+[E2_T3_R6k_tok2syn_h1] VAL1k {'C1': 4.844903200864792} at step 8000 | vmap x2, 12.1 min total
+[E2_T3_R6k_tok2syn ens2] VAL1k {'C1': 4.506757482886314}
+##### rc=0 in 12.1 min

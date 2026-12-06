@@ -1,0 +1,6 @@
+
+===== 2026-12-05 18:14:17 try 1: python src/v15_paper.py --exp 2 --task T4 --budget R12k --seeds 0 1 2
+[P2_T4_R12k_s0] best epoch 339 of 365, es mse 2.040e-04, 2.0 min | VAL1k {'C1': 1.32810128263996}
+[P2_T4_R12k_s1] best epoch 294 of 320, es mse 1.811e-04, 1.7 min | VAL1k {'C1': 1.249048843633052}
+[P2_T4_R12k_s2] best epoch 391 of 400, es mse 1.823e-04, 2.1 min | VAL1k {'C1': 1.21866177777338}
+[P2_T4_R12k ens3] VAL1k {'C1': 1.159658186874244}

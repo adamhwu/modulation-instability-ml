@@ -1,0 +1,16 @@
+
+===== 2026-12-05 21:36:32 try 1: python src/v15_multi.py "src/v15_paper.py --exp 2 --task T1 --budget R6k --seeds 0 1 2" "src/v15_paper.py --exp 2 --task T2 --budget R6k --seeds 0 1 2"
+
+##### src/v15_paper.py --exp 2 --task T1 --budget R6k --seeds 0 1 2
+[P2_T1_R6k_s0] best epoch 126 of 152, es mse 1.622e-03, 0.1 min | VAL1k {'C1': 3.8243968640453048}
+[P2_T1_R6k_s1] best epoch 125 of 151, es mse 1.620e-03, 0.1 min | VAL1k {'C1': 3.82113381052031}
+[P2_T1_R6k_s2] best epoch 141 of 167, es mse 1.625e-03, 0.1 min | VAL1k {'C1': 3.815725430562966}
+[P2_T1_R6k ens3] VAL1k {'C1': 3.736803495726855}
+##### rc=0 in 0.3 min
+
+##### src/v15_paper.py --exp 2 --task T2 --budget R6k --seeds 0 1 2
+[P2_T2_R6k_s0] best epoch 227 of 253, es mse 6.539e-03, 4.3 min | VAL1k {'C1': 7.59141737029732}
+[P2_T2_R6k_s1] best epoch 318 of 344, es mse 6.617e-03, 5.7 min | VAL1k {'C1': 7.613436540756408}
+[P2_T2_R6k_s2] best epoch 268 of 294, es mse 6.542e-03, 4.9 min | VAL1k {'C1': 7.569341233214058}
+[P2_T2_R6k ens3] VAL1k {'C1': 7.4680742401652696}
+##### rc=0 in 15.0 min

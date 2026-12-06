@@ -1,0 +1,4 @@
+
+===== 2026-12-05 23:54:23 try 1: python src/v15_paper.py --exp 2 --task T56 --budget R6k --seeds 0
+[P2_T56_R6k_s0] best epoch 169 of 195, es mse 5.951e-02, 3.3 min | VAL1k {'T5': 9.50847756596594, 'T6_diff': 12.1224503008259, 'T6_abs': 13.725146467371104, 'readout': 'diff', 'T6': 12.1224503008259}
+[P2_T56_R6k ens1] VAL1k {'T5': 9.50847756596594, 'T6_diff': 12.1224503008259, 'T6_abs': 13.725146467371104, 'readout': 'diff', 'T6': 12.1224503008259}

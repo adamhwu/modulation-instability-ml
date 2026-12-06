@@ -1,0 +1,13 @@
+
+===== 2026-12-05 17:03:10 try 1: python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T4 --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --steps 15000 --n-train 2989 --vmap 1 --heads 0 1"
+
+##### src/v15_tasks.py --exp 2 --task T4 --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --steps 15000 --n-train 2989 --vmap 1 --heads 0 1
+[T4 exp2 R6k] train 2989, val 1000, arch cnn, loss c1
+  [E2_T4_R6kn2989_cnn x2] step 0 val [5.8609, 5.8609] | 0.0 min
+  [E2_T4_R6kn2989_cnn x2] step 5000 val [1.2841, 1.2925] | 2.2 min
+  [E2_T4_R6kn2989_cnn x2] step 10000 val [1.2552, 1.2531] | 4.4 min
+  [E2_T4_R6kn2989_cnn x2] step 15000 val [1.2539, 1.2484] | 6.5 min
+[E2_T4_R6kn2989_cnn_h0] VAL1k {'C1': 1.2526277588482344} at step 10500 | vmap x2, 6.5 min total
+[E2_T4_R6kn2989_cnn_h1] VAL1k {'C1': 1.2479497355771285} at step 13500 | vmap x2, 6.5 min total
+[E2_T4_R6kn2989_cnn ens2] VAL1k {'C1': 1.226914592326173}
+##### rc=0 in 6.6 min

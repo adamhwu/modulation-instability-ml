@@ -1,0 +1,24 @@
+
+===== 2026-12-05 16:04:05 try 1: python src/v15_bridge.py --exp 2 --budget R6k --tag BR --runs W_s0 L1_s0 --heads 0 1 2 3 4 5 6 7
+[BR2_R6k__W_s0__h0] VAL1k spec 3.741 map 7.505 at step 2000 | 0.6 min
+[BR2_R6k__W_s0__h1] VAL1k spec 3.726 map 7.491 at step 2000 | 0.6 min
+[BR2_R6k__W_s0__h2] VAL1k spec 3.713 map 7.470 at step 2000 | 0.6 min
+
+===== 2026-12-05 16:06:52 try 2: python src/v15_bridge.py --exp 2 --budget R6k --tag BR --runs W_s0 L1_s0 --heads 0 1 2 3 4 5 6 7
+[BR2_R6k__W_s0__h0] VAL1k spec 3.699 map 7.495 at step 1500 | 0.6 min
+[BR2_R6k__W_s0__h1] VAL1k spec 3.696 map 7.457 at step 1500 | 0.6 min
+[BR2_R6k__W_s0__h2] VAL1k spec 3.713 map 7.470 at step 2000 | 0.6 min
+[BR2_R6k__W_s0__h3] VAL1k spec 3.688 map 7.472 at step 1750 | 0.6 min
+[BR2_R6k__W_s0__h4] VAL1k spec 3.733 map 7.461 at step 2000 | 0.6 min
+[BR2_R6k__W_s0__h5] VAL1k spec 3.685 map 7.502 at step 1750 | 0.6 min
+[BR2_R6k__W_s0__h6] VAL1k spec 3.693 map 7.490 at step 1750 | 0.6 min
+[BR2_R6k__W_s0__h7] VAL1k spec 3.740 map 7.436 at step 2250 | 0.6 min
+[BR2_R6k__L1_s0__h0] VAL1k spec 3.628 map 7.481 at step 1750 | 0.8 min
+[BR2_R6k__L1_s0__h1] VAL1k spec 3.610 map 7.523 at step 1500 | 0.8 min
+[BR2_R6k__L1_s0__h2] VAL1k spec 3.611 map 7.545 at step 1250 | 0.8 min
+[BR2_R6k__L1_s0__h3] VAL1k spec 3.597 map 7.548 at step 1250 | 0.8 min
+[BR2_R6k__L1_s0__h4] VAL1k spec 3.638 map 7.519 at step 1500 | 0.8 min
+[BR2_R6k__L1_s0__h5] VAL1k spec 3.632 map 7.506 at step 1750 | 0.8 min
+[BR2_R6k__L1_s0__h6] VAL1k spec 3.597 map 7.508 at step 1500 | 0.8 min
+[BR2_R6k__L1_s0__h7] VAL1k spec 3.630 map 7.488 at step 1750 | 0.8 min
+[BR2_R6k ens16] VAL1k {'n': 16, 'T1': 3.440298105089364, 'T2': 7.155531556785901}

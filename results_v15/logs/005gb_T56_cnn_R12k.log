@@ -1,0 +1,14 @@
+
+===== 2026-12-05 18:05:04 try 1: python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T56 --budget R12k --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --steps 20000 --vmap 1 --heads 0 1"
+
+##### src/v15_tasks.py --exp 2 --task T56 --budget R12k --arch cnn --tag cnn --loss c1 --lr 3e-4 --warm 500 --steps 20000 --vmap 1 --heads 0 1
+[T56 exp2 R12k] train 11956, val 1000, arch cnn, loss c1
+  [E2_T56_R12k_cnn x2] step 0 val [6.8508, 6.8508] | 0.0 min
+  [E2_T56_R12k_cnn x2] step 5000 val [1.4472, 1.4446] | 2.3 min
+  [E2_T56_R12k_cnn x2] step 10000 val [1.33, 1.3591] | 4.6 min
+  [E2_T56_R12k_cnn x2] step 15000 val [1.3077, 1.3115] | 6.9 min
+  [E2_T56_R12k_cnn x2] step 20000 val [1.3055, 1.3088] | 9.1 min
+[E2_T56_R12k_cnn_h0] VAL1k {'T5': 2.5444380071423183, 'T6_diff': 5.720943833167678, 'T6_abs': 6.207841769648848, 'readout': 'diff', 'T6': 5.720943833167678} at step 15750 | vmap x2, 9.1 min total
+[E2_T56_R12k_cnn_h1] VAL1k {'T5': 2.535212788371094, 'T6_diff': 5.745191853639123, 'T6_abs': 6.1972120677176274, 'readout': 'diff', 'T6': 5.745191853639123} at step 13750 | vmap x2, 9.1 min total
+[E2_T56_R12k_cnn ens2] VAL1k {'T5': 2.458113614679543, 'T6_diff': 5.58440342846964, 'T6_abs': 5.767363775628091, 'readout': 'diff', 'T6': 5.58440342846964}
+##### rc=0 in 9.2 min

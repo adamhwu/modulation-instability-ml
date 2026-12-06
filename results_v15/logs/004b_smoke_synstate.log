@@ -1,0 +1,6 @@
+
+===== 2026-12-05 16:18:04 try 1: python src/v15_synstate.py --exp 2 --name smk --n 16 --pilot 16
+pilot 0: kappa 1.000 | residual vs clean physics: spec syn 0.0262 real 0.0336 | map syn 0.0312 real 0.0761
+pilot 1: kappa 1.286 | residual vs clean physics: spec syn 0.0361 real 0.0336 | map syn 0.0438 real 0.0761
+[smk] 0/16 | 0.0 min
+done {'prior': {'pump': 0.05, 'seed': 1.0, 'noise': 1.5, 'off': 0.5, 'gain': 0.05}, 'name': 'smk', 'exp': 2, 'n': 16, 'real_res_spec': 0.03358961561998469, 'real_res_map': 0.07611593761212972, 'pilot0': {'kappa': 1.0, 'syn_res_spec': 0.026168876043510775, 'syn_res_map': 0.031195882057140537}, 'mc_res_spec': 0.002744958982801975, 'mc_res_map': 0.015545972046565042, 'pilot1': {'kappa': 1.286374433054202, 'syn_res_spec': 0.036064245665958145, 'syn_res_map': 0.04378197581813375}, 'kappa': 1.286374433054202, 'minutes': 0.02631155252456665}

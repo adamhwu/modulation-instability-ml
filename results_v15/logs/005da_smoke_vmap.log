@@ -1,0 +1,47 @@
+
+===== 2026-12-05 16:47:37 try 1: python src/v15_multi.py "src/v15_tasks.py --exp 2 --task T4 --arch cnn --tag smkv1 --heads 7 8 9 --steps 500 --loss c1 --lr 3e-4 --vmap 1" "src/v15_tasks.py --exp 2 --task T3 --arch mlp --tag smkv2 --heads 7 8 9 --steps 500 --vmap 1" "src/v15_tasks.py --exp 2 --task T3 --arch tok2 --tag smkv3 --heads 7 8 9 --steps 500 --loss c1 --lr 3e-4 --vmap 1" "src/v15_tasks.py --exp 2 --task T56 --arch row2 --tag smkv4 --heads 7 8 9 --steps 500 --loss c1 --lr 3e-4 --vmap 1" "src/v15_tasks.py --exp 2 --task T4 --arch mlp --npc 256 --tag smkv5 --heads 7 8 9 --steps 500 --vmap 1"
+
+##### src/v15_tasks.py --exp 2 --task T4 --arch cnn --tag smkv1 --heads 7 8 9 --steps 500 --loss c1 --lr 3e-4 --vmap 1
+[T4 exp2 R6k] train 5978, val 1000, arch cnn, loss c1
+  [E2_T4_R6k_smkv1 x3] step 0 val [5.8579, 5.8579, 5.8579] | 0.0 min
+[E2_T4_R6k_smkv1_h7] VAL1k {'C1': 1.2597813990546918} at step 500 | vmap x3, 0.4 min total
+[E2_T4_R6k_smkv1_h8] VAL1k {'C1': 1.2603455091546196} at step 500 | vmap x3, 0.4 min total
+[E2_T4_R6k_smkv1_h9] VAL1k {'C1': 1.2485830811400802} at step 500 | vmap x3, 0.4 min total
+[E2_T4_R6k_smkv1 ens3] VAL1k {'C1': 1.1692378585692547}
+##### rc=0 in 0.5 min
+
+##### src/v15_tasks.py --exp 2 --task T3 --arch mlp --tag smkv2 --heads 7 8 9 --steps 500 --vmap 1
+[T3 exp2 R6k] train 5978, val 1000, arch mlp, loss rmse
+  [E2_T3_R6k_smkv2 x3] step 0 val [9.4247, 9.4247, 9.4247] | 0.0 min
+[E2_T3_R6k_smkv2_h7] VAL1k {'C1': 5.556966736912727} at step 500 | vmap x3, 0.2 min total
+[E2_T3_R6k_smkv2_h8] VAL1k {'C1': 5.5359236896038055} at step 500 | vmap x3, 0.2 min total
+[E2_T3_R6k_smkv2_h9] VAL1k {'C1': 5.55267333984375} at step 500 | vmap x3, 0.2 min total
+[E2_T3_R6k_smkv2 ens3] VAL1k {'C1': 5.3718965500593185}
+##### rc=0 in 0.2 min
+
+##### src/v15_tasks.py --exp 2 --task T3 --arch tok2 --tag smkv3 --heads 7 8 9 --steps 500 --loss c1 --lr 3e-4 --vmap 1
+[T3 exp2 R6k] train 5978, val 1000, arch tok2, loss c1
+  [E2_T3_R6k_smkv3 x3] step 0 val [9.4247, 9.4247, 9.4247] | 0.0 min
+[E2_T3_R6k_smkv3_h7] VAL1k {'C1': 6.794226914644241} at step 500 | vmap x3, 0.3 min total
+[E2_T3_R6k_smkv3_h8] VAL1k {'C1': 6.812666356563568} at step 500 | vmap x3, 0.3 min total
+[E2_T3_R6k_smkv3_h9] VAL1k {'C1': 6.787379831075668} at step 500 | vmap x3, 0.3 min total
+[E2_T3_R6k_smkv3 ens3] VAL1k {'C1': 6.7240312695503235}
+##### rc=0 in 0.4 min
+
+##### src/v15_tasks.py --exp 2 --task T56 --arch row2 --tag smkv4 --heads 7 8 9 --steps 500 --loss c1 --lr 3e-4 --vmap 1
+[T56 exp2 R6k] train 5978, val 1000, arch row2, loss c1
+  [E2_T56_R6k_smkv4 x3] step 0 val [6.9287, 6.9287, 6.9287] | 0.0 min
+[E2_T56_R6k_smkv4_h7] VAL1k {'T5': 6.912856367152753, 'T6_diff': 12.325060146473852, 'T6_abs': 19.996792596811083, 'readout': 'diff', 'T6': 12.325060146473852} at step 500 | vmap x3, 0.3 min total
+[E2_T56_R6k_smkv4_h8] VAL1k {'T5': 6.753221150146819, 'T6_diff': 12.42204952310016, 'T6_abs': 20.008154692918357, 'readout': 'diff', 'T6': 12.42204952310016} at step 500 | vmap x3, 0.3 min total
+[E2_T56_R6k_smkv4_h9] VAL1k {'T5': 6.753511204890637, 'T6_diff': 12.617457349424768, 'T6_abs': 20.083429932355735, 'readout': 'diff', 'T6': 12.617457349424768} at step 500 | vmap x3, 0.3 min total
+[E2_T56_R6k_smkv4 ens3] VAL1k {'T5': 6.351664040493777, 'T6_diff': 11.729095913331683, 'T6_abs': 19.5272364482632, 'readout': 'diff', 'T6': 11.729095913331683}
+##### rc=0 in 0.4 min
+
+##### src/v15_tasks.py --exp 2 --task T4 --arch mlp --npc 256 --tag smkv5 --heads 7 8 9 --steps 500 --vmap 1
+[T4 exp2 R6k] train 5978, val 1000, arch mlp, loss rmse
+  [E2_T4_R6k_smkv5 x3] step 0 val [5.8579, 5.8579, 5.8579] | 0.0 min
+[E2_T4_R6k_smkv5_h7] VAL1k {'C1': 1.6364358609696465} at step 500 | vmap x3, 0.1 min total
+[E2_T4_R6k_smkv5_h8] VAL1k {'C1': 1.6486348455264865} at step 500 | vmap x3, 0.1 min total
+[E2_T4_R6k_smkv5_h9] VAL1k {'C1': 1.6083409116028387} at step 500 | vmap x3, 0.1 min total
+[E2_T4_R6k_smkv5 ens3] VAL1k {'C1': 1.4180531147493118}
+##### rc=0 in 0.1 min

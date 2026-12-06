@@ -1,0 +1,61 @@
+{
+ "name": "E2_T3_R6k_smkt_h9",
+ "a": {
+  "exp": 2,
+  "task": "T3",
+  "budget": "R6k",
+  "n_train": null,
+  "arch": "tok",
+  "tag": "smkt",
+  "heads": [
+   9
+  ],
+  "steps": 300,
+  "patience": 6000,
+  "bs": 64,
+  "lr": 0.0003,
+  "wd": 1e-05,
+  "warm": 100,
+  "loss": "c1",
+  "npc": 64,
+  "widths": [
+   256,
+   512,
+   1024,
+   2048
+  ],
+  "d": 192,
+  "layers": 4,
+  "nhead": 4,
+  "drop": 0.0,
+  "drop_in": 0.0,
+  "vec_out": 0,
+  "rowpool": 1,
+  "aux": 0.3,
+  "w_lam": 1.0,
+  "w_phi": 1.0,
+  "noise": 0.0,
+  "syn": null,
+  "wsyn": 1.0,
+  "pre": null,
+  "ema": 0.0
+ },
+ "h": 9,
+ "n_train": 5978,
+ "best_step": 250,
+ "val": {
+  "C1": 7.297523319721222
+ },
+ "crit": 7.297523319721222,
+ "minutes": 0.09793040355046591,
+ "hist": [
+  [
+   0,
+   9.4247
+  ],
+  [
+   250,
+   7.2975
+  ]
+ ]
+}

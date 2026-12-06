@@ -1,0 +1,47 @@
+{
+ "a": {
+  "exp": 2,
+  "task": "T4",
+  "budget": "R6k",
+  "n_train": null,
+  "arch": "row",
+  "tag": "smkr",
+  "heads": [
+   9
+  ],
+  "steps": 300,
+  "patience": 6000,
+  "bs": 64,
+  "lr": 0.0003,
+  "wd": 1e-05,
+  "warm": 0,
+  "loss": "c1",
+  "npc": 64,
+  "widths": [
+   256,
+   512,
+   1024,
+   2048
+  ],
+  "d": 192,
+  "layers": 4,
+  "nhead": 4,
+  "drop": 0.0,
+  "drop_in": 0.0,
+  "vec_out": 0,
+  "rowpool": 1,
+  "aux": 0.3,
+  "w_lam": 1.0,
+  "w_phi": 1.0,
+  "noise": 0.0,
+  "syn": null,
+  "wsyn": 1.0,
+  "pre": null,
+  "ema": 0.0
+ },
+ "n_heads": 1,
+ "val": {
+  "C1": 2.8462076973732726
+ },
+ "crit": 2.8462076973732726
+}
